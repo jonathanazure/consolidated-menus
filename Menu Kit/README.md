@@ -20,14 +20,30 @@ https://docs.google.com/spreadsheets/d/1slqzaGwDEkx9HxnoajmIwQUe5s1DnsIdskLZGO5B
    ```xml
    <Include File="./consolidated_menus.include.xml" />
    ```
-3. Open the file, find the sub-menu for your assets (for example `Props & Decor › Statues › Animals`), remove the `<!--` and `-->` around that block, and replace `YOUR_GUID` with your asset's GUID. Add one `<Item>` per asset:
+3. Open the file and switch on the block for the sub-menu your assets go in.
+   Every sub-menu has a ready-made block, but they all start switched off: anything between `<!--` and `-->` is a comment, and the game ignores it. Each block has a label line above it with the sub-menu's name, its GUID and a few things already in it, so you can search the file for the name (for example "Animals").
+   This is the Animals block as it comes in the kit:
    ```xml
+   <!-- Props and Decor › Statues › Animals  (sub-menu 1602011156)  e.g. Lion statue, marble, Golden Lion Statue, ... -->
+   <!--
+   <ModOp Type="add" Path="@1602011156/ConstructionCategory/BuildingList">
+     <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+   </ModOp>
+   -->
+   ```
+   - Delete the `<!--` line and the `-->` line around the block. Keep the label line; it's just a note.
+   - Replace `YOUR_GUID` with your asset's GUID.
+   - For more assets, copy the `<Item>` line, one per asset.
+
+   After that, the block looks like this:
+   ```xml
+   <!-- Props and Decor › Statues › Animals  (sub-menu 1602011156)  e.g. Lion statue, marble, Golden Lion Statue, ... -->
    <ModOp Type="add" Path="@1602011156/ConstructionCategory/BuildingList">
      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>1234567890</Building></Item>
      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>1234567891</Building></Item>
    </ModOp>
    ```
-   Delete the blocks you don't use (or leave them commented out).
+   Do the same for each sub-menu you use. Leave the other blocks switched off, or delete them.
 4. Add Consolidated Menus to your `modinfo.json` as optional and load it first:
    ```json
    "Dependencies": {
