@@ -46,7 +46,7 @@
 1602011040,"Props & Decor › Market › Pergola","Pergola","Pergola",yes,23,
 1602011063,"Props & Decor › Statues","Statues","Statuen",no,0,
 1602011064,"Props & Decor › Statues › Emperors","Emperors","Kaiser",yes,22,
-1602011071,"Props & Decor › Statues › Empresses","Empresses","Kaiserinnen",no,9,Pools [Cosmetic]
+1602011071,"Props & Decor › Statues › Empresses","Empresses","Kaiserinnen",yes,9,
 1602011072,"Props & Decor › Statues › Generals & Consuls","Generals & Consuls","Feldherren & Konsuln",yes,20,
 1602011076,"Props & Decor › Statues › Philosophers & Writers","Philosophers & Writers","Philosophen & Gelehrte",yes,12,
 1602011078,"Props & Decor › Statues › Gods","Gods","Götter",yes,38,
@@ -170,40 +170,40 @@
 1602013111,"Ground Patterns › Roads › Dark Stone","Dark Stone","Dunkler Stein",yes,6,
 1602013118,"Ground Patterns › Roads › Mosaics","Mosaics","Mosaike",yes,21,
 1602013140,"Ground Patterns › Roads › Earth & Grass","Earth & Grass","Erde & Gras",yes,5,
-2001016000,"Ground Patterns › Pools","Pools","Becken",no,0,Pools [Cosmetic]
-1602013146,"Ground Patterns › Pools › Blue Tile Pool","Blue Tile Pool","Blue Tile Pool",no,35,Pools [Cosmetic]
-1602013147,"Ground Patterns › Pools › Blue Box Mosaic","Blue Box Mosaic","Blue Box Mosaic",no,35,Pools [Cosmetic]
-1602013357,"Ground Patterns › Pools › Medusa Mosaic Pool","Medusa Mosaic Pool","Medusa Mosaic Pool",no,35,Pools [Cosmetic]
-1602013148,"Ground Patterns › Pools › Red Tile Pool","Red Tile Pool","Red Tile Pool",no,35,Pools [Cosmetic]
-1602013358,"Ground Patterns › Pools › Walled Pond","Walled Pond","Walled Pond",no,35,Pools [Cosmetic]
-1602013359,"Ground Patterns › Pools › Cobbled Mosaic","Cobbled Mosaic","Cobbled Mosaic",no,35,Pools [Cosmetic]
-1602013360,"Ground Patterns › Pools › Chequered Mosaic","Chequered Mosaic","Chequered Mosaic",no,35,Pools [Cosmetic]
-1602013361,"Ground Patterns › Pools › Ruby Mosaic","Ruby Mosaic","Ruby Mosaic",no,35,Pools [Cosmetic]
-1602013362,"Ground Patterns › Pools › Solar Mosaic","Solar Mosaic","Solar Mosaic",no,35,Pools [Cosmetic]
-1602013363,"Ground Patterns › Pools › Fading Mosaic","Fading Mosaic","Fading Mosaic",no,35,Pools [Cosmetic]
-1602013364,"Ground Patterns › Pools › Flagstone","Flagstone","Flagstone",no,35,Pools [Cosmetic]
-1602013365,"Ground Patterns › Pools › Knotty Mosaic","Knotty Mosaic","Knotty Mosaic",no,35,Pools [Cosmetic]
-1602013366,"Ground Patterns › Pools › Ancient Stone","Ancient Stone","Ancient Stone",no,35,Pools [Cosmetic]
-1602013367,"Ground Patterns › Pools › Papyrus Mosaic","Papyrus Mosaic","Papyrus Mosaic",no,35,Pools [Cosmetic]
-1602013368,"Ground Patterns › Pools › Purple Papyrus Mosaic","Purple Papyrus Mosaic","Purple Papyrus Mosaic",no,35,Pools [Cosmetic]
-1602013369,"Ground Patterns › Pools › Purple Florals","Purple Florals","Purple Florals",no,35,Pools [Cosmetic]
-1602013370,"Ground Patterns › Pools › Russet Florals","Russet Florals","Russet Florals",no,35,Pools [Cosmetic]
-1602013371,"Ground Patterns › Pools › Russet Fan Pattern","Russet Fan Pattern","Russet Fan Pattern",no,35,Pools [Cosmetic]
-1602013372,"Ground Patterns › Pools › Purple Fan Pattern","Purple Fan Pattern","Purple Fan Pattern",no,35,Pools [Cosmetic]
-1602013373,"Ground Patterns › Pools › Irregular Sandstone","Irregular Sandstone","Irregular Sandstone",no,35,Pools [Cosmetic]
-1602013374,"Ground Patterns › Pools › Granite","Granite","Granite",no,35,Pools [Cosmetic]
-1602013375,"Ground Patterns › Pools › Sandstone","Sandstone","Sandstone",no,35,Pools [Cosmetic]
-1602013376,"Ground Patterns › Pools › Rustic Stone","Rustic Stone","Rustic Stone",no,35,Pools [Cosmetic]
-1602013377,"Ground Patterns › Pools › Marble Tiles","Marble Tiles","Marble Tiles",no,35,Pools [Cosmetic]
-1602013378,"Ground Patterns › Pools › Irregular Marble Tiles","Irregular Marble Tiles","Irregular Marble Tiles",no,35,Pools [Cosmetic]
-1602013379,"Ground Patterns › Pools › Sunkissed Stone","Sunkissed Stone","Sunkissed Stone",no,35,Pools [Cosmetic]
-1602013380,"Ground Patterns › Pools › Ornate Verdant Square","Ornate Verdant Square","Ornate Verdant Square",no,35,Pools [Cosmetic]
-1602013381,"Ground Patterns › Pools › Ornate Russet Square","Ornate Russet Square","Ornate Russet Square",no,35,Pools [Cosmetic]
-1602013382,"Ground Patterns › Pools › Entwined Russet Mosaic","Entwined Russet Mosaic","Entwined Russet Mosaic",no,35,Pools [Cosmetic]
-1602013383,"Ground Patterns › Pools › Entwined Verdant Mosaic","Entwined Verdant Mosaic","Entwined Verdant Mosaic",no,35,Pools [Cosmetic]
-1602013384,"Ground Patterns › Pools › Four Winds Mosaic","Four Winds Mosaic","Four Winds Mosaic",no,35,Pools [Cosmetic]
-1602013385,"Ground Patterns › Pools › Verdant Winds Mosaic","Verdant Winds Mosaic","Verdant Winds Mosaic",no,35,Pools [Cosmetic]
-1602013386,"Ground Patterns › Pools › Aureum Pattern","Aureum Pattern","Aureum Pattern",no,35,Pools [Cosmetic]
-1602013387,"Ground Patterns › Pools › Light Granite","Light Granite","Light Granite",no,35,Pools [Cosmetic]
-1602013388,"Ground Patterns › Pools › Grassy Pavement","Grassy Pavement","Grassy Pavement",no,35,Pools [Cosmetic]
-1602013149,"Ground Patterns › Pools › Obsidian Plaza","Obsidian Plaza","Obsidian Plaza",no,35,Pools [Cosmetic]
+1602017000,"Ground Patterns › Pools","Pools","Becken",no,0,
+1602013146,"Ground Patterns › Pools › Blue Tile Pool","Blue Tile Pool","Blue Tile Pool",yes,35,
+1602013147,"Ground Patterns › Pools › Blue Box Mosaic","Blue Box Mosaic","Blue Box Mosaic",yes,35,
+1602013357,"Ground Patterns › Pools › Medusa Mosaic Pool","Medusa Mosaic Pool","Medusa Mosaic Pool",yes,35,
+1602013148,"Ground Patterns › Pools › Red Tile Pool","Red Tile Pool","Red Tile Pool",yes,35,
+1602013358,"Ground Patterns › Pools › Walled Pond","Walled Pond","Walled Pond",yes,35,
+1602013359,"Ground Patterns › Pools › Cobbled Mosaic","Cobbled Mosaic","Cobbled Mosaic",yes,35,
+1602013360,"Ground Patterns › Pools › Chequered Mosaic","Chequered Mosaic","Chequered Mosaic",yes,35,
+1602013361,"Ground Patterns › Pools › Ruby Mosaic","Ruby Mosaic","Ruby Mosaic",yes,35,
+1602013362,"Ground Patterns › Pools › Solar Mosaic","Solar Mosaic","Solar Mosaic",yes,35,
+1602013363,"Ground Patterns › Pools › Fading Mosaic","Fading Mosaic","Fading Mosaic",yes,35,
+1602013364,"Ground Patterns › Pools › Flagstone","Flagstone","Flagstone",yes,35,
+1602013365,"Ground Patterns › Pools › Knotty Mosaic","Knotty Mosaic","Knotty Mosaic",yes,35,
+1602013366,"Ground Patterns › Pools › Ancient Stone","Ancient Stone","Ancient Stone",yes,35,
+1602013367,"Ground Patterns › Pools › Papyrus Mosaic","Papyrus Mosaic","Papyrus Mosaic",yes,35,
+1602013368,"Ground Patterns › Pools › Purple Papyrus Mosaic","Purple Papyrus Mosaic","Purple Papyrus Mosaic",yes,35,
+1602013369,"Ground Patterns › Pools › Purple Florals","Purple Florals","Purple Florals",yes,35,
+1602013370,"Ground Patterns › Pools › Russet Florals","Russet Florals","Russet Florals",yes,35,
+1602013371,"Ground Patterns › Pools › Russet Fan Pattern","Russet Fan Pattern","Russet Fan Pattern",yes,35,
+1602013372,"Ground Patterns › Pools › Purple Fan Pattern","Purple Fan Pattern","Purple Fan Pattern",yes,35,
+1602013373,"Ground Patterns › Pools › Irregular Sandstone","Irregular Sandstone","Irregular Sandstone",yes,35,
+1602013374,"Ground Patterns › Pools › Granite","Granite","Granite",yes,35,
+1602013375,"Ground Patterns › Pools › Sandstone","Sandstone","Sandstone",yes,35,
+1602013376,"Ground Patterns › Pools › Rustic Stone","Rustic Stone","Rustic Stone",yes,35,
+1602013377,"Ground Patterns › Pools › Marble Tiles","Marble Tiles","Marble Tiles",yes,35,
+1602013378,"Ground Patterns › Pools › Irregular Marble Tiles","Irregular Marble Tiles","Irregular Marble Tiles",yes,35,
+1602013379,"Ground Patterns › Pools › Sunkissed Stone","Sunkissed Stone","Sunkissed Stone",yes,35,
+1602013380,"Ground Patterns › Pools › Ornate Verdant Square","Ornate Verdant Square","Ornate Verdant Square",yes,35,
+1602013381,"Ground Patterns › Pools › Ornate Russet Square","Ornate Russet Square","Ornate Russet Square",yes,35,
+1602013382,"Ground Patterns › Pools › Entwined Russet Mosaic","Entwined Russet Mosaic","Entwined Russet Mosaic",yes,35,
+1602013383,"Ground Patterns › Pools › Entwined Verdant Mosaic","Entwined Verdant Mosaic","Entwined Verdant Mosaic",yes,35,
+1602013384,"Ground Patterns › Pools › Four Winds Mosaic","Four Winds Mosaic","Four Winds Mosaic",yes,35,
+1602013385,"Ground Patterns › Pools › Verdant Winds Mosaic","Verdant Winds Mosaic","Verdant Winds Mosaic",yes,35,
+1602013386,"Ground Patterns › Pools › Aureum Pattern","Aureum Pattern","Aureum Pattern",yes,35,
+1602013387,"Ground Patterns › Pools › Light Granite","Light Granite","Light Granite",yes,35,
+1602013388,"Ground Patterns › Pools › Grassy Pavement","Grassy Pavement","Grassy Pavement",yes,35,
+1602013149,"Ground Patterns › Pools › Obsidian Plaza","Obsidian Plaza","Obsidian Plaza",yes,35,

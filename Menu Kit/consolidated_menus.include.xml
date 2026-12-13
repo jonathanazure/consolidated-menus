@@ -304,6 +304,13 @@
     </ModOp>
     -->
 
+    <!-- Props and Decor › Statues › Empresses  (sub-menu 1602011071)  e.g. Octavia Minor, Iulia Augusta, Valeria Messalina, Iulia Agrippina Augusta, Pompeia Plotina Augusta, Vibia Sabina Augusta -->
+    <!--
+    <ModOp Type="add" Path="@1602011071/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
     <!-- Props and Decor › Statues › Generals and Consuls  (sub-menu 1602011072)  e.g. Lucius Quinctius Cincinnatus, Manius Curius Dentatus, Quintus Fabius Maximus Verrucosus, Marcus Claudius Marcellus, Publius Cornelius Scipio Africanus, Publius Cornelius Scipio Aemilianus -->
     <!--
     <ModOp Type="add" Path="@1602011072/ConstructionCategory/BuildingList">
@@ -1067,6 +1074,258 @@
     <!-- Ground Patterns › Roads › Earth and Grass  (sub-menu 1602013140)  e.g. Short Grass Road, Hard Earth Road, Muddy Ground Road, Shrubbery Road, Grassy Pavement Road -->
     <!--
     <ModOp Type="add" Path="@1602013140/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Blue Tile Pool  (sub-menu 1602013146)  e.g. Blue Tile Pool (Stone Wall, Light Blue), Blue Tile Pool (Stone Wall, Blue), Blue Tile Pool (Stone Wall, Dark Blue), Blue Tile Pool (Stone Wall, Vegetated), Blue Tile Pool (Stone Wall, Mossy Green), Blue Tile Pool (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013146/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Blue Box Mosaic  (sub-menu 1602013147)  e.g. Blue Box Mosaic (Stone Wall, Light Blue), Blue Box Mosaic (Stone Wall, Blue), Blue Box Mosaic (Stone Wall, Dark Blue), Blue Box Mosaic (Stone Wall, Vegetated), Blue Box Mosaic (Stone Wall, Mossy Green), Blue Box Mosaic (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013147/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Medusa Mosaic Pool  (sub-menu 1602013357)  e.g. Medusa Mosaic Pool (Stone Wall, Light Blue), Medusa Mosaic Pool (Stone Wall, Blue), Medusa Mosaic Pool (Stone Wall, Dark Blue), Medusa Mosaic Pool (Stone Wall, Vegetated), Medusa Mosaic Pool (Stone Wall, Mossy Green), Medusa Mosaic Pool (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013357/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Red Tile Pool  (sub-menu 1602013148)  e.g. Red Tile Pool (Stone Wall, Light Blue), Red Tile Pool (Stone Wall, Blue), Red Tile Pool (Stone Wall, Dark Blue), Red Tile Pool (Stone Wall, Vegetated), Red Tile Pool (Stone Wall, Mossy Green), Red Tile Pool (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013148/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Walled Pond  (sub-menu 1602013358)  e.g. Walled Pond (Stone Wall, Light Blue), Walled Pond (Stone Wall, Blue), Walled Pond (Stone Wall, Dark Blue), Walled Pond (Stone Wall, Vegetated), Walled Pond (Stone Wall, Mossy Green), Walled Pond (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013358/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Cobbled Mosaic  (sub-menu 1602013359)  e.g. Cobbled Mosaic (Stone Wall, Light Blue), Cobbled Mosaic (Stone Wall, Blue), Cobbled Mosaic (Stone Wall, Dark Blue), Cobbled Mosaic (Stone Wall, Vegetated), Cobbled Mosaic (Stone Wall, Mossy Green), Cobbled Mosaic (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013359/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Chequered Mosaic  (sub-menu 1602013360)  e.g. Chequered Mosaic (Stone Wall, Light Blue), Chequered Mosaic (Stone Wall, Blue), Chequered Mosaic (Stone Wall, Dark Blue), Chequered Mosaic (Stone Wall, Vegetated), Chequered Mosaic (Stone Wall, Mossy Green), Chequered Mosaic (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013360/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Ruby Mosaic  (sub-menu 1602013361)  e.g. Ruby Mosaic (Stone Wall, Light Blue), Ruby Mosaic (Stone Wall, Blue), Ruby Mosaic (Stone Wall, Dark Blue), Ruby Mosaic (Stone Wall, Vegetated), Ruby Mosaic (Stone Wall, Mossy Green), Ruby Mosaic (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013361/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Solar Mosaic  (sub-menu 1602013362)  e.g. Solar Mosaic (Stone Wall, Light Blue), Solar Mosaic (Stone Wall, Blue), Solar Mosaic (Stone Wall, Dark Blue), Solar Mosaic (Stone Wall, Vegetated), Solar Mosaic (Stone Wall, Mossy Green), Solar Mosaic (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013362/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Fading Mosaic  (sub-menu 1602013363)  e.g. Fading Mosaic (Stone Wall, Light Blue), Fading Mosaic (Stone Wall, Blue), Fading Mosaic (Stone Wall, Dark Blue), Fading Mosaic (Stone Wall, Vegetated), Fading Mosaic (Stone Wall, Mossy Green), Fading Mosaic (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013363/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Flagstone  (sub-menu 1602013364)  e.g. Flagstone (Stone Wall, Light Blue), Flagstone (Stone Wall, Blue), Flagstone (Stone Wall, Dark Blue), Flagstone (Stone Wall, Vegetated), Flagstone (Stone Wall, Mossy Green), Flagstone (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013364/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Knotty Mosaic  (sub-menu 1602013365)  e.g. Knotty Mosaic (Stone Wall, Light Blue), Knotty Mosaic (Stone Wall, Blue), Knotty Mosaic (Stone Wall, Dark Blue), Knotty Mosaic (Stone Wall, Vegetated), Knotty Mosaic (Stone Wall, Mossy Green), Knotty Mosaic (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013365/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Ancient Stone  (sub-menu 1602013366)  e.g. Ancient Stone (Stone Wall, Light Blue), Ancient Stone (Stone Wall, Blue), Ancient Stone (Stone Wall, Dark Blue), Ancient Stone (Stone Wall, Vegetated), Ancient Stone (Stone Wall, Mossy Green), Ancient Stone (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013366/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Papyrus Mosaic  (sub-menu 1602013367)  e.g. Papyrus Mosaic (Stone Wall, Light Blue), Papyrus Mosaic (Stone Wall, Blue), Papyrus Mosaic (Stone Wall, Dark Blue), Papyrus Mosaic (Stone Wall, Vegetated), Papyrus Mosaic (Stone Wall, Mossy Green), Papyrus Mosaic (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013367/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Purple Papyrus Mosaic  (sub-menu 1602013368)  e.g. Purple Papyrus Mosaic (Stone Wall, Light Blue), Purple Papyrus Mosaic (Stone Wall, Blue), Purple Papyrus Mosaic (Stone Wall, Dark Blue), Purple Papyrus Mosaic (Stone Wall, Vegetated), Purple Papyrus Mosaic (Stone Wall, Mossy Green), Purple Papyrus Mosaic (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013368/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Purple Florals  (sub-menu 1602013369)  e.g. Purple Florals (Stone Wall, Light Blue), Purple Florals (Stone Wall, Blue), Purple Florals (Stone Wall, Dark Blue), Purple Florals (Stone Wall, Vegetated), Purple Florals (Stone Wall, Mossy Green), Purple Florals (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013369/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Russet Florals  (sub-menu 1602013370)  e.g. Russet Florals (Stone Wall, Light Blue), Russet Florals (Stone Wall, Blue), Russet Florals (Stone Wall, Dark Blue), Russet Florals (Stone Wall, Vegetated), Russet Florals (Stone Wall, Mossy Green), Russet Florals (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013370/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Russet Fan Pattern  (sub-menu 1602013371)  e.g. Russet Fan Pattern (Stone Wall, Light Blue), Russet Fan Pattern (Stone Wall, Blue), Russet Fan Pattern (Stone Wall, Dark Blue), Russet Fan Pattern (Stone Wall, Vegetated), Russet Fan Pattern (Stone Wall, Mossy Green), Russet Fan Pattern (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013371/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Purple Fan Pattern  (sub-menu 1602013372)  e.g. Purple Fan Pattern (Stone Wall, Light Blue), Purple Fan Pattern (Stone Wall, Blue), Purple Fan Pattern (Stone Wall, Dark Blue), Purple Fan Pattern (Stone Wall, Vegetated), Purple Fan Pattern (Stone Wall, Mossy Green), Purple Fan Pattern (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013372/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Irregular Sandstone  (sub-menu 1602013373)  e.g. Irregular Sandstone (Stone Wall, Light Blue), Irregular Sandstone (Stone Wall, Blue), Irregular Sandstone (Stone Wall, Dark Blue), Irregular Sandstone (Stone Wall, Vegetated), Irregular Sandstone (Stone Wall, Mossy Green), Irregular Sandstone (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013373/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Granite  (sub-menu 1602013374)  e.g. Granite (Stone Wall, Light Blue), Granite (Stone Wall, Blue), Granite (Stone Wall, Dark Blue), Granite (Stone Wall, Vegetated), Granite (Stone Wall, Mossy Green), Granite (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013374/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Sandstone  (sub-menu 1602013375)  e.g. Sandstone (Stone Wall, Light Blue), Sandstone (Stone Wall, Blue), Sandstone (Stone Wall, Dark Blue), Sandstone (Stone Wall, Vegetated), Sandstone (Stone Wall, Mossy Green), Sandstone (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013375/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Rustic Stone  (sub-menu 1602013376)  e.g. Rustic Stone (Stone Wall, Light Blue), Rustic Stone (Stone Wall, Blue), Rustic Stone (Stone Wall, Dark Blue), Rustic Stone (Stone Wall, Vegetated), Rustic Stone (Stone Wall, Mossy Green), Rustic Stone (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013376/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Marble Tiles  (sub-menu 1602013377)  e.g. Marble Tiles (Stone Wall, Light Blue), Marble Tiles (Stone Wall, Blue), Marble Tiles (Stone Wall, Dark Blue), Marble Tiles (Stone Wall, Vegetated), Marble Tiles (Stone Wall, Mossy Green), Marble Tiles (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013377/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Irregular Marble Tiles  (sub-menu 1602013378)  e.g. Irregular Marble Tiles (Stone Wall, Light Blue), Irregular Marble Tiles (Stone Wall, Blue), Irregular Marble Tiles (Stone Wall, Dark Blue), Irregular Marble Tiles (Stone Wall, Vegetated), Irregular Marble Tiles (Stone Wall, Mossy Green), Irregular Marble Tiles (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013378/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Sunkissed Stone  (sub-menu 1602013379)  e.g. Sunkissed Stone (Stone Wall, Light Blue), Sunkissed Stone (Stone Wall, Blue), Sunkissed Stone (Stone Wall, Dark Blue), Sunkissed Stone (Stone Wall, Vegetated), Sunkissed Stone (Stone Wall, Mossy Green), Sunkissed Stone (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013379/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Ornate Verdant Square  (sub-menu 1602013380)  e.g. Ornate Verdant Square (Stone Wall, Light Blue), Ornate Verdant Square (Stone Wall, Blue), Ornate Verdant Square (Stone Wall, Dark Blue), Ornate Verdant Square (Stone Wall, Vegetated), Ornate Verdant Square (Stone Wall, Mossy Green), Ornate Verdant Square (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013380/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Ornate Russet Square  (sub-menu 1602013381)  e.g. Ornate Russet Square (Stone Wall, Light Blue), Ornate Russet Square (Stone Wall, Blue), Ornate Russet Square (Stone Wall, Dark Blue), Ornate Russet Square (Stone Wall, Vegetated), Ornate Russet Square (Stone Wall, Mossy Green), Ornate Russet Square (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013381/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Entwined Russet Mosaic  (sub-menu 1602013382)  e.g. Entwined Russet Mosaic (Stone Wall, Light Blue), Entwined Russet Mosaic (Stone Wall, Blue), Entwined Russet Mosaic (Stone Wall, Dark Blue), Entwined Russet Mosaic (Stone Wall, Vegetated), Entwined Russet Mosaic (Stone Wall, Mossy Green), Entwined Russet Mosaic (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013382/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Entwined Verdant Mosaic  (sub-menu 1602013383)  e.g. Entwined Verdant Mosaic (Stone Wall, Light Blue), Entwined Verdant Mosaic (Stone Wall, Blue), Entwined Verdant Mosaic (Stone Wall, Dark Blue), Entwined Verdant Mosaic (Stone Wall, Vegetated), Entwined Verdant Mosaic (Stone Wall, Mossy Green), Entwined Verdant Mosaic (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013383/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Four Winds Mosaic  (sub-menu 1602013384)  e.g. Four Winds Mosaic (Stone Wall, Light Blue), Four Winds Mosaic (Stone Wall, Blue), Four Winds Mosaic (Stone Wall, Dark Blue), Four Winds Mosaic (Stone Wall, Vegetated), Four Winds Mosaic (Stone Wall, Mossy Green), Four Winds Mosaic (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013384/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Verdant Winds Mosaic  (sub-menu 1602013385)  e.g. Verdant Winds Mosaic (Stone Wall, Light Blue), Verdant Winds Mosaic (Stone Wall, Blue), Verdant Winds Mosaic (Stone Wall, Dark Blue), Verdant Winds Mosaic (Stone Wall, Vegetated), Verdant Winds Mosaic (Stone Wall, Mossy Green), Verdant Winds Mosaic (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013385/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Aureum Pattern  (sub-menu 1602013386)  e.g. Aureum Pattern (Stone Wall, Light Blue), Aureum Pattern (Stone Wall, Blue), Aureum Pattern (Stone Wall, Dark Blue), Aureum Pattern (Stone Wall, Vegetated), Aureum Pattern (Stone Wall, Mossy Green), Aureum Pattern (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013386/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Light Granite  (sub-menu 1602013387)  e.g. Light Granite (Stone Wall, Light Blue), Light Granite (Stone Wall, Blue), Light Granite (Stone Wall, Dark Blue), Light Granite (Stone Wall, Vegetated), Light Granite (Stone Wall, Mossy Green), Light Granite (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013387/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Grassy Pavement  (sub-menu 1602013388)  e.g. Grassy Pavement (Stone Wall, Light Blue), Grassy Pavement (Stone Wall, Blue), Grassy Pavement (Stone Wall, Dark Blue), Grassy Pavement (Stone Wall, Vegetated), Grassy Pavement (Stone Wall, Mossy Green), Grassy Pavement (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013388/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Pools › Obsidian Plaza  (sub-menu 1602013149)  e.g. Obsidian Plaza (Stone Wall, Light Blue), Obsidian Plaza (Stone Wall, Blue), Obsidian Plaza (Stone Wall, Dark Blue), Obsidian Plaza (Stone Wall, Vegetated), Obsidian Plaza (Stone Wall, Mossy Green), Obsidian Plaza (Marble Wall, Light Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602013149/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
