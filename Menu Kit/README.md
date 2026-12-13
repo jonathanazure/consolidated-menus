@@ -1,7 +1,5 @@
 # Consolidated Menus – Menu Kit
 
-Put your mod's decorations into the **Consolidated Menus** build menus (Anno 117). It takes about five minutes, and players who don't use Consolidated Menus see your mod exactly as before.
-
 ## What's in this folder
 
 | File | What it is |
