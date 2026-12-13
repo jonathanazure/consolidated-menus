@@ -8,10 +8,10 @@ Put your mod's decorations into the **Consolidated Menus** build menus (Anno 117
 |---|---|
 | `consolidated_menus.include.xml` | The kit. Every sub-menu is listed as a ready-made block; you fill in your GUIDs. |
 | `modinfo_snippet.json` | The two lines your `modinfo.json` needs. |
-| `menu_list.csv` | All menus with their GUIDs, names and how many items they hold. |
 | `Example Mod - Kit Statues/` | A complete small mod using the kit (rename `modinfo.json.example` to `modinfo.json` to try it). |
 
-The **Menu Guide** spreadsheet shows every menu with its icon and everything already in it, which is the easiest way to choose where your assets belong.
+The **Menu Guide** spreadsheet shows every menu with its icon, GUID and everything already in it, which is the easiest way to choose where your assets belong. Once your mod uses the kit, add your assets to it too (step 5):
+https://docs.google.com/spreadsheets/d/1slqzaGwDEkx9HxnoajmIwQUe5s1DnsIdskLZGO5B09Y/edit?gid=829722869#gid=829722869
 
 ## Quick start
 
@@ -36,6 +36,12 @@ The **Menu Guide** spreadsheet shows every menu with its icon and everything alr
    }
    ```
    Keep anything else that's already in your `Dependencies`. Don't put it in `Require`: your mod should still work without it.
+5. **List your assets in the Menu Guide** so other players and mod makers can see what's in each menu: https://docs.google.com/spreadsheets/d/1slqzaGwDEkx9HxnoajmIwQUe5s1DnsIdskLZGO5B09Y/edit?gid=829722869#gid=829722869
+   - Open the tab of the category your sub-menu is in (Structures, Props & Decor, Nature or Ground Patterns).
+   - Insert one row per asset under that sub-menu's row.
+   - Fill in the asset's name (English, and any other languages you have), GUID, Kind (e.g. `OrnamentalBuilding`), From mod (your mod's name) and Menu path (copy it from the sub-menu row).
+   - Icon link is optional: a public address of a PNG of your asset.
+   - Don't change the Menus or How to use tabs; they are protected.
 
 Everything in the kit file is inside `<Group Condition="#consolidated-menus">`, so it only applies when Consolidated Menus is active.
 
@@ -51,6 +57,7 @@ Use the GUID of your menu and of the menu it sits in: `14194` is the Latium buil
 
 ## Rules and tips
 
+- **Every sub-menu always exists**, also the ones other mods fill (for example the Pools menus under Ground Patterns). A sub-menu with nothing in it isn't shown in the game, so you can use any of them.
 - **Sub-menu GUIDs never change.** You can rely on them in released mods.
 - **Use the sub-menus, not the top tabs.** Each region has its own copy of the four top tabs (Structures, Props & Decor, Nature, Ground Patterns), but the sub-menus inside them are shared, so one entry shows up in Latium, Albion and Aegyptus.
 - **Regions.** `AssociatedRegions` in the `<Item>` decides in which regions the entry is shown. Your asset itself should also allow those regions (`<Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions></Building>`), or it can't be built there.
