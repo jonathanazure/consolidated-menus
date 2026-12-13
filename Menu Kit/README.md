@@ -14,10 +14,12 @@ https://docs.google.com/spreadsheets/d/1slqzaGwDEkx9HxnoajmIwQUe5s1DnsIdskLZGO5B
 ## Quick start
 
 1. Copy `consolidated_menus.include.xml` into your mod at `data/base/config/export/`.
+
 2. Include it as the **last** line of your `assets.xml`:
    ```xml
    <Include File="./consolidated_menus.include.xml" />
    ```
+
 3. Open the file and switch on the block for the sub-menu your assets go in.
    Every sub-menu has a ready-made block, but they all start switched off: anything between `<!--` and `-->` is a comment, and the game ignores it. Each block has a label line above it with the sub-menu's name, its GUID and a few things already in it, so you can search the file for the name (for example "Animals").
    This is the Animals block as it comes in the kit:
@@ -42,6 +44,7 @@ https://docs.google.com/spreadsheets/d/1slqzaGwDEkx9HxnoajmIwQUe5s1DnsIdskLZGO5B
    </ModOp>
    ```
    Do the same for each sub-menu you use. Leave the other blocks switched off, or delete them.
+
 4. Add Consolidated Menus to your `modinfo.json` as optional and load it first:
    ```json
    "Dependencies": {
@@ -50,6 +53,7 @@ https://docs.google.com/spreadsheets/d/1slqzaGwDEkx9HxnoajmIwQUe5s1DnsIdskLZGO5B
    }
    ```
    Keep anything else that's already in your `Dependencies`. Don't put it in `Require`: your mod should still work without it.
+
 5. **List your assets in the Menu Guide** so other players and mod makers can see what's in each menu: https://docs.google.com/spreadsheets/d/1slqzaGwDEkx9HxnoajmIwQUe5s1DnsIdskLZGO5B09Y/edit?gid=829722869#gid=829722869
    - Open the tab of the category your sub-menu is in (Structures, Props & Decor, Nature or Ground Patterns).
    - Insert one row per asset under that sub-menu's row.
@@ -90,3 +94,5 @@ Ask Azurespecter on the Consolidated Menus mod page. New sub-menus get new GUIDs
 ## Credits
 
 Consolidated Menus by Azurespecter.
+
+Thanks to Hier0nimus for advice, patience, and encouragement.
