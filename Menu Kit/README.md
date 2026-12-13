@@ -71,9 +71,8 @@ Use the GUID of your menu and of the menu it sits in: `14194` is the Latium buil
 
 ## Rules and tips
 
-- **Every sub-menu always exists**, also the ones other mods fill (for example the Pools menus under Ground Patterns). A sub-menu with nothing in it isn't shown in the game, so you can use any of them.
 - **Sub-menu GUIDs never change.** You can rely on them in released mods.
-- **Use the sub-menus, not the top tabs.** Each region has its own copy of the four top tabs (Structures, Props & Decor, Nature, Ground Patterns), but the sub-menus inside them are shared, so one entry shows up in Latium, Albion and Aegyptus.
+- Only use the specific sub-menu that your assets go into (should never be Level 0 or 1 as those are categories)
 - **Regions.** `AssociatedRegions` in the `<Item>` decides in which regions the entry is shown. Your asset itself should also allow those regions (`<Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions></Building>`), or it can't be built there.
 - **Unlocked.** Decorations should have `<Locked><DefaultLockedState>0</DefaultLockedState></Locked>` if they should be available from the start.
 - **Order.** `Type="add"` puts your items at the end of the sub-menu. To place them after a specific item, use:
@@ -82,8 +81,6 @@ Use the GUID of your menu and of the menu it sits in: `14194` is the Latium buil
     <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>1234567890</Building></Item>
   </ModOp>
   ```
-- **Floors and roads** work the same way: their sub-menus are under Ground Patterns.
-- **Several mods in one sub-menu** is fine. Each mod's items are added in load order.
 - **Check it:** after starting the game, `mods/mod-loader.log` lists any ModOp that didn't match.
 
 ## Need a sub-menu that doesn't exist?
@@ -92,4 +89,4 @@ Ask Azurespecter on the Consolidated Menus mod page. New sub-menus get new GUIDs
 
 ## Credits
 
-Consolidated Menus by Azurespecter, based on the menus of Decorations by Maggus.
+Consolidated Menus by Azurespecter.
