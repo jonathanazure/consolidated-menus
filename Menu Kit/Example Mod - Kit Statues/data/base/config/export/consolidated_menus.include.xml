@@ -1,0 +1,11 @@
+<ModOps>
+  <Group Condition="#consolidated-menus">
+    <!-- Props & Decor › Statues › Citizens & Figures  (sub-menu 1602011128) -->
+    <ModOp Type="add" Path="@1602011128/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>1602017990</Building></Item>
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>1602017991</Building></Item>
+    </ModOp>
+    <!-- hide the mod's own menu while Consolidated Menus is active -->
+    <ModOp Type="remove" Path="@14194/ConstructionCategory/BuildingList/Item[Building='1602017992']" />
+  </Group>
+</ModOps>

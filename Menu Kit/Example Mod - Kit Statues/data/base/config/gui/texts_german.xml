@@ -1,0 +1,7 @@
+<ModOps>
+  <ModOp Type="add" Path="//TextExport/Texts">
+    <Text><LineId>1602017990</LineId><Text>Kit-Beispiel Löwenstatue</Text></Text>
+    <Text><LineId>1602017991</LineId><Text>Kit-Beispiel Fackelträger</Text></Text>
+    <Text><LineId>1602017992</LineId><Text>Kit-Beispiel Menü</Text></Text>
+  </ModOp>
+</ModOps>

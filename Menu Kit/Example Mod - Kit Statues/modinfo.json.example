@@ -1,0 +1,30 @@
+{
+  "Anno": 8,
+  "Version": "1.0.0",
+  "ModID": "menu-kit-example-statues",
+  "Difficulty": "normal",
+  "Category": {
+    "English": "Example"
+  },
+  "ModName": {
+    "English": "Menu Kit Example Statues"
+  },
+  "CreatorName": "Azurespecter",
+  "Description": {
+    "English": "Example for the Consolidated Menus Menu Kit: two statues with their own menu, sorted into Statues > Citizens & Figures when Consolidated Menus is active. GUIDs 1602017990-1602017992 are reserved for this example only; use your own GUID range in your mod."
+  },
+  "Dependencies": {
+    "Require": [],
+    "Optional": [
+      "consolidated-menus"
+    ],
+    "LoadAfter": [
+      "consolidated-menus"
+    ],
+    "Deprecate": [],
+    "Incompatible": []
+  },
+  "ModOps": [
+    "data/base/config/export/assets.xml"
+  ]
+}

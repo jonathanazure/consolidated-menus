@@ -1,0 +1,74 @@
+# Consolidated Menus – Menu Kit
+
+Put your mod's decorations into the **Consolidated Menus** build menus (Anno 117). It takes about five minutes, and players who don't use Consolidated Menus see your mod exactly as before.
+
+## What's in this folder
+
+| File | What it is |
+|---|---|
+| `consolidated_menus.include.xml` | The kit. Every sub-menu is listed as a ready-made block; you fill in your GUIDs. |
+| `modinfo_snippet.json` | The two lines your `modinfo.json` needs. |
+| `menu_list.csv` | All menus with their GUIDs, names and how many items they hold. |
+| `Example Mod - Kit Statues/` | A complete small mod using the kit (rename `modinfo.json.example` to `modinfo.json` to try it). |
+
+The **Menu Guide** spreadsheet shows every menu with its icon and everything already in it, which is the easiest way to choose where your assets belong.
+
+## Quick start
+
+1. Copy `consolidated_menus.include.xml` into your mod at `data/base/config/export/`.
+2. Include it as the **last** line of your `assets.xml`:
+   ```xml
+   <Include File="./consolidated_menus.include.xml" />
+   ```
+3. Open the file, find the sub-menu for your assets (for example `Props & Decor › Statues › Animals`), remove the `<!--` and `-->` around that block, and replace `YOUR_GUID` with your asset's GUID. Add one `<Item>` per asset:
+   ```xml
+   <ModOp Type="add" Path="@1602011156/ConstructionCategory/BuildingList">
+     <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>1234567890</Building></Item>
+     <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>1234567891</Building></Item>
+   </ModOp>
+   ```
+   Delete the blocks you don't use (or leave them commented out).
+4. Add Consolidated Menus to your `modinfo.json` as optional and load it first:
+   ```json
+   "Dependencies": {
+     "Optional": [ "consolidated-menus" ],
+     "LoadAfter": [ "consolidated-menus" ]
+   }
+   ```
+   Keep anything else that's already in your `Dependencies`. Don't put it in `Require`: your mod should still work without it.
+
+Everything in the kit file is inside `<Group Condition="#consolidated-menus">`, so it only applies when Consolidated Menus is active.
+
+## Hide your own menu (optional)
+
+If your mod has its own build-menu entry, remove it while Consolidated Menus is active so your assets don't show up twice. The block is at the end of the kit file:
+
+```xml
+<ModOp Type="remove" Path="@14194/ConstructionCategory/BuildingList/Item[Building='YOUR_MENU_GUID']" />
+```
+
+Use the GUID of your menu and of the menu it sits in: `14194` is the Latium build bar, `96841` Albion and `153558` Aegyptus. If you added your menu to all three, add one line for each.
+
+## Rules and tips
+
+- **Sub-menu GUIDs never change.** You can rely on them in released mods.
+- **Use the sub-menus, not the top tabs.** Each region has its own copy of the four top tabs (Structures, Props & Decor, Nature, Ground Patterns), but the sub-menus inside them are shared, so one entry shows up in Latium, Albion and Aegyptus.
+- **Regions.** `AssociatedRegions` in the `<Item>` decides in which regions the entry is shown. Your asset itself should also allow those regions (`<Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions></Building>`), or it can't be built there.
+- **Unlocked.** Decorations should have `<Locked><DefaultLockedState>0</DefaultLockedState></Locked>` if they should be available from the start.
+- **Order.** `Type="add"` puts your items at the end of the sub-menu. To place them after a specific item, use:
+  ```xml
+  <ModOp Type="addNextSibling" Path="@1602011156/ConstructionCategory/BuildingList/Item[contains(Building,'1602011167')]">
+    <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>1234567890</Building></Item>
+  </ModOp>
+  ```
+- **Floors and roads** work the same way: their sub-menus are under Ground Patterns.
+- **Several mods in one sub-menu** is fine. Each mod's items are added in load order.
+- **Check it:** after starting the game, `mods/mod-loader.log` lists any ModOp that didn't match.
+
+## Need a sub-menu that doesn't exist?
+
+Ask Azurespecter on the Consolidated Menus mod page. New sub-menus get new GUIDs; existing ones are never renumbered.
+
+## Credits
+
+Consolidated Menus by Azurespecter, based on the menus of Decorations by Maggus.

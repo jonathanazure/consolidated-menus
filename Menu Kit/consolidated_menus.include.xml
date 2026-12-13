@@ -1,0 +1,1081 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModOps>
+  <!--
+  Consolidated Menus - Menu Kit
+  ============================
+  1. Copy this file into your mod: data/base/config/export/consolidated_menus.include.xml
+  2. Include it at the END of your assets.xml:   <Include File="./consolidated_menus.include.xml" />
+  3. Find the sub-menu(s) for your assets below, remove the comment markers around that block,
+     and put your asset GUIDs in place of YOUR_GUID (one <Item> per asset). Delete the blocks you do not use.
+  4. Add "consolidated-menus" to "Optional" and "LoadAfter" in your modinfo.json (see modinfo_snippet.json).
+  Everything in this file only applies when Consolidated Menus is active, so players without it see no change.
+  GUIDs of the sub-menus never change. The menu guide spreadsheet shows every sub-menu with its icon and contents.
+  -->
+  <Group Condition="#consolidated-menus">
+
+    <!-- ==================== Structures ==================== -->
+
+    <!-- Structures › Buildings › Red Terracotta  (sub-menu 1602010005)  e.g. Craftsman's house with colonnade, Sedan Chair House, Main office section, Forum Main Building, Mayor's Villa, Theatre Pavilion Half -->
+    <!--
+    <ModOp Type="add" Path="@1602010005/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Buildings › Brown Terracotta  (sub-menu 1602010031)  e.g. Atrium house with gate, Compact city cottage, Open arcade, Residential building with corner balcony, Military Bow 02, Barrack 01 -->
+    <!--
+    <ModOp Type="add" Path="@1602010031/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Buildings › Golden Roofs  (sub-menu 1602010067)  e.g. Arcade (Light), Closed section, bright, Single-story narrow section, Corner module light, Main wing: Bright, 2-story, narrow, Main wing: Bright, 2-story, wide -->
+    <!--
+    <ModOp Type="add" Path="@1602010067/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Buildings › Slate Roofs  (sub-menu 1602010096)  e.g. Temple Module Shadow of Syrah, Syracuse Arch, Syracuse Corner, Syracuse Colonnade V1, Syracuse Colonnade V2, Syracuse Colonnade V3 -->
+    <!--
+    <ModOp Type="add" Path="@1602010096/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Buildings › Half-Timber and Tile  (sub-menu 1602010122)  e.g. Procurator's Office, Brick gate, Wooden gate Simple, Wooden gate wall surround, Longitudinal building, vertically planked, Long construction round timber -->
+    <!--
+    <ModOp Type="add" Path="@1602010122/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Buildings › Timber and Thatch  (sub-menu 1602010144)  e.g. Watchtower, Celtic house (round) V1, Celtic House (long), Celtic house (round) V2, Celtic house (round) V3, Celtic house (long) with balcony -->
+    <!--
+    <ModOp Type="add" Path="@1602010144/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Buildings › Mud and Stone  (sub-menu 1602010167)  e.g. Small Mud-Brick House, Doors and Entrances, Egyptian Shack, Small Well, Harbour Stall, Narrow alley house -->
+    <!--
+    <ModOp Type="add" Path="@1602010167/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Baths  (sub-menu 1602010177)  e.g. Bathhouse, Water Pavilion, Bathroom end piece, Bathroom main section, Bath pool (large), Rectangular Pool (Filled) -->
+    <!--
+    <ModOp Type="add" Path="@1602010177/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Shrines  (sub-menu 1602010202)  e.g. Sanctuary (Ceres), Sanctuary (Cernunnos), Sanctuary (Epona), Sanctuary (Mars), Sanctuary (Mercury), Sanctuary (Minerva) -->
+    <!--
+    <ModOp Type="add" Path="@1602010202/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Temples  (sub-menu 1602010237)  e.g. Temple of Flora, Temple (Ceres), Temple (Cernunnos), Temple (Epona), Temple (Mars), Temple (Mercury) -->
+    <!--
+    <ModOp Type="add" Path="@1602010237/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Public Buildings  (sub-menu 1602010259)  e.g. Hall of Echoes, Colosseum, Forum Bright Foundation, Dark Foundation Forum, Aleatorium, Vigiles on wooden planks -->
+    <!--
+    <ModOp Type="add" Path="@1602010259/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Latium Production  (sub-menu 1602010288)  e.g. Mine Base Station, Latrunculi workshop, Caelator, Renderer, Tannery, Dyer's workshop -->
+    <!--
+    <ModOp Type="add" Path="@1602010288/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Albion Production  (sub-menu 1602010359)  e.g. Mine Base Station, Tannery, Saltwort burner, Saltwort Collector (Passive), Saltwort Collector Active, Sand Refinery -->
+    <!--
+    <ModOp Type="add" Path="@1602010359/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Aegyptus Production  (sub-menu 1602010426)  e.g. Apiary, Armourer, Artisan Glazier, Bakery, Barley Farm, Barley Farm (Riverbank) -->
+    <!--
+    <ModOp Type="add" Path="@1602010426/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Houses  (sub-menu 1602010510)  e.g. Libertus Residence, Libertus Residence (Shadow of Syrah), Libertus Residence (Painted), Libertus Residence (Hellenic Blue), Libertus Residence (Terracotta), Plebeian Residence -->
+    <!--
+    <ModOp Type="add" Path="@1602010510/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Depot Buildings  (sub-menu 1602010551)  e.g. Trading Office Level 1, Trading Office Level 2, Trading Post Level 3, Office Main Building 1, Office Main Building 2, Office Main Building 3 -->
+    <!--
+    <ModOp Type="add" Path="@1602010551/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Harbor Buildings  (sub-menu 1602010566)  e.g. Nile Boat Shipyard (River), Trading Pier (River), Repair Crane (River), Pyramid Dock, Port of Naukratis, Krokopis -->
+    <!--
+    <ModOp Type="add" Path="@1602010566/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Infrastructure › Bridges and Piers  (sub-menu 1602010577)  e.g. Long Bridge, Short bridge, Large Bridge, Pier platform Trapezoid Large, Pier - Wooden Walkway - Wide (Straight), Narrow (straight) wooden pier -->
+    <!--
+    <ModOp Type="add" Path="@1602010577/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Infrastructure › Quays  (sub-menu 1602010619)  e.g. Caeso Harbor Platform A (XL), Caeso Harbor Platform A (Large), Caeso Harbor Platform A (Medium), Caeso Harbor Platform A (Small), Caeso Harbor Platform B (XL), Caeso Harbor Platform B (Large) -->
+    <!--
+    <ModOp Type="add" Path="@1602010619/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Infrastructure › City Walls  (sub-menu 1602010644)  e.g. Roman Wall, Roman Gateway, Hortical Wall, Gate of Heroes, Oppidum Wall, Druwid's Gate -->
+    <!--
+    <ModOp Type="add" Path="@1602010644/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Infrastructure › Stone Walls  (sub-menu 1602010645)  e.g. Long rock wall, Rock wall Short, Slate wall Long, Slate wall Short, Stone block wall high, Stone block wall High Curve 1 -->
+    <!--
+    <ModOp Type="add" Path="@1602010645/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Infrastructure › Military Walls  (sub-menu 1602010696)  e.g. Stone Wall, Stone Gate, Wall head, Wall Stairs, Harbour Wall (Round 1), Harbour Wall (Round 2) -->
+    <!--
+    <ModOp Type="add" Path="@1602010696/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Infrastructure › Roman Style  (sub-menu 1602010724)  e.g. Small tower with flat roof, Tower (Light), Red Tower, Medium Stone Tower, Large Stone Tower, Syracuse Tower V1 -->
+    <!--
+    <ModOp Type="add" Path="@1602010724/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Infrastructure › Celtic Style  (sub-menu 1602010737)  e.g. Lookout, Wooden tower, Platform tower, Pirate Tower, Wooden Wall Tower V1, Wooden Wall Tower V2 -->
+    <!--
+    <ModOp Type="add" Path="@1602010737/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Infrastructure › Aegyptian Style  (sub-menu 1602010761)  e.g. Temple Wall Tower, Temple Wall Tower (Small), Sanctuary Gate, Sanctuary Main Chamber, Sanctuary Stairs, Sanctuary Pylon -->
+    <!--
+    <ModOp Type="add" Path="@1602010761/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Infrastructure › Aegyptian Style › Temple Roof (Small)  (sub-menu 1602010776)  e.g. Temple Roof Corner (Left), Temple Roof Corner (Right), Temple Roof End, Temple Roof Cornice, Temple Roof (Straight), Temple Roof (Straight, Variant 2) -->
+    <!--
+    <ModOp Type="add" Path="@1602010776/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Infrastructure › Aegyptian Style › Temple Roof (Medium)  (sub-menu 1602010783)  e.g. Temple Roof Corner (Left) (Medium), Temple Roof Corner (Right) (Medium), Temple Roof End (Medium), Temple Roof Cornice (Medium), Temple Roof (Straight) (Medium), Temple Roof (Straight, Variant 2) (Medium) -->
+    <!--
+    <ModOp Type="add" Path="@1602010783/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Infrastructure › Aegyptian Style › Temple Roof (Large)  (sub-menu 1602010790)  e.g. Temple Roof Corner (Left) (Large), Temple Roof Corner (Right) (Large), Temple Roof End (Large), Temple Roof Cornice (Large), Temple Roof (Straight) (Large), Temple Roof (Straight, Variant 2) (Large) -->
+    <!--
+    <ModOp Type="add" Path="@1602010790/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Infrastructure › Stone Platforms  (sub-menu 1602010808)  e.g. Stone Block, Amphitheatre Seating, Stone Stairs (1 Wide, 0.5 Long, 0.5 High), Stone Stairs (1 Wide, 1 Long, 1 High), Stone Stairs (1 Wide, 2 Long, 1 High), Stone Stairs (1 Wide, 3 Long, 2 High) -->
+    <!--
+    <ModOp Type="add" Path="@1602010808/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Infrastructure › Stairs  (sub-menu 1602010836)  e.g. Sanctuary Stairs, Temple Stairs (Narrow), Temple Stairs (Wide), Temple Stairs (Medium), Temple Stairs (Small), Temple Stair Entrance -->
+    <!--
+    <ModOp Type="add" Path="@1602010836/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Infrastructure › Pyramid Construction  (sub-menu 1602010862)  e.g. Great Pyramid (Large), Great Pyramid (Medium), Great Pyramid (Small), Great Pyramid (Tiny), Great Pyramid (Tiny, Floating), Great Pyramid (All Sizes, Offset) -->
+    <!--
+    <ModOp Type="add" Path="@1602010862/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Infrastructure › Moats  (sub-menu 1602010872)  e.g. Moat Curve, Moat End, Moat Long 1, Moat Long 2, Moat Long 3, Moat Long 4 -->
+    <!--
+    <ModOp Type="add" Path="@1602010872/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Infrastructure › Wooden Platforms  (sub-menu 1602010881)  e.g. Wooden Platform 1, Wooden Platform 2, Wooden Platform 3, Wooden Platform 4, Wooden Platform 5, Wooden Platform 6 -->
+    <!--
+    <ModOp Type="add" Path="@1602010881/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Ruins  (sub-menu 1602010902)  e.g. Strange Gate, Secret Stash, Destroyed Harmonia, Ruined Column Hall, Ruins of temple complex, Burnt-out ruins with cascade -->
+    <!--
+    <ModOp Type="add" Path="@1602010902/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- ==================== Props and Decor ==================== -->
+
+    <!-- Props and Decor › Market › Tents  (sub-menu 1602010939)  e.g. Noble Sunshade, Triangular sunshade, Small grey-blue pergola, Small Green Pergola, Pergola Yellow Small V1, Pergola Yellow V1 -->
+    <!--
+    <ModOp Type="add" Path="@1602010939/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Market › Stalls  (sub-menu 1602010971)  e.g. Common Market Stall, Common Market Stall, Common Market Stall, Traders' stand, Blacksmith's Stand, Fish stall -->
+    <!--
+    <ModOp Type="add" Path="@1602010971/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Market › Displays  (sub-menu 1602010994)  e.g. Market Table with Vegetable Boxes, Market Shelf, Oyster bank, Brooch Display, Fresh Fish Rack, Mosaic Table -->
+    <!--
+    <ModOp Type="add" Path="@1602010994/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Market › Buildings (Market)  (sub-menu 1602011025)  e.g. Albion Market Building, Market building Latium V3, Market Canopy V1, Market Canopy V2, Market, Market Canopy (Long) -->
+    <!--
+    <ModOp Type="add" Path="@1602011025/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Market › Sun Sails  (sub-menu 1602011031)  e.g. Sun Canopy (Long), Sun Canopy (Medium), Sun Canopy (Corner), Sun Sail 1, Sun Sail 2, Sun Sail 2 (Blue) -->
+    <!--
+    <ModOp Type="add" Path="@1602011031/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Market › Pergola  (sub-menu 1602011040)  e.g. Striped Canopy, Purple Sail Shade, Low Awning Frame, Golden Canopy, Striped Sail Shade, Orange Sail Shade -->
+    <!--
+    <ModOp Type="add" Path="@1602011040/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Statues › Emperors  (sub-menu 1602011064)  e.g. Imperator Augustus, Imperator Tiberius, Imperator Germanicus, Imperator Claudius, Imperator Nero, Imperator Vespasianus -->
+    <!--
+    <ModOp Type="add" Path="@1602011064/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Statues › Generals and Consuls  (sub-menu 1602011072)  e.g. Lucius Quinctius Cincinnatus, Manius Curius Dentatus, Quintus Fabius Maximus Verrucosus, Marcus Claudius Marcellus, Publius Cornelius Scipio Africanus, Publius Cornelius Scipio Aemilianus -->
+    <!--
+    <ModOp Type="add" Path="@1602011072/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Statues › Philosophers and Writers  (sub-menu 1602011076)  e.g. Homerus, Herodotus, Thucydides, Socrates, Plato, Diogenes -->
+    <!--
+    <ModOp Type="add" Path="@1602011076/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Statues › Gods  (sub-menu 1602011078)  e.g. Python and Apollo, Apollo, Statue of Artemis Kalliste, Statue of Asclepios, Pallas Athena, Bacchus -->
+    <!--
+    <ModOp Type="add" Path="@1602011078/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Statues › Aegyptian Gods  (sub-menu 1602011096)  e.g. Pharaoh Statue, Afterlife Statue, Statue of Sobek, Statue of a Pharao -->
+    <!--
+    <ModOp Type="add" Path="@1602011096/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Statues › Myths and Legends  (sub-menu 1602011100)  e.g. Statue of Leonidas, Statue of Kassandra, Nymphaeus's Final Pose, Aegyptian Sphinx, Guardian of Nehebkau, Menelaus Patrocli -->
+    <!--
+    <ModOp Type="add" Path="@1602011100/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Statues › King Numa's Family  (sub-menu 1602011117)  e.g. King Numa's Daughter, King Numa's Daughter (Pedestal), King Numa's Son, King Numa's Son (Pedestal), Numa's Water Bearer, Numa's Water Bearer (Pedestal) -->
+    <!--
+    <ModOp Type="add" Path="@1602011117/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Statues › Citizens and Figures  (sub-menu 1602011128)  e.g. Weary Boxer, Statue of Penelope, Chariots of Conquest, Community statue, Community Statue, Romano-Celtic Man (Bronze) -->
+    <!--
+    <ModOp Type="add" Path="@1602011128/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Statues › Animals  (sub-menu 1602011156)  e.g. Lion statue, marble, Golden Lion Statue, Lion statue, Lion statue gold small, Golden Watchdog, Dog statue (marble) -->
+    <!--
+    <ModOp Type="add" Path="@1602011156/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Fences  (sub-menu 1602011173)  e.g. Roman Wall, Roman Wall (Edge), Hortical Wall, Oppidum Wall, Wall of the Domus, Dry-Stone Wall -->
+    <!--
+    <ModOp Type="add" Path="@1602011173/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Columns  (sub-menu 1602011195)  e.g. Pillar of Pharos, Anno Column, Caeso Column, Column of Honor, Yellow Marble, Wooden Post and Totem Pole, Porphyry Column -->
+    <!--
+    <ModOp Type="add" Path="@1602011195/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Colonnades  (sub-menu 1602011224)  e.g. Slender Colonnade, Broad Colonnade, Wooden Colonnade, Colonnade V1, Colonnade Albion Long, Colonnade Albion Short -->
+    <!--
+    <ModOp Type="add" Path="@1602011224/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Gates  (sub-menu 1602011264)  e.g. Arc de Triomphe, Memorial arch, Opulent Arch, Caeso Gate (Large), Caeso Gate (Medium), Caeso Gate (Small) -->
+    <!--
+    <ModOp Type="add" Path="@1602011264/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Banners  (sub-menu 1602011276)  e.g. Small banner, Banner (Calidus), Player logo banner, Banner (Latium), Battle standard, Calidus flag red -->
+    <!--
+    <ModOp Type="add" Path="@1602011276/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Fountains  (sub-menu 1602011301)  e.g. Pool of Virtue, Basin of Virtue, Small fire hydrant, Neptune Fountain, Shell-shaped fountain, Statue Fountain -->
+    <!--
+    <ModOp Type="add" Path="@1602011301/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Tables  (sub-menu 1602011314)  e.g. Siesta benches, Town-Crier, Barbecue Area, Banquet Tables, Wooden Bench, Marble Bench -->
+    <!--
+    <ModOp Type="add" Path="@1602011314/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Workshop  (sub-menu 1602011343)  e.g. Spinning Wheel, Tallow Melting Furnace, Small melting furnace, Large Melting Furnace, Mason's table, Stonemason's table V1 -->
+    <!--
+    <ModOp Type="add" Path="@1602011343/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Goods › Food and Produce  (sub-menu 1602011376)  e.g. Vegetable Baskets, Vegetable Displays, Fruit Heap, Hippo Meat, Sturgeon, Mackerel basket -->
+    <!--
+    <ModOp Type="add" Path="@1602011376/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Goods › Sacks and Baskets  (sub-menu 1602011385)  e.g. Sacks, Baskets, Wool Baskets, Scroll basket, Birdcages -->
+    <!--
+    <ModOp Type="add" Path="@1602011385/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Goods › Textiles and Rope  (sub-menu 1602011391)  e.g. Fabric Boxes, Fabric Piles, Cloth Rolls, Clothesline, Cloth stand, Hanging Cloth -->
+    <!--
+    <ModOp Type="add" Path="@1602011391/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Goods › Building Materials  (sub-menu 1602011402)  e.g. Tile and Brick Piles, Brick Shelves, Brick Stacks, Marble Blocks, Limestone, Stone Pile -->
+    <!--
+    <ModOp Type="add" Path="@1602011402/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Goods › Metals and Ore  (sub-menu 1602011416)  e.g. Coal, Metal Bars, Copper Ore Heap, Tin Ore Heap -->
+    <!--
+    <ModOp Type="add" Path="@1602011416/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Goods › Merchandise and Furnishings  (sub-menu 1602011421)  e.g. Merchandise, Mosaic Pieces, Idols, Wheel stack, Scroll Shelves, Cupboards and Shelves -->
+    <!--
+    <ModOp Type="add" Path="@1602011421/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Goods › Miscellaneous  (sub-menu 1602011434)  e.g. Stage Director, Picnic on the beach, Manx bell, Ship cascade, Bard Stage, Hospital stretcher -->
+    <!--
+    <ModOp Type="add" Path="@1602011434/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Goods › Boxes  (sub-menu 1602011446)  e.g. Open box, Open box (bread), Open box (large), Open box (grain), Box (writings), Medium box -->
+    <!--
+    <ModOp Type="add" Path="@1602011446/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Goods › Barrels  (sub-menu 1602011483)  e.g. Stack of barrels, Barrel (vegetables), Barrel Sealed, Barrel (apples), Barrel Stack V1, Barrel Stack V2 -->
+    <!--
+    <ModOp Type="add" Path="@1602011483/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Goods › Amphoras  (sub-menu 1602011501)  e.g. Amphora shelf V1, Amphora Rack V2, Amphora shelf V3, Amphora shelf V4, Amphora shelf V5, Amphora shelf V6 -->
+    <!--
+    <ModOp Type="add" Path="@1602011501/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Goods › Carts  (sub-menu 1602011527)  e.g. Handcart, Overturned cart, Celtic beer cart, Cheese market cart, Decorated wooden cart, Market cart V1 -->
+    <!--
+    <ModOp Type="add" Path="@1602011527/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Visual and Animated Effects  (sub-menu 1602011549)  e.g. Confetti rain, Light confetti rain, Fog Cloud, Mill wheel (glass melter), Immram Quarter, Is-Geirr Immram Quarter -->
+    <!--
+    <ModOp Type="add" Path="@1602011549/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Fire  (sub-menu 1602011567)  e.g. Burnt pyre, Celtic fire ornament, Fire basket V1, Fire basket V2, Fire basket stand round, Fire basket stand long -->
+    <!--
+    <ModOp Type="add" Path="@1602011567/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Harbor Exclusive › Ships  (sub-menu 1602011592)  e.g. Calidus Flagship, Concordia's Flagship, Tarragon Flagship, False Imperial Ship, Diana's Ship, Elephant Ship -->
+    <!--
+    <ModOp Type="add" Path="@1602011592/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Harbor Exclusive › Castaways  (sub-menu 1602011608)  e.g. Drifting Shipwrecked Person 01, Drifting shipwrecked person 02, Drifting shipwrecked person 03, Drifting Shipwrecked People 01, Drifting Shipwrecked People 02, Group of shipwrecked people adrift -->
+    <!--
+    <ModOp Type="add" Path="@1602011608/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Harbor Exclusive › Boats  (sub-menu 1602011617)  e.g. Fishing boat with anglers, Fishing Boat (Light) 1, Fishing Boat (Light) 2, Buoy, Dinghy 1, Dinghy 2 -->
+    <!--
+    <ModOp Type="add" Path="@1602011617/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Harbor Exclusive › Cranes  (sub-menu 1602011626)  e.g. Large harbor crane, Small harbor crane, Harbor crane, medium, River Gold Crane, Platform crane, Cypress wood crane -->
+    <!--
+    <ModOp Type="add" Path="@1602011626/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Harbor Exclusive › Objects (Harbor)  (sub-menu 1602011639)  e.g. Fishing Net 1, Fishing Net 2, Fishing Net 3 -->
+    <!--
+    <ModOp Type="add" Path="@1602011639/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › People › Latium Citizens  (sub-menu 1602011644)  e.g. Concordia, Ben Baalion, Caeso, Diana, Limestone Workers, Lucius -->
+    <!--
+    <ModOp Type="add" Path="@1602011644/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › People › Albion Citizens  (sub-menu 1602011669)  e.g. Athr, Celtic Animal Keeper, Celtic Citizen, Cheese hunter, Druid, Priestess -->
+    <!--
+    <ModOp Type="add" Path="@1602011669/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › People › Aegyptus Citizens  (sub-menu 1602011682)  e.g. Egyptian Priestess, Egyptian Priest, Citizen, Heron -->
+    <!--
+    <ModOp Type="add" Path="@1602011682/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › People › Festive Chariots  (sub-menu 1602011687)  e.g. Emperor Servius' Carriage, Cereswagen, Cernunnoswagen, Epona wagon, Gladiator chariot, Mars wagon -->
+    <!--
+    <ModOp Type="add" Path="@1602011687/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › People › Bathers  (sub-menu 1602011706)  e.g. Bather, Mud Bathers, Mud bath Celts, Swimmer, Swimmers -->
+    <!--
+    <ModOp Type="add" Path="@1602011706/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › People › Children  (sub-menu 1602011712)  e.g. Child, Child (Aegyptus), Bored Child, Children Playing Tag, Children Play-Fighting -->
+    <!--
+    <ModOp Type="add" Path="@1602011712/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › People › Mounted Citizens  (sub-menu 1602011718)  e.g. Priest-Rider, Citizen-Rider, Camel Riders, Celtic Riders, Solo Rider, Camel Rider Procession -->
+    <!--
+    <ModOp Type="add" Path="@1602011718/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › People › Priests / Festive Group  (sub-menu 1602011727)  e.g. Nun group, Priest group drumming, Priest group (Mars), Priest Protection, Citizen drummer, Citizen banner bearer -->
+    <!--
+    <ModOp Type="add" Path="@1602011727/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › People › Workers  (sub-menu 1602011746)  e.g. Beekeeper, Celtic diver, Insurgent group, Grape Stompers, Load carrier, Sabotage witnesses -->
+    <!--
+    <ModOp Type="add" Path="@1602011746/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › People › Special  (sub-menu 1602011792)  e.g. Admirers, Protest group, Sick Citizens, Scout with donkey, Crowd of Councillors, Councillors' Group -->
+    <!--
+    <ModOp Type="add" Path="@1602011792/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Military › Buildings (Military)  (sub-menu 1602011866)  e.g. Training Ground, Military turret V1, Military turret V2, Barracks (Greek-Roman), Equitum Campus (Greek-Roman), Siege Workshop (Greek-Roman) -->
+    <!--
+    <ModOp Type="add" Path="@1602011866/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Military › Troops  (sub-menu 1602011873)  e.g. Auxiliary troops, Auxiliary Command, Centurion Group V1, Centurion Group V2, Centurion Group V3, Cohort -->
+    <!--
+    <ModOp Type="add" Path="@1602011873/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Military › Camps  (sub-menu 1602011904)  e.g. Extension tent, player color, Black Extension Tent, Gold extension tent, Bordeaux extension tent, Purple/Silver Extension Tent, Barracks -->
+    <!--
+    <ModOp Type="add" Path="@1602011904/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Military › Soldiers  (sub-menu 1602011933)  e.g. Archer 1, Archery Officer, Archer (stationary) 1, Archer (stationary) 2, Athr Cavalry, Auxiliary 1 -->
+    <!--
+    <ModOp Type="add" Path="@1602011933/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Military › Misc (Military)  (sub-menu 1602012014)  e.g. Anvil V1, Anvil V2, Celtic prisoner, Archery training, Shooting exercise 2 (Pin), Armor Stand V1 -->
+    <!--
+    <ModOp Type="add" Path="@1602012014/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- ==================== Nature ==================== -->
+
+    <!-- Nature › Flowers and Bushes › Landscaping Patterns  (sub-menu 1602012057)  e.g. Wild Poppies, Sunny Alkanet, Dandelion Patch, Overgrowth, Lilac Wildflowers, Blooming Shrubs -->
+    <!--
+    <ModOp Type="add" Path="@1602012057/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Flowers and Bushes › Wild Flowers  (sub-menu 1602012058)  e.g. White flower bush, Yellow flower bush, Red flower bush, Blue flower bush, Purple flower bush, Wildflowers White -->
+    <!--
+    <ModOp Type="add" Path="@1602012058/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Flowers and Bushes › Flower Beds  (sub-menu 1602012085)  e.g. White rock garden, Rock garden yellow, Red rock garden, Blue rock garden, Purple rock garden, Egyptian Flower Bed -->
+    <!--
+    <ModOp Type="add" Path="@1602012085/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Flowers and Bushes › Flower Decor  (sub-menu 1602012092)  e.g. Yellow flower pot, Purple flower pot, Red flower pot, Violet flower box, Plant Pots, Palm tree planter -->
+    <!--
+    <ModOp Type="add" Path="@1602012092/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Flowers and Bushes › Bushes  (sub-menu 1602012103)  e.g. Wild Bush, Wild Shrub, Fern, Dark Ground Cover, Small Bush, Large Bush -->
+    <!--
+    <ModOp Type="add" Path="@1602012103/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Flowers and Bushes › Hedges  (sub-menu 1602012126)  e.g. Trimmed Hedge, Hedge, Egyptian Hedge, Gambling House Hedge, Gambling House Hedge Corner -->
+    <!--
+    <ModOp Type="add" Path="@1602012126/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Flowers and Bushes › Grasses  (sub-menu 1602012131)  e.g. Grass sporadically small, Grass (Flowering), Grass (Normal), Grass Strong Large, Reeds, Dyer's Rocket Plants -->
+    <!--
+    <ModOp Type="add" Path="@1602012131/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Flowers and Bushes › Water Plants  (sub-menu 1602012139)  e.g. Algae, River Grass, Flowing Water Plant, River Weeds, Lotus, Papyrus -->
+    <!--
+    <ModOp Type="add" Path="@1602012139/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Planter Boxes  (sub-menu 1602012153)  e.g. Planter Box (Marble), Large Planter Box (Marble), Extra Large Planter Box (Marble), Planter Box (Stone), Large Planter Box (Stone), Extra Large Planter Box (Stone) -->
+    <!--
+    <ModOp Type="add" Path="@1602012153/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Trees › Landscaping Patterns  (sub-menu 1602012172)  e.g. Ambrosian Forest, Celtic Forest, Oasis Overgrowth, Exotic Garden, Springtime Garden, Cypress Garden -->
+    <!--
+    <ModOp Type="add" Path="@1602012172/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Trees › Latium Trees  (sub-menu 1602012173)  e.g. Cypress Garden, Pine Garden, Springtime Garden, Ambrosian Forest, Holy Olive Tree, Holy Olive Tree (Dark) -->
+    <!--
+    <ModOp Type="add" Path="@1602012173/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Trees › Albion Trees  (sub-menu 1602012193)  e.g. Celtic Forest, Ash, Beech (Forest Green), Beech (Dark Green), Beech (Dark Green, Tall), Beech (Light Green) -->
+    <!--
+    <ModOp Type="add" Path="@1602012193/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Trees › Aegyptus Trees  (sub-menu 1602012209)  e.g. Oasis Overgrowth, Exotic Garden, Exotic Fern Garden, Date Palms, Date Palm (Dark), Fern Palm -->
+    <!--
+    <ModOp Type="add" Path="@1602012209/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Trees › Palms  (sub-menu 1602012235)  e.g. Date Palm (Dark), Fern Palm, Coconut Palm, Palm (Light), Palm (Dark), Palm (Leaning) -->
+    <!--
+    <ModOp Type="add" Path="@1602012235/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Trees › Olive  (sub-menu 1602012236)  e.g. Holy Olive Tree, Holy Olive Tree (Dark), Olive Tree (Small), Olive Tree (Small, Dark), Olive Tree (Large), Olive Tree (Large, Dark) -->
+    <!--
+    <ModOp Type="add" Path="@1602012236/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Trees › Cypress  (sub-menu 1602012237)  e.g. Cypress A (Medium), Cypress B (Medium), Cypress C (Small), Cypress D (Small), Cypress E (Small) -->
+    <!--
+    <ModOp Type="add" Path="@1602012237/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Trees › Pine  (sub-menu 1602012238)  e.g. Maritime Pine (Large), Maritime Pine (Medium), Maritime Pine (Dead), Stone Pine (Tall), Stone Pine (Large), Stone Pine (Dark) -->
+    <!--
+    <ModOp Type="add" Path="@1602012238/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Trees › Beech  (sub-menu 1602012239)  e.g. Beech (Forest Green), Beech (Dark Green), Beech (Dark Green, Tall), Beech (Light Green), Beech (Light Green, Tall), Beech (Red) -->
+    <!--
+    <ModOp Type="add" Path="@1602012239/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Trees › Oak  (sub-menu 1602012240)  e.g. Oak, Oak (Cernunnos Cult), Oak (Decorated), Sacred Celtic Tree, Sacred Celtic Tree (Festive) -->
+    <!--
+    <ModOp Type="add" Path="@1602012240/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Trees › Deciduous  (sub-menu 1602012241)  e.g. Ash, Birch, Elm -->
+    <!--
+    <ModOp Type="add" Path="@1602012241/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Trees › Trees (+1)  (sub-menu 1602012242)  e.g. Laurel Tree (+1), Date Palm (Dark) (+1), Fern Palm (+1), Coconut Palm (+1), Palm (Light) (+1), Palm (Dark) (+1) -->
+    <!--
+    <ModOp Type="add" Path="@1602012242/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Trees › Trees (+2)  (sub-menu 1602012277)  e.g. Laurel Tree (+2), Date Palm (Dark) (+2), Fern Palm (+2), Coconut Palm (+2), Palm (Light) (+2), Palm (Dark) (+2) -->
+    <!--
+    <ModOp Type="add" Path="@1602012277/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Trees › Trees (+3)  (sub-menu 1602012312)  e.g. Laurel Tree (+3), Date Palm (Dark) (+3), Fern Palm (+3), Coconut Palm (+3), Palm (Light) (+3), Palm (Dark) (+3) -->
+    <!--
+    <ModOp Type="add" Path="@1602012312/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Marsh  (sub-menu 1602014041)  e.g. Marsh Floor, Marsh Patches, Light Reed Ground, Reed Ground, Mud, Wet Mud -->
+    <!--
+    <ModOp Type="add" Path="@1602014041/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Mountains and Rocks › Mountain Slots  (sub-menu 1602012348)  e.g. Mountain Slot (Latium), Mountain Slot (Vulcanos), Petrified Gorgo, Sisyphus, Petrified Gorgo, Sisyphus -->
+    <!--
+    <ModOp Type="add" Path="@1602012348/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Mountains and Rocks › Basalt  (sub-menu 1602012352)  e.g. Albion Basalt Spire, Albion Basalt Plateau (Small), Albion Basalt Plateau Large, Albion Basalt Flat -->
+    <!--
+    <ModOp Type="add" Path="@1602012352/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Mountains and Rocks › Obsidian and Volcanic Rock  (sub-menu 1602012357)  e.g. Obsidian Splitter 01, Obsidian Splitter 02, Obsidian Splitter 04, Obsidian Splitter 04, Obsidian shards tiny, Obsidian Heaps -->
+    <!--
+    <ModOp Type="add" Path="@1602012357/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Mountains and Rocks › Small Dark Rocks  (sub-menu 1602012368)  e.g. Dark Boulder Small 01, Dark Boulder Small 02, Dark Boulder Small 03, Dark Boulder Small 04, Dark Stone Chunk Small 01, Dark Stone Chunk Small 02 -->
+    <!--
+    <ModOp Type="add" Path="@1602012368/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Mountains and Rocks › Small Rocks  (sub-menu 1602012385)  e.g. Small rock formation Large, Small rock formation, wide, Small rock formation, compact, Small pyramid-shaped rock formation, Small rock formation block, Small rock formation Long -->
+    <!--
+    <ModOp Type="add" Path="@1602012385/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Mountains and Rocks › Light Rocks  (sub-menu 1602012405)  e.g. Bright rock needle compact, Light rock needle, slender, Bright rock pinnacle, stepped, Bright rock needle, pointed, Bright rock pinnacle, steep, Bright rock, rugged, wide -->
+    <!--
+    <ModOp Type="add" Path="@1602012405/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Mountains and Rocks › Mountains (Shifted)  (sub-menu 1602012430)  e.g. Bright rock needle compact (S), Light rock needle, slim (S), Bright rock needle, stepped (S), Bright rock needle Spitz (S), Bright rock pinnacle, steep (S), Bright rock, rugged, wide (S) -->
+    <!--
+    <ModOp Type="add" Path="@1602012430/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Mountains and Rocks › Mountains (Vertical Placement) › Mountains (+1)  (sub-menu 1602012501)  e.g. Bright rock needle compact (+1), Light rock needle, slender (+1), Bright rock pinnacle, stepped (+1), Bright rock needle, pointed (+1), Bright rock pinnacle, steep (+1), Bright rock, rugged, wide (+1) -->
+    <!--
+    <ModOp Type="add" Path="@1602012501/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Mountains and Rocks › Mountains (Vertical Placement) › Mountains (+2)  (sub-menu 1602012571)  e.g. Bright rock needle compact (+2), Light rock needle, slender (+2), Bright rock pinnacle, stepped (+2), Bright rock needle, pointed (+2), Bright rock pinnacle, steep (+2), Bright rock, rugged, wide (+2) -->
+    <!--
+    <ModOp Type="add" Path="@1602012571/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Mountains and Rocks › Mountains (Vertical Placement) › Mountains (+3)  (sub-menu 1602012641)  e.g. Bright rock needle compact (+3), Light rock needle, slender (+3), Bright rock pinnacle, stepped (+3), Bright rock needle, pointed (+3), Bright rock pinnacle, steep (+3), Bright rock, rugged, wide (+3) -->
+    <!--
+    <ModOp Type="add" Path="@1602012641/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Mountains and Rocks › Overgrown Rocks  (sub-menu 1602012711)  e.g. Light-colored, overgrown rock peak, Light-colored, overgrown rock massif, Light-colored, overgrown rock plateau, Light-colored, overgrown rock, small, Large, light-colored, overgrown rock, Light-colored, overgrown rock, steep -->
+    <!--
+    <ModOp Type="add" Path="@1602012711/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Mountains and Rocks › Dark Rocks  (sub-menu 1602012724)  e.g. Celtic rock pillar, stepped, Celtic rock pillar Broad, Celtic rock pillar high, Celtic rock pillar massif, Celtic boulder, slanting, Celtic rock massif -->
+    <!--
+    <ModOp Type="add" Path="@1602012724/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Mountains and Rocks › Mines  (sub-menu 1602012758)  e.g. Iron ore mine, Limestone Block, Compact limestone blocks, Marble mine, Mineral Mine, Gold ore mining river -->
+    <!--
+    <ModOp Type="add" Path="@1602012758/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Mountains and Rocks › Desert Rocks  (sub-menu 1602012774)  e.g. Desert Cliff 1A, Desert Cliff 1B, Desert Cliff 1C, Desert Cliff 2A, Desert Cliff 2B, Desert Cliff 2C -->
+    <!--
+    <ModOp Type="add" Path="@1602012774/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Shrines and Groves › Stone Structures  (sub-menu 1602012797)  e.g. Stone circle with column, Small ritual site, Burial mound 1, Burial mound 2, Public Hill, Stone of Storms -->
+    <!--
+    <ModOp Type="add" Path="@1602012797/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Shrines and Groves › Menhirs  (sub-menu 1602012819)  e.g. Menhir on a base stone, Menhir Mighty, Menhir stump, Menhir Point, Menhir Slim, Menhir Decorated -->
+    <!--
+    <ModOp Type="add" Path="@1602012819/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Shrines and Groves › Groves  (sub-menu 1602012834)  e.g. Sacred Celtic Tree, Sacred Celtic Tree (Festive), Sacred Celtic Tree Variant 1, Sacred Celtic Tree Variant 2, Sacred Celtic Tree Variant 3, Sacred Grove -->
+    <!--
+    <ModOp Type="add" Path="@1602012834/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Agriculture › Single Animals  (sub-menu 1602012842)  e.g. Wild Boar (Small) 1, Wild Boar (Small) 2, Large Dark Wild Boar, Wild Boar (Large, Light), Cow Elsa, Cow Clarabella -->
+    <!--
+    <ModOp Type="add" Path="@1602012842/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Agriculture › Group Animals  (sub-menu 1602012867)  e.g. Herd of Pigs, Herd of Horses, Pony herd, Wild boar family, Group of Deer, Sheep Herd -->
+    <!--
+    <ModOp Type="add" Path="@1602012867/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Agriculture › Fields  (sub-menu 1602012874)  e.g. Polygon Pasture Egyptian Fence, Polygon Pasture Greco Roman Fence, Hopfenfeld 01, Hopfenfeld 02, Hopfenfeld 03, Cypress field 1x1 -->
+    <!--
+    <ModOp Type="add" Path="@1602012874/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Agriculture › Farm Buildings  (sub-menu 1602012919)  e.g. Beehive, Horse pasture, Pig Pasture, Sheep Pasture, Swamp aurochs, Swamp beaver -->
+    <!--
+    <ModOp Type="add" Path="@1602012919/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Agriculture › Agriculture Objects  (sub-menu 1602012949)  e.g. Haystack 01, Haystack 02, Hay bale 01, Hay bales 02, Hay block, Hay roll 01 -->
+    <!--
+    <ModOp Type="add" Path="@1602012949/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Nature › Ground Textures  (sub-menu 1602012978)  e.g. Dirt Small 01, Dirt Small 02, Dirt Small 03, Meteorite impact, Light Soil Patch (Small), Large patch of bright earth -->
+    <!--
+    <ModOp Type="add" Path="@1602012978/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- ==================== Ground Patterns ==================== -->
+
+    <!-- Ground Patterns › Floors › Marble  (sub-menu 1602012993)  e.g. Marble Flagstone, Marble Flagstone (Under Building), Marble Flagstone (Spillover), Marble Slabs, Marble Slabs (Under Building), Marble Tiles -->
+    <!--
+    <ModOp Type="add" Path="@1602012993/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Floors › Light Stone  (sub-menu 1602013003)  e.g. Paved Stone, Paved Stone (Under Building), Paved Stone (Spillover), Limestone Flagstone, Limestone Flagstone (Under Building), Flagstone -->
+    <!--
+    <ModOp Type="add" Path="@1602013003/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Floors › Sandstone  (sub-menu 1602013016)  e.g. Aegyptian Paved Stone, Aegyptian Paved Stone (Under Building), Aegyptian Paved Stone (Spillover), Sunkissed Stone, Sunkissed Stone (Under Building), Sandstone Flagstone -->
+    <!--
+    <ModOp Type="add" Path="@1602013016/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Floors › Dark Stone  (sub-menu 1602013030)  e.g. Granite Flagstone, Granite Flagstone (Under Building), Dark Granite, Dark Granite (Under Building), Granite, Granite (Under Building) -->
+    <!--
+    <ModOp Type="add" Path="@1602013030/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Floors › Geometric Mosaics  (sub-menu 1602013039)  e.g. Cobbled Mosaic, Cobbled Mosaic (Under Building), Chequered Mosaic, Chequered Mosaic (Under Building), Ruby Mosaic, Ruby Mosaic (Under Building) -->
+    <!--
+    <ModOp Type="add" Path="@1602013039/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Floors › Artistic Mosaics  (sub-menu 1602013068)  e.g. Papyrus Mosaic, Papyrus Mosaic (Under Building), Purple Papyrus Mosaic, Purple Papyrus Mosaic (Under Building), Purple Florals, Purple Florals (Under Building) -->
+    <!--
+    <ModOp Type="add" Path="@1602013068/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Floors › Earth and Grass  (sub-menu 1602013081)  e.g. Short Grass, Short Grass (Under Building), Hard Earth, Hard Earth (Under Building), Muddy Ground, Muddy Ground (Under Building) -->
+    <!--
+    <ModOp Type="add" Path="@1602013081/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Floors › Tesserae Mosaics  (sub-menu 1602013088)  e.g. Lavish Garden Mosaic, Latium Mosaic, Sol Magnificus Mosaic, Sacred Tree Mosaic, Stone Circle Tesserae, Mosaic Circle 01 -->
+    <!--
+    <ModOp Type="add" Path="@1602013088/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Roads › Marble  (sub-menu 1602013097)  e.g. Marble Flagstone Road, Marble Tiles Road, Irregular Marble Tiles Road -->
+    <!--
+    <ModOp Type="add" Path="@1602013097/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Roads › Light Stone  (sub-menu 1602013101)  e.g. Limestone Flagstone Road, Flagstone Road, Sunkissed Stone Road, Sandstone Flagstone Road, Brick Road, Irregular Flagstone Road -->
+    <!--
+    <ModOp Type="add" Path="@1602013101/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Roads › Dark Stone  (sub-menu 1602013111)  e.g. Granite Flagstone Road, Dark Granite Road, Granite Road, Dark Sandstone Flagstone Road, Ancient Stone Road, Obsidian Tiles Road -->
+    <!--
+    <ModOp Type="add" Path="@1602013111/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Roads › Mosaics  (sub-menu 1602013118)  e.g. Cobbled Mosaic Road, Chequered Mosaic Road, Ruby Mosaic Road, Ruby Mosaic Compressed Road, Fading Mosaic Road, Solar Mosaic Road -->
+    <!--
+    <ModOp Type="add" Path="@1602013118/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Roads › Earth and Grass  (sub-menu 1602013140)  e.g. Short Grass Road, Hard Earth Road, Muddy Ground Road, Shrubbery Road, Grassy Pavement Road -->
+    <!--
+    <ModOp Type="add" Path="@1602013140/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- ==================== Optional: hide your own menu ==================== -->
+    <!-- If your mod has its own build-menu entry, remove it while Consolidated Menus is active so your assets do not show twice.
+         Use the GUID of YOUR menu and the menu it sits in (14194 = Latium build bar, 96841 = Albion, 153558 = Aegyptus,
+         or the game sub-menu you added it to).
+    <ModOp Type="remove" Path="@14194/ConstructionCategory/BuildingList/Item[Building='YOUR_MENU_GUID']" />
+    -->
+  </Group>
+</ModOps>

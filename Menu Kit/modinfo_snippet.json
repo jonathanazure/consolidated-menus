@@ -1,0 +1,6 @@
+{
+  "Dependencies": {
+    "Optional": [ "consolidated-menus" ],
+    "LoadAfter": [ "consolidated-menus" ]
+  }
+}
