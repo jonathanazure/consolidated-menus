@@ -8,7 +8,7 @@
 | `modinfo_snippet.json` | The two lines your `modinfo.json` needs. |
 | `Example Mod - Kit Statues/` | A complete small mod using the kit (rename `modinfo.json.example` to `modinfo.json` to try it). |
 
-The **Menu Guide** spreadsheet shows every menu with its icon, GUID and everything already in it, which is the easiest way to choose where your assets belong. Once your mod uses the kit, add your assets to it too (step 5):
+The **Menu Guide** spreadsheet shows every menu with its icon, GUID and everything already in it, which is the easiest way to choose where your assets belong. Please add your assets to the Menu Guide google spreadsheet so we can all stay organized.
 https://docs.google.com/spreadsheets/d/1slqzaGwDEkx9HxnoajmIwQUe5s1DnsIdskLZGO5B09Y/edit?gid=829722869#gid=829722869
 
 ## Quick start
