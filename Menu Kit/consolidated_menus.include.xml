@@ -395,7 +395,7 @@
     </ModOp>
     -->
 
-    <!-- Props and Decor › Banners  (sub-menu 1602011276)  e.g. Small banner, Banner (Calidus), Player logo banner, Banner (Latium), Battle standard, Calidus flag red -->
+    <!-- Props and Decor › Banners  (sub-menu 1602011276)  e.g. Small banner, Banner (Calidus), Player logo banner, Banner (Latium), Battle standard, Calidus Flag -->
     <!--
     <ModOp Type="add" Path="@1602011276/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
@@ -500,7 +500,7 @@
     </ModOp>
     -->
 
-    <!-- Props and Decor › Visual and Animated Effects  (sub-menu 1602011549)  e.g. Confetti rain, Light confetti rain, Fog Cloud, Mill wheel (glass melter), Immram Quarter, Is-Geirr Immram Quarter -->
+    <!-- Props and Decor › Visual and Animated Effects  (sub-menu 1602011549)  e.g. Confetti rain, Light confetti rain, Fog Cloud, Mill wheel (glass melter), Mill wheel (grain mill), Volcano Lights -->
     <!--
     <ModOp Type="add" Path="@1602011549/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
@@ -943,35 +943,35 @@
     </ModOp>
     -->
 
-    <!-- Nature › Agriculture › Single Animals  (sub-menu 1602012842)  e.g. Wild Boar (Small) 1, Wild Boar (Small) 2, Large Dark Wild Boar, Wild Boar (Large, Light), Cow Elsa, Cow Clarabella -->
+    <!-- Nature › Farm › Single Animals  (sub-menu 1602012842)  e.g. Wild Boar (Small) 1, Wild Boar (Small) 2, Large Dark Wild Boar, Wild Boar (Large, Light), Cow Elsa, Cow Clarabella -->
     <!--
     <ModOp Type="add" Path="@1602012842/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
 
-    <!-- Nature › Agriculture › Group Animals  (sub-menu 1602012867)  e.g. Herd of Pigs, Herd of Horses, Pony herd, Wild boar family, Group of Deer, Sheep Herd -->
+    <!-- Nature › Farm › Group Animals  (sub-menu 1602012867)  e.g. Herd of Pigs, Herd of Horses, Pony herd, Wild boar family, Group of Deer, Sheep Herd -->
     <!--
     <ModOp Type="add" Path="@1602012867/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
 
-    <!-- Nature › Agriculture › Fields  (sub-menu 1602012874)  e.g. Polygon Pasture Egyptian Fence, Polygon Pasture Greco Roman Fence, Hopfenfeld 01, Hopfenfeld 02, Hopfenfeld 03, Cypress field 1x1 -->
+    <!-- Nature › Farm › Fields  (sub-menu 1602012874)  e.g. Polygon Pasture Egyptian Fence, Polygon Pasture Greco Roman Fence, Hopfenfeld 01, Hopfenfeld 02, Hopfenfeld 03, Cypress field 1x1 -->
     <!--
     <ModOp Type="add" Path="@1602012874/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
 
-    <!-- Nature › Agriculture › Farm Buildings  (sub-menu 1602012919)  e.g. Beehive, Horse pasture, Pig Pasture, Sheep Pasture, Swamp aurochs, Swamp beaver -->
+    <!-- Nature › Farm › Farm Buildings  (sub-menu 1602012919)  e.g. Beehive, Horse pasture, Pig Pasture, Sheep Pasture, Swamp aurochs, Swamp beaver -->
     <!--
     <ModOp Type="add" Path="@1602012919/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
 
-    <!-- Nature › Agriculture › Agriculture Objects  (sub-menu 1602012949)  e.g. Haystack 01, Haystack 02, Hay bale 01, Hay bales 02, Hay block, Hay roll 01 -->
+    <!-- Nature › Farm › Agriculture Objects  (sub-menu 1602012949)  e.g. Haystack 01, Haystack 02, Hay bale 01, Hay bales 02, Hay block, Hay roll 01 -->
     <!--
     <ModOp Type="add" Path="@1602012949/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
