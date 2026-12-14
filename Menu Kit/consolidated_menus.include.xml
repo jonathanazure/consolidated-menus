@@ -64,6 +64,13 @@
     </ModOp>
     -->
 
+    <!-- Structures › Buildings › Complexes  (sub-menu 1602017004)  e.g. Heron Complex, Naukratis Administration, Naukratis Peregrine Quarter, Hippolytum Village Rock, Tomb Work Area, Villa Complex -->
+    <!--
+    <ModOp Type="add" Path="@1602017004/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
     <!-- Structures › Baths  (sub-menu 1602010177)  e.g. Bathhouse, Water Pavilion, Bathroom end piece, Bathroom main section, Bath pool (large), Rectangular Pool (Filled) -->
     <!--
     <ModOp Type="add" Path="@1602010177/ConstructionCategory/BuildingList">
@@ -650,6 +657,139 @@
     <!-- Props and Decor › Military › Misc (Military)  (sub-menu 1602012014)  e.g. Anvil V1, Anvil V2, Celtic prisoner, Archery training, Shooting exercise 2 (Pin), Armor Stand V1 -->
     <!--
     <ModOp Type="add" Path="@1602012014/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Unsorted Mods › Ground Patterns  (sub-menu 80581)  (empty so far) -->
+    <!--
+    <ModOp Type="add" Path="@80581/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Unsorted Mods › Landscaping Patterns  (sub-menu 158413)  (empty so far) -->
+    <!--
+    <ModOp Type="add" Path="@158413/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Unsorted Mods › Natural Foliage  (sub-menu 80597)  (empty so far) -->
+    <!--
+    <ModOp Type="add" Path="@80597/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Unsorted Mods › Horticultural Displays  (sub-menu 80595)  (empty so far) -->
+    <!--
+    <ModOp Type="add" Path="@80595/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Unsorted Mods › Sculpture and Statuary  (sub-menu 80580)  (empty so far) -->
+    <!--
+    <ModOp Type="add" Path="@80580/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Unsorted Mods › Structures and Buildings  (sub-menu 80617)  (empty so far) -->
+    <!--
+    <ModOp Type="add" Path="@80617/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Unsorted Mods › Walls and Hedges  (sub-menu 80618)  (empty so far) -->
+    <!--
+    <ModOp Type="add" Path="@80618/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Unsorted Mods › Miscellaneous  (sub-menu 80582)  (empty so far) -->
+    <!--
+    <ModOp Type="add" Path="@80582/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Unsorted Mods › Marvellous Mosaics › Ground Patterns  (sub-menu 150268)  (empty so far) -->
+    <!--
+    <ModOp Type="add" Path="@150268/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Unsorted Mods › Marvellous Mosaics › Structures and Buildings  (sub-menu 150271)  (empty so far) -->
+    <!--
+    <ModOp Type="add" Path="@150271/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Unsorted Mods › Marvellous Mosaics › Walls and Hedges  (sub-menu 150269)  (empty so far) -->
+    <!--
+    <ModOp Type="add" Path="@150269/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Unsorted Mods › Blooming Cities › Landscaping Patterns  (sub-menu 158414)  (empty so far) -->
+    <!--
+    <ModOp Type="add" Path="@158414/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Unsorted Mods › Blooming Cities › Horticultural Displays  (sub-menu 152328)  (empty so far) -->
+    <!--
+    <ModOp Type="add" Path="@152328/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Unsorted Mods › Blooming Cities › Structures and Buildings  (sub-menu 152329)  (empty so far) -->
+    <!--
+    <ModOp Type="add" Path="@152329/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Unsorted Mods › Blooming Cities › Walls and Hedges  (sub-menu 152987)  (empty so far) -->
+    <!--
+    <ModOp Type="add" Path="@152987/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Unsorted Mods › Echoes of Kassandra › Sculpture and Statuary  (sub-menu 172239)  (empty so far) -->
+    <!--
+    <ModOp Type="add" Path="@172239/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Unsorted Mods › Echoes of Kassandra › Structures and Buildings  (sub-menu 180466)  (empty so far) -->
+    <!--
+    <ModOp Type="add" Path="@180466/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Unsorted Mods › Special › Hall Of Fame  (sub-menu 87448)  (empty so far) -->
+    <!--
+    <ModOp Type="add" Path="@87448/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Props and Decor › Unsorted Mods › Special › Rewards  (sub-menu 80954)  (empty so far) -->
+    <!--
+    <ModOp Type="add" Path="@80954/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
