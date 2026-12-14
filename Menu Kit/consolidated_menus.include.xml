@@ -1043,16 +1043,23 @@
     </ModOp>
     -->
 
-    <!-- Ground Patterns › Roads › Marble  (sub-menu 1602013097)  e.g. Marble Flagstone Road, Marble Tiles Road, Irregular Marble Tiles Road -->
+    <!-- Ground Patterns › Roads › Marble  (sub-menu 1602013097)  e.g. Marble Flagstone Road, Marble Slabs Road, Marble Tiles Road, Irregular Marble Tiles Road, Brown Marble Tiles Road -->
     <!--
     <ModOp Type="add" Path="@1602013097/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
 
-    <!-- Ground Patterns › Roads › Light Stone  (sub-menu 1602013101)  e.g. Limestone Flagstone Road, Flagstone Road, Sunkissed Stone Road, Sandstone Flagstone Road, Brick Road, Irregular Flagstone Road -->
+    <!-- Ground Patterns › Roads › Light Stone  (sub-menu 1602013101)  e.g. Paved Stone Road, Limestone Flagstone Road, Flagstone Road, Brick Road, Irregular Flagstone Road, Rustic Stone Road -->
     <!--
     <ModOp Type="add" Path="@1602013101/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Roads › Sandstone  (sub-menu 1602017001)  e.g. Aegyptian Paved Stone Road, Sunkissed Stone Road, Sandstone Flagstone Road, Sandstone Tiles Road, Kashtan Sandstone Road, Terracotta Tiles Road -->
+    <!--
+    <ModOp Type="add" Path="@1602017001/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
@@ -1064,14 +1071,21 @@
     </ModOp>
     -->
 
-    <!-- Ground Patterns › Roads › Mosaics  (sub-menu 1602013118)  e.g. Cobbled Mosaic Road, Chequered Mosaic Road, Ruby Mosaic Road, Ruby Mosaic Compressed Road, Fading Mosaic Road, Solar Mosaic Road -->
+    <!-- Ground Patterns › Roads › Geometric Mosaics  (sub-menu 1602013118)  e.g. Cobbled Mosaic Road, Chequered Mosaic Road, Ruby Mosaic Road, Emerald Mosaic Road, Sapphire Mosaic Road, Topaz Mosaic Road -->
     <!--
     <ModOp Type="add" Path="@1602013118/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
 
-    <!-- Ground Patterns › Roads › Earth and Grass  (sub-menu 1602013140)  e.g. Short Grass Road, Hard Earth Road, Muddy Ground Road, Shrubbery Road, Grassy Pavement Road -->
+    <!-- Ground Patterns › Roads › Artistic Mosaics  (sub-menu 1602017002)  e.g. Papyrus Mosaic Road, Purple Papyrus Mosaic Road, Purple Florals Road, Russet Florals Road, Russet Fan Pattern Road, Purple Fan Pattern Road -->
+    <!--
+    <ModOp Type="add" Path="@1602017002/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Ground Patterns › Roads › Earth and Grass  (sub-menu 1602013140)  e.g. Short Grass Road, Hard Earth Road, Muddy Ground Road, Shrubbery Road, Sand Road -->
     <!--
     <ModOp Type="add" Path="@1602013140/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
