@@ -11,9 +11,13 @@ Over 200 menus and sub-menus (structures, props & decor, statues, nature, ground
 
 Sub-menu GUIDs never change, so you can rely on them in released mods.
 
+## Unsorted Mods
+
+The last category, after Ground Patterns, is **Unsorted Mods**: whatever other mods add to the game's own ornament menus (Classic, DLC and Special) ends up there, so decoration mods that don't use the Menu Kit can still be found. Players can switch it off in the mod options. It isn't a target for the Menu Kit.
+
 ## Already integrated
 
-If one of these mods is installed, its assets are sorted into the menus (each can be switched off in the mod options):
+If one of these mods is installed, its assets are sorted into the menus:
 
 - [Pools \[Cosmetic\]](https://mod.io/g/anno-117-pax-romana/m/pools-cosmetic) by CaliViper (aka Ekmek)
 - [Architectural Ornaments](https://mod.io/g/anno-117-pax-romana/m/architectural-ornaments1) by Fist of Zen
