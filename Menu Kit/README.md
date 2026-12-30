@@ -8,7 +8,7 @@
 | `modinfo_snippet.json` | The two lines your `modinfo.json` needs. |
 | `Example Mod - Kit Statues/` | A complete small mod using the kit (rename `modinfo.json.example` to `modinfo.json` to try it). |
 
-The **Menu Guide** spreadsheet shows every menu with its icon, GUID and everything already in it, which is the easiest way to choose where your assets belong. Please add your assets to the Menu Guide google spreadsheet so we can all stay organized.
+The **Menu Guide** spreadsheet shows every menu with its icon, GUID and everything already in it, which is the easiest way to choose where your assets belong. It's for reference only; please don't edit it.
 https://docs.google.com/spreadsheets/d/1slqzaGwDEkx9HxnoajmIwQUe5s1DnsIdskLZGO5B09Y/edit?gid=829722869#gid=829722869
 
 ## Quick start
@@ -53,13 +53,6 @@ https://docs.google.com/spreadsheets/d/1slqzaGwDEkx9HxnoajmIwQUe5s1DnsIdskLZGO5B
    }
    ```
    Keep anything else that's already in your `Dependencies`. Don't put it in `Require`: your mod should still work without it.
-
-5. **List your assets in the Menu Guide** so other players and mod makers can see what's in each menu: https://docs.google.com/spreadsheets/d/1slqzaGwDEkx9HxnoajmIwQUe5s1DnsIdskLZGO5B09Y/edit?gid=829722869#gid=829722869
-   - Open the tab of the category your sub-menu is in (Structures, Props & Decor, Nature or Ground Patterns).
-   - Insert one row per asset under that sub-menu's row.
-   - Fill in the asset's name (English, and any other languages you have), GUID, Kind (e.g. `OrnamentalBuilding`), From mod (your mod's name) and Menu path (copy it from the sub-menu row).
-   - Icon link is optional: a public address of a PNG of your asset.
-   - Don't change the Menus or How to use tabs; they are protected.
 
 Everything in the kit file is inside `<Group Condition="#consolidated-menus">`, so it only applies when Consolidated Menus is active.
 

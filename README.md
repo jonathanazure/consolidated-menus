@@ -7,7 +7,7 @@ Over 200 menus and sub-menus (structures, props & decor, statues, nature, ground
 ## For mod makers
 
 - **[Menu Kit](Menu%20Kit/)**: put your own mod's assets into the Consolidated Menus. Download [Consolidated Menus - Menu Kit.zip](Consolidated%20Menus%20-%20Menu%20Kit.zip) or browse the folder; start with its [README](Menu%20Kit/README.md). Players who don't use Consolidated Menus see your mod exactly as before.
-- **[Menu Guide](https://docs.google.com/spreadsheets/d/1slqzaGwDEkx9HxnoajmIwQUe5s1DnsIdskLZGO5B09Y/edit?gid=829722869#gid=829722869)**: every menu with its icon, GUID and contents, to decide where your assets belong. **Mod makers using the kit: please list your assets there too**, on the tab of their category, under their sub-menu (see step 5 of the kit README).
+- **[Menu Guide](https://docs.google.com/spreadsheets/d/1slqzaGwDEkx9HxnoajmIwQUe5s1DnsIdskLZGO5B09Y/edit?gid=829722869#gid=829722869)**: every menu with its icon, GUID and contents, to decide where your assets belong. It's for reference only; please don't edit it.
 
 Sub-menu GUIDs never change, so you can rely on them in released mods.
 
