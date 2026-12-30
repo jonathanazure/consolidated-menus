@@ -24,9 +24,9 @@ https://docs.google.com/spreadsheets/d/1slqzaGwDEkx9HxnoajmIwQUe5s1DnsIdskLZGO5B
    Every sub-menu has a ready-made block, but they all start switched off: anything between `<!--` and `-->` is a comment, and the game ignores it. Each block has a label line above it with the sub-menu's name, its GUID and a few things already in it, so you can search the file for the name (for example "Animals").
    This is the Animals block as it comes in the kit:
    ```xml
-   <!-- Props and Decor › Statues › Animals  (sub-menu 1602011156)  e.g. Lion statue, marble, Golden Lion Statue, ... -->
+   <!-- Props and Decor › Statues › Animals  (sub-menu 1602029047)  e.g. Lion statue, marble, Golden Lion Statue, ... -->
    <!--
-   <ModOp Type="add" Path="@1602011156/ConstructionCategory/BuildingList">
+   <ModOp Type="add" Path="@1602029047/ConstructionCategory/BuildingList">
      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
    </ModOp>
    -->
@@ -37,8 +37,8 @@ https://docs.google.com/spreadsheets/d/1slqzaGwDEkx9HxnoajmIwQUe5s1DnsIdskLZGO5B
 
    After that, the block looks like this:
    ```xml
-   <!-- Props and Decor › Statues › Animals  (sub-menu 1602011156)  e.g. Lion statue, marble, Golden Lion Statue, ... -->
-   <ModOp Type="add" Path="@1602011156/ConstructionCategory/BuildingList">
+   <!-- Props and Decor › Statues › Animals  (sub-menu 1602029047)  e.g. Lion statue, marble, Golden Lion Statue, ... -->
+   <ModOp Type="add" Path="@1602029047/ConstructionCategory/BuildingList">
      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>1234567890</Building></Item>
      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>1234567891</Building></Item>
    </ModOp>
@@ -81,7 +81,7 @@ Use the GUID of your menu and of the menu it sits in: `14194` is the Latium buil
 - **Unlocked.** Decorations should have `<Locked><DefaultLockedState>0</DefaultLockedState></Locked>` if they should be available from the start.
 - **Order.** `Type="add"` puts your items at the end of the sub-menu. To place them after a specific item, use:
   ```xml
-  <ModOp Type="addNextSibling" Path="@1602011156/ConstructionCategory/BuildingList/Item[contains(Building,'1602011167')]">
+  <ModOp Type="addNextSibling" Path="@1602029047/ConstructionCategory/BuildingList/Item[contains(Building,'1602011167')]">
     <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>1234567890</Building></Item>
   </ModOp>
   ```

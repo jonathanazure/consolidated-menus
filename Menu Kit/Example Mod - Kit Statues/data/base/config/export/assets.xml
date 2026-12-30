@@ -3,8 +3,8 @@
   <Asset>
     <Template>OrnamentalBuilding</Template>
     <Values>
-      <Standard><GUID>1602017990</GUID><Name>Kit Example Lion Statue</Name><IconFilename>data/ui/fhd/base/icon_content/ornaments/hall_of_fame/icon_3d_statue_lion.png</IconFilename></Standard>
-      <Text><OasisId>1602017990</OasisId></Text>
+      <Standard><GUID>1602029590</GUID><Name>Kit Example Lion Statue</Name><IconFilename>data/ui/fhd/base/icon_content/ornaments/hall_of_fame/icon_3d_statue_lion.png</IconFilename></Standard>
+      <Text><OasisId>1602029590</OasisId></Text>
       <Blocking><IsAllowedWithinRestrictedAABBBuildability>1</IsAllowedWithinRestrictedAABBBuildability><BlocksBuilding>0</BlocksBuilding></Blocking>
       <Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions><VariationControl>ByPlayer</VariationControl></Building>
       <Cost><Costs><Item><VectorElement><InheritedIndex>0</InheritedIndex></VectorElement><Amount>10</Amount></Item></Costs></Cost>
@@ -16,8 +16,8 @@
   <Asset>
     <Template>OrnamentalBuilding</Template>
     <Values>
-      <Standard><GUID>1602017991</GUID><Name>Kit Example Torch Bearer</Name><IconFilename>data/ui/fhd/base/icon_content/ornaments/hall_of_fame/icon_3d_statue_torchbearer.png</IconFilename></Standard>
-      <Text><OasisId>1602017991</OasisId></Text>
+      <Standard><GUID>1602029591</GUID><Name>Kit Example Torch Bearer</Name><IconFilename>data/ui/fhd/base/icon_content/ornaments/hall_of_fame/icon_3d_statue_torchbearer.png</IconFilename></Standard>
+      <Text><OasisId>1602029591</OasisId></Text>
       <Blocking><IsAllowedWithinRestrictedAABBBuildability>1</IsAllowedWithinRestrictedAABBBuildability><BlocksBuilding>0</BlocksBuilding></Blocking>
       <Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions><VariationControl>ByPlayer</VariationControl></Building>
       <Cost><Costs><Item><VectorElement><InheritedIndex>0</InheritedIndex></VectorElement><Amount>10</Amount></Item></Costs></Cost>
@@ -29,17 +29,17 @@
   <Asset>
     <Template>ConstructionCategory</Template>
     <Values>
-      <Standard><GUID>1602017992</GUID><Name>Kit Example Menu</Name><IconFilename>data/ui/fhd/base/icon_content/ornaments/hall_of_fame/icon_3d_statue_lion.png</IconFilename></Standard>
-      <Text><OasisId>1602017992</OasisId></Text>
+      <Standard><GUID>1602029592</GUID><Name>Kit Example Menu</Name><IconFilename>data/ui/fhd/base/icon_content/ornaments/hall_of_fame/icon_3d_statue_lion.png</IconFilename></Standard>
+      <Text><OasisId>1602029592</OasisId></Text>
       <ConstructionCategory><BuildingList>
-        <Item><Building>1602017990</Building></Item>
-        <Item><Building>1602017991</Building></Item>
+        <Item><Building>1602029590</Building></Item>
+        <Item><Building>1602029591</Building></Item>
       </BuildingList></ConstructionCategory>
       <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
     </Values>
   </Asset>
   <!-- the mod's own menu in the Latium build bar -->
-  <ModOp Type="add" Path="@14194/ConstructionCategory/BuildingList"><Item><Building>1602017992</Building></Item></ModOp>
+  <ModOp Type="add" Path="@14194/ConstructionCategory/BuildingList"><Item><Building>1602029592</Building></Item></ModOp>
   <!-- Menu Kit: must be the last include -->
   <Include File="./consolidated_menus.include.xml" />
 </ModOps>
