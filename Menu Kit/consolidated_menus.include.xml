@@ -29,14 +29,14 @@
     </ModOp>
     -->
 
-    <!-- Structures › Roman Stone and Marble › Small Buildings  (sub-menu 1602029213)  e.g. Compact City Cottage, Craftsman's House, Atrium House, Office, Valeria's Painter, Military Stables -->
+    <!-- Structures › Roman Stone and Marble › Small Buildings  (sub-menu 1602029213)  e.g. Compact City Cottage, Valeria's Painter, Idol Carver's House, Tannery, Dye House, Fishing Hut on Stilts -->
     <!--
     <ModOp Type="add" Path="@1602029213/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
 
-    <!-- Structures › Roman Stone and Marble › Large Buildings  (sub-menu 1602029214)  e.g. Country Villa, Mayor's Villa, Main Office, Harbour Office, Forum Main Building, 2-Story Building -->
+    <!-- Structures › Roman Stone and Marble › Large Buildings  (sub-menu 1602029214)  e.g. Craftsman's House, Atrium House, Office, Country Villa, Mayor's Villa, Main Office -->
     <!--
     <ModOp Type="add" Path="@1602029214/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
@@ -64,23 +64,30 @@
     </ModOp>
     -->
 
-    <!-- Structures › Celtic Timber › Small Buildings  (sub-menu 1602029218)  e.g. Timber Hut, Wooden Shack, Thatch Shack, Stilted Shack, Stilt Hut, Aurochs Hut -->
-    <!--
-    <ModOp Type="add" Path="@1602029218/ConstructionCategory/BuildingList">
-      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
-    </ModOp>
-    -->
-
-    <!-- Structures › Celtic Timber › Large Buildings  (sub-menu 1602029219)  e.g. Long Celtic House, Manx Big House, Manx Town Hall, Kontor, Wooden Covered Enclosure, Morrigan Harbour -->
+    <!-- Structures › Celtic Timber › Thatch-Roofed  (sub-menu 1602029219)  e.g. Thatch Shack, Stilted Shack, Slave House, Animal Stalls, Hemp Huts, Oat Farmhouse -->
     <!--
     <ModOp Type="add" Path="@1602029219/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
 
-    <!-- Structures › Celtic Timber › Storehouses  (sub-menu 1602029220)  e.g. Half-Timbered Storehouse (Small), Half-Timbered Storehouse (Medium), Half-Timbered Storehouse (Large), Open-faced Depot, Celtic Harbor Storehouse, Thatch Materials Warehouse -->
+    <!-- Structures › Celtic Timber › Round Thatch-Roofed  (sub-menu 1602029218)  e.g. Stilt Hut, Aurochs Hut, Celtic Warrior's Hut, Round Wooden House, Round Celtic House, Weaver's Roundhouse -->
+    <!--
+    <ModOp Type="add" Path="@1602029218/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Celtic Timber › Wood and Shingles  (sub-menu 1602029220)  e.g. Manx Big House, Wooden Tannery, Fowler's Tower, Wig Tower, Logger's Hut, Watchtower -->
     <!--
     <ModOp Type="add" Path="@1602029220/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Celtic Timber › Large Thatch-Roofed  (sub-menu 1602029235)  e.g. Long Celtic House, Kontor, Manx Town Hall, Chariot Hall, Horn Carver's Hall, Tailor's Longhouse -->
+    <!--
+    <ModOp Type="add" Path="@1602029235/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
@@ -92,21 +99,28 @@
     </ModOp>
     -->
 
-    <!-- Structures › Aegyptian Mudbrick › Small Buildings  (sub-menu 1602029222)  e.g. Egyptian Shack, Narrow alley house, Stone Pavilion, Harbour Stall, Small Well, Doors and Entrances -->
+    <!-- Structures › Aegyptian Mudbrick › Small Buildings  (sub-menu 1602029222)  e.g. Barley Storehouse, Malt Tower, Oil Press Tower, Collar Maker's House, Kahk Bakery, Lotus Shrine House -->
     <!--
     <ModOp Type="add" Path="@1602029222/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
 
-    <!-- Structures › Aegyptian Mudbrick › Large Buildings  (sub-menu 1602029223)  e.g. Chieftain House, Naukratis Flats, Seat of the Kandis, Kandis Tomb Gatehouse, Kandis Tomb Entrance Hall, Kandis Tomb Stairway -->
+    <!-- Structures › Aegyptian Mudbrick › Medium Buildings  (sub-menu 1602029236)  e.g. Chieftain House, Naukratis Flats, Wattle Sheds, Blue Pigment House, Brewery, Cheese Hut -->
+    <!--
+    <ModOp Type="add" Path="@1602029236/ConstructionCategory/BuildingList">
+      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
+    </ModOp>
+    -->
+
+    <!-- Structures › Aegyptian Mudbrick › Large Buildings  (sub-menu 1602029223)  e.g. Seat of the Kandis, Kandis Tomb Gatehouse, Kandis Tomb Entrance Hall, Kandis Tomb Stairway, Kandis Tomb Twin Courtyards, Kandis Tomb Terraces -->
     <!--
     <ModOp Type="add" Path="@1602029223/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
 
-    <!-- Structures › Aegyptian Mudbrick › Granaries  (sub-menu 1602029224)  e.g. Stone Warehouse, Granary, Depot, Barley Storehouse, Malt Tower, Oil Press Tower -->
+    <!-- Structures › Aegyptian Mudbrick › Granaries and Stables  (sub-menu 1602029224)  e.g. Stone Warehouse, Granary, Depot, Sanga Cow Stable, Harbour Stall, Camel Stable -->
     <!--
     <ModOp Type="add" Path="@1602029224/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
@@ -134,14 +148,14 @@
     </ModOp>
     -->
 
-    <!-- Structures › Shrines and Temples  (sub-menu 1602029005)  e.g. Temple of Flora, Celtic God Temples, Egyptian God Temples, Roman God Temples, Valeria Temple, Small Temple of Mars -->
+    <!-- Structures › Shrines and Temples  (sub-menu 1602029005)  e.g. Celtic God Temples, Egyptian God Temples, Roman God Temples, Aegyptus Temple, Valeria Temple, Temple of Flora -->
     <!--
     <ModOp Type="add" Path="@1602029005/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
 
-    <!-- Structures › Public Buildings  (sub-menu 1602029007)  e.g. Hall of Echoes, Colosseum, Forum Bright Foundation, Dark Foundation Forum, Aleatorium, Vigiles on wooden planks -->
+    <!-- Structures › Public Buildings  (sub-menu 1602029007)  e.g. Colosseum, Forum Bright Foundation, Dark Foundation Forum, Governor Villa, Officium, Villa Guesthouse -->
     <!--
     <ModOp Type="add" Path="@1602029007/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
@@ -162,7 +176,7 @@
     </ModOp>
     -->
 
-    <!-- Structures › Harbour and Warehouses › Bridges and Piers  (sub-menu 1602029015)  e.g. Bridge, Wooden Pier, Wooden Pier Balconies, Wooden Footbridge, 3-Pronged Wharf, Crane Platform -->
+    <!-- Structures › Harbour and Warehouses › Bridges and Piers  (sub-menu 1602029015)  e.g. Bridge, Straight Rope Bridge, Rope Bridge Down Angle, Rope Bridge Down Angle V2, Wooden Pier, Wooden Pier Balconies -->
     <!--
     <ModOp Type="add" Path="@1602029015/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
@@ -183,35 +197,35 @@
     </ModOp>
     -->
 
-    <!-- Structures › Infrastructure › Roman Stone Fortifications  (sub-menu 1602029019)  e.g. Stone Wall, Stone Gate, Wall head, Harbour Wall Round, Harbour Wall Pillar, Harbour Wall (1 Tile) -->
+    <!-- Structures › Infrastructure › Roman Stone Fortifications  (sub-menu 1602029019)  e.g. Stone Wall, Wall head, Defensive Wall End, Roman Tower, Stone Gate, Flat-Roofed Wall Walkway -->
     <!--
     <ModOp Type="add" Path="@1602029019/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
 
-    <!-- Structures › Infrastructure › Celtic Wooden Fortifications  (sub-menu 1602029021)  e.g. Oppidum Wall, Druwid's Gate, Lookout, Wooden tower, Platform tower, Pirate Tower -->
+    <!-- Structures › Infrastructure › Celtic Wooden Fortifications  (sub-menu 1602029021)  e.g. Oppidum Wall, Druwid's Gate, Palisade, Wooden Defense Wall, Palisade gate, Military Gate -->
     <!--
     <ModOp Type="add" Path="@1602029021/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
 
-    <!-- Structures › Infrastructure › Aegyptian Mudbrick Fortifications  (sub-menu 1602029022)  e.g. Temple Wall Tower, Sanctuary Gate, Sanctuary Main Chamber, Sanctuary Pylon, Temple Archway, Temple Bridge -->
+    <!-- Structures › Infrastructure › Aegyptian Mudbrick Fortifications  (sub-menu 1602029022)  e.g. Fortress Wall, Fortress Wall (No Battlements), Temple Wall, Decorated Temple Wall, Fortress Wall Tower, Temple Defence Tower -->
     <!--
     <ModOp Type="add" Path="@1602029022/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
 
-    <!-- Structures › Infrastructure › Small Walls  (sub-menu 1602029018)  e.g. Wall of the Domus, Gate of the Domus, Dry-Stone Wall, Roman Wall, Roman Wall (Brown Roof), Roman Wall (Rustic Roof) -->
+    <!-- Structures › Infrastructure › Small Walls  (sub-menu 1602029018)  e.g. Wall of the Domus, Gate of the Domus, Dry-Stone Wall, Roman Wall, Roman Wall, Roman Wall (Brown Roof) -->
     <!--
     <ModOp Type="add" Path="@1602029018/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
 
-    <!-- Structures › Infrastructure › Stone Platforms  (sub-menu 1602029023)  e.g. Stone Block, Amphitheatre Seating, Stone Wedge, Round Stone Wedge, Elevated Marble Plaza, Civilian Platform -->
+    <!-- Structures › Infrastructure › Stone Platforms  (sub-menu 1602029023)  e.g. Stone Plaza, Marble Plaza, Marble Platform, Tiled Platform, Raised Plaza, Stone Wedge -->
     <!--
     <ModOp Type="add" Path="@1602029023/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
@@ -225,14 +239,14 @@
     </ModOp>
     -->
 
-    <!-- Structures › Infrastructure › Mudbrick Platforms  (sub-menu 1602029226)  e.g. Temple Pedestal, Temple Roof Corner (Left), Temple Roof Corner (Right), Temple Roof End, Temple Roof Cornice, Temple Roof (Straight) -->
+    <!-- Structures › Infrastructure › Mudbrick Platforms  (sub-menu 1602029226)  e.g. Mudbrick Platform, Mudbrick Pedestal, Roof Corner (Left), Roof Corner (Right), Roof End, Roof Cornice -->
     <!--
     <ModOp Type="add" Path="@1602029226/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
 
-    <!-- Structures › Infrastructure › Stairs  (sub-menu 1602029024)  e.g. Sanctuary Stairs, Temple Stairs (Narrow), Temple Stairs (Wide), Temple Stairs, Temple Stair Entrance, Grand Temple Stairs -->
+    <!-- Structures › Infrastructure › Stairs  (sub-menu 1602029024)  e.g. Wall Stairs, Sanctuary Stairs, Temple Stairs (Narrow), Temple Stairs (Wide), Temple Stairs, Temple Stair Entrance -->
     <!--
     <ModOp Type="add" Path="@1602029024/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
@@ -381,14 +395,14 @@
     </ModOp>
     -->
 
-    <!-- Props and Decor › Colonnades  (sub-menu 1602029050)  e.g. Slender Colonnade, Broad Colonnade, Wooden Colonnade, Colonnade V1, Colonnade Albion Long, Colonnade Albion Short -->
+    <!-- Props and Decor › Colonnades  (sub-menu 1602029050)  e.g. Slender Colonnade, Broad Colonnade, Wooden Colonnade, Colonnade V1, Long Roofed Colonnade, Corner Colonnade, Yellow Columns -->
     <!--
     <ModOp Type="add" Path="@1602029050/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
 
-    <!-- Props and Decor › Gates  (sub-menu 1602029051)  e.g. Arc de Triomphe, Memorial arch, Opulent Arch, Large Archway, Medium Archway, Small Archway -->
+    <!-- Props and Decor › Gates  (sub-menu 1602029051)  e.g. Arc de Triomphe, Memorial arch, Valeria Arch, Opulent Arch, Large Archway, Medium Archway -->
     <!--
     <ModOp Type="add" Path="@1602029051/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
@@ -507,7 +521,7 @@
     </ModOp>
     -->
 
-    <!-- Props and Decor › Fire  (sub-menu 1602029069)  e.g. Burnt pyre, Celtic fire ornament, Fire basket V1, Fire basket V2, Fire basket stand round, Fire basket stand long -->
+    <!-- Props and Decor › Fire  (sub-menu 1602029069)  e.g. Celtic fire ornament, Fire basket V1, Fire basket V2, Fire basket stand round, Fire basket stand long, Small coal basin -->
     <!--
     <ModOp Type="add" Path="@1602029069/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
@@ -549,7 +563,7 @@
     </ModOp>
     -->
 
-    <!-- Props and Decor › People › Albion Citizens  (sub-menu 1602029077)  e.g. Notable Celt, Celtic Animal Keeper, Celtic Citizen, Cheese hunter, Priestess, Celtic Priest -->
+    <!-- Props and Decor › People › Albion Citizens  (sub-menu 1602029077)  e.g. Notable Celt, Celtic Animal Keeper, Celtic Citizen, Celtic Labourer, Cheese hunter, Priestess -->
     <!--
     <ModOp Type="add" Path="@1602029077/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
@@ -563,30 +577,9 @@
     </ModOp>
     -->
 
-    <!-- Props and Decor › People › Festive Chariots  (sub-menu 1602029079)  e.g. Festive Wagon, Festive Wagon (Gods), Charioteer, Sun Barque Parade, Prisoner Wagon -->
+    <!-- Props and Decor › People › Chariots and Riders  (sub-menu 1602029079)  e.g. Festive Wagon, Festive Wagon (Gods), Charioteer, Sun Barque Parade, Prisoner Wagon, Priest-Rider -->
     <!--
     <ModOp Type="add" Path="@1602029079/ConstructionCategory/BuildingList">
-      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
-    </ModOp>
-    -->
-
-    <!-- Props and Decor › People › Bathers  (sub-menu 1602029080)  (empty so far) -->
-    <!--
-    <ModOp Type="add" Path="@1602029080/ConstructionCategory/BuildingList">
-      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
-    </ModOp>
-    -->
-
-    <!-- Props and Decor › People › Children  (sub-menu 1602029081)  (empty so far) -->
-    <!--
-    <ModOp Type="add" Path="@1602029081/ConstructionCategory/BuildingList">
-      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
-    </ModOp>
-    -->
-
-    <!-- Props and Decor › People › Mounted Citizens  (sub-menu 1602029082)  e.g. Priest-Rider, Citizen-Rider, Celtic Riders -->
-    <!--
-    <ModOp Type="add" Path="@1602029082/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
@@ -598,42 +591,21 @@
     </ModOp>
     -->
 
-    <!-- Props and Decor › People › Workers  (sub-menu 1602029084)  e.g. Beekeeper, Load carrier, Lounging Workers, Vigiles -->
-    <!--
-    <ModOp Type="add" Path="@1602029084/ConstructionCategory/BuildingList">
-      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
-    </ModOp>
-    -->
-
-    <!-- Props and Decor › People › Special  (sub-menu 1602029085)  e.g. Admirers, Protest group, Sick Citizens, Scout with donkey, Crowd of Councillors, Councillors' Group -->
+    <!-- Props and Decor › People › Crowds  (sub-menu 1602029085)  e.g. Crowd of Councillors, Councillors' Group, Cheering crowd, Julia's entourage, Queue of People, Doctors' Group -->
     <!--
     <ModOp Type="add" Path="@1602029085/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
 
-    <!-- Props and Decor › Military › Buildings (Military)  (sub-menu 1602029087)  e.g. Training Ground, Military Turret, Barracks (Greek-Roman), Equitum Campus (Greek-Roman), Siege Workshop (Greek-Roman) -->
+    <!-- Props and Decor › Military › Military Camps  (sub-menu 1602029087)  e.g. Training Ground, Military Turret, Barracks (Greek-Roman), Equitum Campus (Greek-Roman), Siege Workshop (Greek-Roman), Extension Tent -->
     <!--
     <ModOp Type="add" Path="@1602029087/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
 
-    <!-- Props and Decor › Military › Troops  (sub-menu 1602029088)  e.g. Roman Troops, Unit (Calidus), Egyptian Archers, Valeria's slaves, Celtic Guard, Centurion -->
-    <!--
-    <ModOp Type="add" Path="@1602029088/ConstructionCategory/BuildingList">
-      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
-    </ModOp>
-    -->
-
-    <!-- Props and Decor › Military › Camps  (sub-menu 1602029089)  e.g. Extension Tent, Palisade-Enclosed Camp, Army Camp, Military Tent, Albion Tent, Prisoner Camp -->
-    <!--
-    <ModOp Type="add" Path="@1602029089/ConstructionCategory/BuildingList">
-      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
-    </ModOp>
-    -->
-
-    <!-- Props and Decor › Military › Soldiers  (sub-menu 1602029090)  e.g. Roman Soldier, Celtic Cavalry, Celtic Soldier, Roman Cavalry, Cohort fighters, Gladiator -->
+    <!-- Props and Decor › Military › Soldiers  (sub-menu 1602029090)  e.g. Unit (Calidus), Roman Soldier, Roman Troops, Valeria's slaves, Centurion, Legionary comrade -->
     <!--
     <ModOp Type="add" Path="@1602029090/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
@@ -775,7 +747,7 @@
     </ModOp>
     -->
 
-    <!-- Nature › Trees › Oak  (sub-menu 1602029113)  e.g. Oak, Oak (Cernunnos Cult), Oak (Decorated), Sacred Celtic Tree, Sacred Celtic Tree (Festive) -->
+    <!-- Nature › Trees › Oak  (sub-menu 1602029113)  e.g. Oak, Oak (Cernunnos Cult), Oak (Decorated), Sacred Celtic Tree -->
     <!--
     <ModOp Type="add" Path="@1602029113/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
@@ -810,28 +782,7 @@
     </ModOp>
     -->
 
-    <!-- Nature › Mountains and Rocks › Basalt  (sub-menu 1602029118)  e.g. Albion Basalt Spire, Albion Basalt Plateau (Small), Albion Basalt Plateau Large, Albion Basalt Flat -->
-    <!--
-    <ModOp Type="add" Path="@1602029118/ConstructionCategory/BuildingList">
-      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
-    </ModOp>
-    -->
-
-    <!-- Nature › Mountains and Rocks › Small Dark Rocks  (sub-menu 1602029120)  e.g. Dark Boulder, Dark Stone Chunk, Dark Rock, Obsidian -->
-    <!--
-    <ModOp Type="add" Path="@1602029120/ConstructionCategory/BuildingList">
-      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
-    </ModOp>
-    -->
-
-    <!-- Nature › Mountains and Rocks › Small Rocks  (sub-menu 1602029121)  e.g. Light Rock Formation, Light Rock Wedge, Light Stone Boulders, Rock Garden -->
-    <!--
-    <ModOp Type="add" Path="@1602029121/ConstructionCategory/BuildingList">
-      <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
-    </ModOp>
-    -->
-
-    <!-- Nature › Mountains and Rocks › Light Rocks  (sub-menu 1602029122)  e.g. Light Rock Pinnacle, Light Rock Cliff, Light Rock Boulder, Light Rock Mountain, Light Rock Plateau, Light Rock Overhang -->
+    <!-- Nature › Mountains and Rocks › Light Rocks  (sub-menu 1602029122)  e.g. Light Rock Formation, Light Rock Wedge, Light Stone Boulders, Rock Garden, Light Rock Pinnacle, Light Rock Cliff -->
     <!--
     <ModOp Type="add" Path="@1602029122/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
@@ -845,7 +796,7 @@
     </ModOp>
     -->
 
-    <!-- Nature › Mountains and Rocks › Dark Rocks  (sub-menu 1602029125)  e.g. Dark Rock Pillar, Dark Rock Cliff, Dark Rock Slanted Boulder, Dark Rock Flat, Dark Rock Pinnacle, Dark Rock Jagged -->
+    <!-- Nature › Mountains and Rocks › Dark Rocks  (sub-menu 1602029125)  e.g. Dark Boulder, Dark Stone Chunk, Dark Rock, Obsidian, Dark Rock Pillar, Dark Rock Cliff -->
     <!--
     <ModOp Type="add" Path="@1602029125/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
@@ -859,7 +810,7 @@
     </ModOp>
     -->
 
-    <!-- Nature › Shrines and Groves › Stone Structures  (sub-menu 1602029129)  e.g. Stone circle with column, Small ritual site, Burial mound 1, Burial mound 2, Public Hill, Stone of Storms -->
+    <!-- Nature › Shrines and Groves › Stone Structures  (sub-menu 1602029129)  e.g. Stone circle with column, Menhir Site, Burial mound 1, Burial mound 2, Public Hill, Stone of Storms -->
     <!--
     <ModOp Type="add" Path="@1602029129/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
@@ -873,21 +824,21 @@
     </ModOp>
     -->
 
-    <!-- Nature › Shrines and Groves › Groves  (sub-menu 1602029131)  e.g. Sacred Celtic Tree, Sacred Celtic Tree (Festive), Sacred Celtic Tree Variant 1, Sacred Celtic Tree Variant 2, Sacred Celtic Tree Variant 3, Sacred Grove -->
+    <!-- Nature › Shrines and Groves › Groves  (sub-menu 1602029131)  e.g. Sacred Celtic Tree, Sacred Grove, Competition area, Hollow tree, Morrigan's Garden -->
     <!--
     <ModOp Type="add" Path="@1602029131/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
 
-    <!-- Nature › Farm › Single Animals  (sub-menu 1602029133)  e.g. Wild Boar (Small) 1, Wild Boar (Small) 2, Large Dark Wild Boar, Wild Boar (Large, Light), Cow Elsa, Cow Clarabella -->
+    <!-- Nature › Farm › Single Animals  (sub-menu 1602029133)  e.g. Wild Boar, Cow, Goat, Horse, Pony, Seal -->
     <!--
     <ModOp Type="add" Path="@1602029133/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
     </ModOp>
     -->
 
-    <!-- Nature › Farm › Group Animals  (sub-menu 1602029134)  e.g. Herd of Pigs, Herd of Horses, Pony herd, Wild boar family, Group of Deer, Sheep Herd -->
+    <!-- Nature › Farm › Group Animals  (sub-menu 1602029134)  e.g. Herd of Pigs, Herd of Horses, Pony herd, Wild boar family -->
     <!--
     <ModOp Type="add" Path="@1602029134/ConstructionCategory/BuildingList">
       <Item><Building><AssociatedRegions>Roman;Celtic;Egyptian</AssociatedRegions>YOUR_GUID</Building></Item>
