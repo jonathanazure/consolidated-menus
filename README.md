@@ -15,7 +15,7 @@ Sub-menu GUIDs never change, so you can rely on them in released mods.
 
 If one of these mods is installed, its assets are sorted into the menus (each can be switched off in the mod options):
 
-- [Pools [Cosmetic]](https://mod.io/g/anno-117-pax-romana/m/pools-cosmetic) by CaliViper (aka Ekmek)
+- [Pools \[Cosmetic\]](https://mod.io/g/anno-117-pax-romana/m/pools-cosmetic) by CaliViper (aka Ekmek)
 - [Architectural Ornaments](https://mod.io/g/anno-117-pax-romana/m/architectural-ornaments1) by Fist of Zen
 - [Imperial Ornaments Pack](https://mod.io/g/anno-117-pax-romana/m/imperial-ornaments1) by Excalibur
 - [Imperial Statues](https://mod.io/g/anno-117-pax-romana/m/imperial-statues) by Runacity
