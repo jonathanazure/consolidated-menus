@@ -1,6 +1,6 @@
 # Consolidated Menus (Anno 117)
 
-One shared, organized set of build menus for decorations in Latium, Albion and Aegyptus, by Azurespecter. **Version 1.0.0.**
+One shared, organized set of build menus for decorations in Latium, Albion and Aegyptus, by Azurespecter. **Version 1.1.0.**
 
 Over 200 menus and sub-menus (structures, props & decor, statues, nature, ground patterns, roads and more), each with its own icon. The game's own ornaments are sorted into them; decoration mods such as **Azure's All-in-one Decorations** fill the rest.
 
