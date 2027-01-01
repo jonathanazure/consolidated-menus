@@ -1,0 +1,732 @@
+Roman Stone & Marble	Piedra y mármol romanos	Pedra e mármore romanos	Pierre et marbre romains	Rzymski kamień i marmur	ローマの石と大理石	로마 석재와 대리석	罗马石材与大理石	Римский камень и мрамор
+Wings & Concourses	Alas y vestíbulos	Alas e saguões	Ailes et halls	Skrzydła i hale	翼棟とコンコース	별관과 중앙 홀	侧翼与大厅	Флигели и вестибюли
+Side Wing	Ala lateral	Ala lateral	Aile latérale	Skrzydło boczne	側翼	측면 별관	侧翼	Боковое крыло
+Closed Wing	Ala cerrada	Ala fechada	Aile fermée	Zamknięte skrzydło	閉じた翼棟	폐쇄형 별관	封闭侧翼	Закрытый флигель
+Building Wing, 2-story, Narrow	Ala de edificio, 2 plantas, estrecha	Ala de edifício, 2 andares, estreita	Aile de bâtiment, 2 étages, étroite	Skrzydło budynku, dwupiętrowe, wąskie	建物の翼棟（2階建て・幅狭）	건물 별관 (2층, 좁음)	建筑侧翼（两层，窄）	Флигель, двухэтажный, узкий
+Building Wing, 2-story, Wide	Ala de edificio, 2 plantas, ancha	Ala de edifício, 2 andares, larga	Aile de bâtiment, 2 étages, large	Skrzydło budynku, dwupiętrowe, szerokie	建物の翼棟（2階建て・幅広）	건물 별관 (2층, 넓음)	建筑侧翼（两层，宽）	Флигель, двухэтажный, широкий
+Corner Module, 1-story	Módulo de esquina, 1 planta	Módulo de canto, 1 andar	Module d'angle, 1 étage	Moduł narożny, parterowy	角モジュール（1階建て）	모서리 모듈 (1층)	转角模块（一层）	Угловой модуль, одноэтажный
+Corner Module, 2-story	Módulo de esquina, 2 plantas	Módulo de canto, 2 andares	Module d'angle, 2 étages	Moduł narożny, dwupiętrowy	角モジュール（2階建て）	모서리 모듈 (2층)	转角模块（两层）	Угловой модуль, двухэтажный
+Entrance	Entrada	Entrada	Entrée	Wejście	入口	입구	入口	Вход
+Wall Section (Short)	Sección de muro (Corto)	Seção de muro (Curto)	Section de mur (Court)	Odcinek muru (Krótki)	壁の区画（短）	벽 구간 (짧은)	墙段（短）	Участок стены (Короткий)
+Wall Section (Medium)	Sección de muro (Mediano)	Seção de muro (Médio)	Section de mur (Moyen)	Odcinek muru (Średni)	壁の区画（中）	벽 구간 (중)	墙段（中）	Участок стены (Средний)
+Wall Section (Long)	Sección de muro (Largo)	Seção de muro (Longo)	Section de mur (Long)	Odcinek muru (Długi)	壁の区画（長）	벽 구간 (긴)	墙段（长）	Участок стены (Длинный)
+Gallery, 2-story	Galería, 2 plantas	Galeria, 2 andares	Galerie, 2 étages	Galeria, dwupiętrowa	回廊（2階建て）	회랑 (2층)	画廊（两层）	Галерея, двухэтажная
+Villa Wing	Ala de la villa	Ala da vila	Aile de la villa	Skrzydło willi	邸宅の翼棟	빌라 별관	别墅侧翼	Крыло виллы
+Concourse	Vestíbulo	Saguão	Hall	Hala	コンコース	중앙 홀	大厅	Вестибюль
+Concourse Corner	Esquina de vestíbulo	Canto de saguão	Angle de hall	Narożnik hali	コンコースの角	중앙 홀 모서리	大厅转角	Угол вестибюля
+Concourse Entrance	Entrada de vestíbulo	Entrada de saguão	Entrée de hall	Wejście do hali	コンコースの入口	중앙 홀 입구	大厅入口	Вход в вестибюль
+Barracks (Medium)	Cuartel (Mediano)	Quartel (Médio)	Caserne (Moyen)	Koszary (Średni)	兵舎（中）	병영 (중)	兵营（中）	Казармы (Средний)
+Barracks (Long)	Cuartel (Largo)	Quartel (Longo)	Caserne (Long)	Koszary (Długi)	兵舎（長）	병영 (긴)	兵营（长）	Казармы (Длинный)
+Arcades & Breezeways	Arcadas y pasajes	Arcadas e passagens	Arcades et passages	Arkady i przejścia	アーケードと通路	아케이드와 통로	拱廊与通道	Аркады и галереи
+Arcade	Arcada	Arcada	Arcade	Arkada	アーケード	아케이드	拱廊	Аркада
+Open Arcade	Arcada abierta	Arcada aberta	Arcade ouverte	Otwarta arkada	開放アーケード	개방형 아케이드	开放拱廊	Открытая аркада
+Arcade with Vaulted Bays	Arcada con bóvedas	Arcada com abóbadas	Arcade à travées voûtées	Arkada ze sklepionymi przęsłami	ヴォールト付きアーケード	궁륭 아케이드	拱顶拱廊	Аркада со сводчатыми пролётами
+Flat Roof Arcade	Arcada de techo plano	Arcada de telhado plano	Arcade à toit plat	Arkada z płaskim dachem	平屋根のアーケード	평지붕 아케이드	平顶拱廊	Аркада с плоской крышей
+Flat Roof Entrance	Entrada de techo plano	Entrada de telhado plano	Entrée à toit plat	Wejście z płaskim dachem	平屋根の入口	평지붕 입구	平顶入口	Вход с плоской крышей
+Breezeway	Pasaje cubierto	Passagem coberta	Passage couvert	Zadaszone przejście	渡り廊下	통로	过道	Крытый переход
+Breezeway Corner	Esquina de pasaje cubierto	Canto de passagem coberta	Angle de passage couvert	Narożnik zadaszonego przejścia	渡り廊下の角	통로 모서리	过道转角	Угол крытого перехода
+Breezeway, Red Columns	Pasaje cubierto, columnas rojas	Passagem coberta, colunas vermelhas	Passage couvert, colonnes rouges	Zadaszone przejście, czerwone kolumny	渡り廊下（赤い柱）	통로 (붉은 기둥)	过道（红柱）	Крытый переход, красные колонны
+Breezeway Pavilion	Pabellón de pasaje	Pavilhão de passagem	Pavillon de passage	Pawilon przejścia	渡り廊下の東屋	통로 정자	过道亭	Павильон перехода
+Roof	Tejado	Telhado	Toit	Dach	屋根	지붕	屋顶	Крыша
+Narrow Roof	Tejado estrecho	Telhado estreito	Toit étroit	Wąski dach	幅狭の屋根	좁은 지붕	窄屋顶	Узкая крыша
+Temple Colonnade	Columnata del templo	Colunata do templo	Colonnade du temple	Świątynna kolumnada	神殿の列柱廊	신전 열주랑	神庙柱廊	Храмовая колоннада
+Temple Colonnade (Narrow)	Columnata del templo (Estrecho)	Colunata do templo (Estreito)	Colonnade du temple (Étroit)	Świątynna kolumnada (wąska)	神殿の列柱廊（幅狭）	신전 열주랑 (좁음)	神庙柱廊（窄）	Храмовая колоннада (Узкий)
+Temple Colonnade (Roofed)	Columnata del templo (Techado)	Colunata do templo (Coberto)	Colonnade du temple (Couvert)	Świątynna kolumnada (zadaszona)	神殿の列柱廊（屋根付き）	신전 열주랑 (지붕 있는)	神庙柱廊（带顶）	Храмовая колоннада (Крытый)
+Large Colonnade	Columnata grande	Colunata grande	Grande colonnade	Duża kolumnada	大きな列柱廊	큰 열주랑	大柱廊	Большая колоннада
+Large Colonnade (Short)	Columnata grande (Corto)	Colunata grande (Curto)	Grande colonnade (Court)	Duża kolumnada (Krótki)	大きな列柱廊（短）	큰 열주랑 (짧은)	大柱廊（短）	Большая колоннада (Короткий)
+Large Open Colonnade	Columnata abierta grande	Colunata aberta grande	Grande colonnade ouverte	Duża otwarta kolumnada	大きな開放列柱廊	큰 개방형 열주랑	大型开放柱廊	Большая открытая колоннада
+Large Portico	Pórtico grande	Pórtico grande	Grand portique	Duży portyk	大きな柱廊玄関	큰 주랑 현관	大门廊	Большой портик
+Large Portico with Colonnade	Pórtico grande con columnata	Pórtico grande com colunata	Grand portique à colonnade	Duży portyk z kolumnadą	列柱付きの大きな柱廊玄関	열주 있는 큰 주랑 현관	带柱廊的大门廊	Большой портик с колоннадой
+Large Passageway	Pasaje grande	Passagem grande	Grand passage	Duże przejście	大きな通路	큰 통로	大通道	Большой проход
+Large Tower	Torre grande	Torre grande	Grande tour	Duża wieża	大きな塔	큰 탑	大塔	Большая башня
+Large Exedra	Exedra grande	Êxedra grande	Grande exèdre	Duża eksedra	大きなエクセドラ	큰 엑세드라	大半圆厅	Большая экседра
+Nymphaeum	Ninfeo	Ninfeu	Nymphée	Nimfeum	ニンファエウム	님파이움	宁芙神殿	Нимфей
+Small Colonnade	Columnata pequeña	Colunata pequena	Petite colonnade	Mała kolumnada	小さな列柱廊	작은 열주랑	小柱廊	Малая колоннада
+Small Colonnade (Short)	Columnata pequeña (Corto)	Colunata pequena (Curto)	Petite colonnade (Court)	Mała kolumnada (Krótki)	小さな列柱廊（短）	작은 열주랑 (짧은)	小柱廊（短）	Малая колоннада (Короткий)
+Small Tower	Torre pequeña	Torre pequena	Petite tour	Mała wieża	小さな塔	작은 탑	小塔	Малая башня
+Small Buildings	Edificios pequeños	Edifícios pequenos	Petits bâtiments	Małe budynki	小さな建物	작은 건물	小型建筑	Малые здания
+Compact City Cottage	Casita urbana compacta	Casinha urbana compacta	Maisonnette urbaine compacte	Kompaktowy domek miejski	小さな町家	소형 도시 주택	紧凑型城市小屋	Компактный городской домик
+Valeria's Painter	Pintor de Valeria	Pintor de Valéria	Peintre de Valeria	Malarz Walerii	ウァレリアの画家	발레리아의 화가	瓦莱里娅的画师	Художник Валерии
+Idol Carver's House	Casa del tallador de ídolos	Casa do entalhador de ídolos	Maison du sculpteur d'idoles	Dom rzeźbiarza bożków	偶像彫り師の家	우상 조각가의 집	神像雕刻匠之家	Дом резчика идолов
+Tannery	Curtiduría	Curtume	Tannerie	Garbarnia	革なめし場	무두질 공방	制革坊	Дубильня
+Dye House	Tintorería	Tinturaria	Teinturerie	Farbiarnia	染物屋	염색소	染坊	Красильня
+Fishing Hut on Stilts	Cabaña de pesca sobre pilotes	Cabana de pesca sobre palafitas	Cabane de pêche sur pilotis	Chata rybacka na palach	高床式の漁師小屋	수상 가옥 어부 오두막	高脚渔屋	Рыбацкая хижина на сваях
+Oyster Shed	Cobertizo de ostras	Galpão de ostras	Cabane à huîtres	Szopa ostryg	カキ小屋	굴 헛간	牡蛎棚	Устричный сарай
+Salt Works Hut	Cabaña de las salinas	Cabana das salinas	Hutte des salines	Chata warzelni soli	製塩所の小屋	제염소 오두막	盐场小屋	Хижина солеварни
+String Maker's House	Casa del cordelero	Casa do fabricante de cordões	Maison du fabricant de ficelle	Dom sznurkarza	紐職人の家	끈 장인의 집	制绳工之家	Дом мастера бечёвки
+Olive Press House	Casa de la almazara	Casa do lagar	Maison du pressoir	Dom tłoczni oliwy	オリーブ搾油所	올리브 압착소	橄榄榨油坊	Дом маслобойни
+Beekeeper's House	Casa del apicultor	Casa do apicultor	Maison de l'apiculteur	Dom pszczelarza	養蜂家の家	양봉가의 집	养蜂人之家	Дом пчеловода
+Bakery	Panadería	Padaria	Boulangerie	Piekarnia	パン屋	빵집	面包房	Пекарня
+Charcoal Burner's Shed	Cobertizo del carbonero	Galpão do carvoeiro	Cabane du charbonnier	Szopa węglarza	炭焼き小屋	숯쟁이 헛간	烧炭棚	Сарай углежога
+Clay Works House	Casa de la alfarería	Casa da olaria	Maison de la poterie	Dom wytwórni glinianej	粘土工房	점토 공방	陶土作坊	Дом гончарной мастерской
+Flax Tower House	Casa torre del lino	Casa-torre do linho	Maison-tour du lin	Wieżowy dom lniarza	亜麻の塔屋	아마 탑 가옥	亚麻塔屋	Льняной дом-башня
+Glassworks	Vidriería	Vidraria	Verrerie	Huta szkła	ガラス工房	유리 공방	玻璃工坊	Стекольная мастерская
+Gold Washer's House	Casa del lavador de oro	Casa do garimpeiro	Maison de l'orpailleur	Dom płukacza złota	砂金採りの家	사금 채취꾼의 집	淘金者之家	Дом золотомойщика
+Flour Mill	Molino de harina	Moinho de farinha	Moulin à farine	Młyn	製粉所	제분소	面粉磨坊	Мукомольня
+Lavender Distillery	Destilería de lavanda	Destilaria de lavanda	Distillerie de lavande	Destylarnia lawendy	ラベンダー蒸留所	라벤더 증류소	薰衣草蒸馏坊	Лавандовая винокурня
+Hat Maker's Workshop	Taller del sombrerero	Oficina do chapeleiro	Atelier du chapelier	Warsztat kapelusznika	帽子職人の工房	모자 장인의 작업장	帽匠工坊	Мастерская шляпника
+Porridge Kitchen	Cocina de gachas	Cozinha de mingau	Cuisine à bouillie	Kuchnia owsianki	粥の厨房	죽 부엌	粥厨房	Кухня каши
+Lamp Maker's Workshop	Taller del lamparero	Oficina do fabricante de lamparinas	Atelier du fabricant de lampes	Warsztat lampiarza	ランプ職人の工房	등불 장인의 작업장	制灯匠工坊	Мастерская ламповщика
+Resin Workshop	Taller de resina	Oficina de resina	Atelier de résine	Warsztat żywicy	樹脂工房	수지 작업장	树脂工坊	Смоляная мастерская
+Sawhouse	Casa de aserrado	Casa de serragem	Maison de sciage	Tartak	製材小屋	제재소	锯木屋	Пильня
+Fishery on Pier	Pesquería en el muelle	Pescaria no píer	Pêcherie sur jetée	Łowisko na pomoście	桟橋の漁場	부두 위 어장	码头渔场	Рыбный промысел на пирсе
+Tile Works House	Casa de la tejería	Casa da olaria de telhas	Maison de la tuilerie	Dom dachówkarni	瓦工房	기와 공방	瓦作坊	Дом черепичной мастерской
+Shell Workshop	Taller de conchas	Oficina de conchas	Atelier de coquillages	Warsztat muszli	貝殻工房	조개 작업장	贝壳工坊	Мастерская раковин
+Fowler's House	Casa del pajarero	Casa do passarinheiro	Maison de l'oiseleur	Dom ptasznika	鳥猟師の家	새 사냥꾼의 집	捕禽人之家	Дом птицелова
+Greco Flour Mill	Molino de harina griego	Moinho de farinha grego	Moulin à farine grec	Grecki młyn	ギリシャ風製粉所	그리스식 제분소	希腊式面粉磨坊	Греческая мукомольня
+Ivory Workshop	Taller de marfil	Oficina de marfim	Atelier d'ivoire	Warsztat kości słoniowej	象牙工房	상아 작업장	象牙工坊	Мастерская слоновой кости
+Sausage House	Casa de embutidos	Casa de embutidos	Charcuterie	Dom kiełbas	ソーセージの家	소시지 공방	香肠坊	Колбасный дом
+Marble Works Wing	Ala del taller de mármol	Ala da marmoraria	Aile de la marbrerie	Skrzydło zakładu marmurowego	大理石工房の翼棟	대리석 작업장 별관	大理石工坊侧翼	Флигель мраморной мастерской
+Ropewalk	Cordelería	Cordoaria	Corderie	Powroźnia	綱打ち場	밧줄 공장	制绳场	Канатная мастерская
+Rendering Hall	Sala de fundición de sebo	Salão de derretimento de sebo	Salle du fondoir	Hala wytapiania łoju	獣脂精製所	기름 정제소	炼油厅	Салотопенный зал
+Tunic Shed	Cobertizo de túnicas	Galpão de túnicas	Remise à tuniques	Szopa tunik	チュニックの小屋	튜닉 헛간	束腰衣棚	Сарай туник
+Logger's Hut	Cabaña del leñador	Cabana do lenhador	Hutte du bûcheron	Chata drwala	木こり小屋	벌목꾼 오두막	伐木工小屋	Хижина лесоруба
+Wigmaker's Hut	Cabaña del peluquero	Cabana do peruqueiro	Hutte du perruquier	Chata perukarza	かつら職人の小屋	가발 장인의 오두막	假发匠小屋	Хижина парикмахера
+Timber Mill	Serrería	Serraria de madeira	Scierie à bois	Tartak	木材工場	목재소	木材厂	Лесопильня
+Half-Timbered Workshop	Taller de entramado	Oficina enxaimel	Atelier à colombages	Warsztat szachulcowy	木骨造りの工房	목골조 작업장	半木结构工坊	Фахверковая мастерская
+Mirror Maker's Tower	Torre del espejero	Torre do espelheiro	Tour du miroitier	Wieża lustrzarza	鏡職人の塔	거울 장인의 탑	镜匠之塔	Башня зеркальщика
+Silversmith's House	Casa del platero	Casa do prateiro	Maison de l'orfèvre argentier	Dom srebrnika	銀細工師の家	은세공인의 집	银匠之家	Дом серебряника
+Cushion Workshop	Taller de cojines	Oficina de almofadas	Atelier de coussins	Warsztat poduszek	クッション工房	쿠션 작업장	靠垫工坊	Мастерская подушек
+Woodcarver's Workshop	Taller del tallista	Oficina do entalhador	Atelier du sculpteur sur bois	Warsztat snycerza	木彫り職人の工房	목각 장인의 작업장	木雕匠工坊	Мастерская резчика по дереву
+Garum Hall	Sala del garum	Salão do garum	Salle du garum	Hala garum	ガルムの館	가룸 전당	鱼酱大厅	Зал гарума
+Goldsmith's Hall	Sala del orfebre	Salão do ourives	Salle de l'orfèvre	Hala złotnika	金細工師の館	금세공인의 전당	金匠大厅	Зал ювелира
+Toga Workshop	Taller de togas	Oficina de togas	Atelier de toges	Warsztat tog	トガ工房	토가 작업장	托加袍工坊	Мастерская тог
+Olive Farmhouse	Casa del olivar	Casa do olival	Ferme oléicole	Dom gaju oliwnego	オリーブ農家	올리브 농가	橄榄农舍	Дом оливковой фермы
+Sandal Workshop	Taller de sandalias	Oficina de sandálias	Atelier de sandales	Warsztat sandałów	サンダル工房	샌들 작업장	凉鞋工坊	Сандальная мастерская
+Soap Villa	Villa del jabón	Vila do sabão	Villa du savon	Willa mydlarza	石鹸の邸宅	비누 빌라	肥皂别墅	Мыльная вилла
+Wax Tablet Workshop	Taller de tablillas de cera	Oficina de tabuletas de cera	Atelier de tablettes de cire	Warsztat tabliczek woskowych	蝋板工房	밀랍판 작업장	蜡板工坊	Мастерская восковых табличек
+Scribe's Villa	Villa del escriba	Vila do escriba	Villa du scribe	Willa skryby	書記の邸宅	서기관의 빌라	书吏别墅	Вилла писца
+Flax Houses	Casas del lino	Casas do linho	Maisons du lin	Domy lniarzy	亜麻の家々	아마 가옥	亚麻屋	Льняные дома
+Large Buildings	Edificios grandes	Edifícios grandes	Grands bâtiments	Duże budynki	大きな建物	큰 건물	大型建筑	Большие здания
+Craftsman's House	Casa del artesano	Casa do artesão	Maison de l'artisan	Dom rzemieślnika	職人の家	기술공의 집	手艺人之家	Дом мастера
+Atrium House	Casa con atrio	Casa com átrio	Maison à atrium	Dom z atrium	アトリウムの家	아트리움 주택	中庭宅邸	Дом с атриумом
+Office	Oficina	Escritório	Bureau	Biuro	事務所	사무소	办事处	Контора
+Country Villa	Villa de campo	Vila de campo	Villa de campagne	Willa wiejska	田舎の邸宅	시골 빌라	乡村别墅	Загородная вилла
+Mayor's Villa	Villa del alcalde	Vila do prefeito	Villa du maire	Willa burmistrza	市長の邸宅	시장의 빌라	市长别墅	Вилла градоначальника
+Main Office	Oficina principal	Escritório principal	Bureau principal	Główne biuro	本部事務所	본사무소	总办事处	Главная контора
+Harbour Office	Oficina del puerto	Escritório do porto	Capitainerie	Kapitanat portu	港湾事務所	항만 사무소	港务所	Портовая контора
+Forum Main Building	Edificio principal del foro	Edifício principal do fórum	Bâtiment principal du forum	Forum, budynek główny	フォルムの本館	포룸 본관	广场主楼	Главное здание форума
+2-Story Building	Edificio de 2 plantas	Edifício de 2 andares	Bâtiment à 2 étages	Budynek dwupiętrowy	2階建ての建物	2층 건물	两层建筑	Двухэтажное здание
+Bath Temple	Templo de baños	Templo de banhos	Temple des bains	Świątynia łaźni	浴場の神殿	목욕탕 신전	浴场神殿	Банный храм
+Valeria Courtyard	Patio de Valeria	Pátio de Valéria	Cour de Valeria	Dziedziniec Walerii	ウァレリアの中庭	발레리아 안뜰	瓦莱里娅庭院	Двор Валерии
+Theater Stage	Escenario de teatro	Palco de teatro	Scène de théâtre	Scena teatralna	劇場の舞台	극장 무대	剧场舞台	Театральная сцена
+Caviar House	Casa del caviar	Casa do caviar	Maison du caviar	Dom kawioru	キャビアの家	캐비아 공방	鱼子酱坊	Дом икры
+Board Games Villa	Villa de juegos de mesa	Vila dos jogos de tabuleiro	Villa des jeux de société	Willa gier planszowych	ボードゲームの邸宅	보드게임 빌라	棋盘游戏别墅	Вилла настольных игр
+Mosaic Workshop	Taller de mosaicos	Oficina de mosaicos	Atelier de mosaïque	Warsztat mozaik	モザイク工房	모자이크 작업장	马赛克工坊	Мозаичная мастерская
+Cloth Workshop	Taller de telas	Oficina de tecidos	Atelier de tissage	Warsztat tkacki	布の工房	옷감 작업장	织布工坊	Ткацкая мастерская
+Lounger Workshop	Taller de tumbonas	Oficina de espreguiçadeiras	Atelier de chaises longues	Warsztat leżaków	寝椅子工房	안락의자 작업장	躺椅工坊	Мастерская шезлонгов
+Jeweller's House	Casa del joyero	Casa do joalheiro	Maison du joaillier	Dom jubilera	宝石商の家	보석공의 집	珠宝匠之家	Дом ювелира
+Lyre Workshop	Taller de liras	Oficina de liras	Atelier de lyres	Warsztat lir	竪琴工房	리라 작업장	里拉琴工坊	Мастерская лир
+Vineyard Villa	Villa del viñedo	Vila do vinhedo	Villa du vignoble	Willa winnicy	ブドウ園の邸宅	포도원 빌라	葡萄园别墅	Вилла виноградника
+Forge	Forja	Forja	Forge	Kuźnia	鍛冶場	대장간	锻造坊	Кузница
+Papyrus House	Casa del papiro	Casa do papiro	Maison du papyrus	Dom papirusu	パピルスの家	파피루스 공방	纸莎草坊	Дом папируса
+Caviar Tholos	Tholos del caviar	Tholos do caviar	Tholos du caviar	Tolos kawioru	キャビアのトロス	캐비아 톨로스	鱼子酱圆殿	Икорный толос
+Round Buildings	Edificios redondos	Edifícios redondos	Bâtiments ronds	Okrągłe budynki	円形の建物	원형 건물	圆形建筑	Круглые здания
+Raised Pavilion	Pabellón elevado	Pavilhão elevado	Pavillon surélevé	Podwyższony pawilon	高床の東屋	높은 정자	高台凉亭	Приподнятый павильон
+Villa Rotunda	Rotonda de la villa	Rotunda da vila	Rotonde de la villa	Rotunda willi	邸宅の円堂	빌라 원형 건물	别墅圆厅	Ротонда виллы
+Valeria Tholos (Colourful)	Tholos de Valeria (Colorido)	Tholos de Valéria (Colorido)	Tholos de Valeria (Coloré)	Tolos Valerii (kolorowy)	ウァレリアのトロス（カラフル）	발레리아 톨로스 (화려한 색)	瓦莱里娅圆殿（彩色）	Толос Валерии (Разноцветный)
+Large Tholos	Tholos grande	Tholos grande	Grand tholos	Duży tolos	大きなトロス	큰 톨로스	大圆殿	Большой толос
+Bath Pavilion	Pabellón de baño	Pavilhão de banho	Pavillon de bains	Pawilon łaźni	浴場の東屋	목욕 정자	浴场凉亭	Банный павильон
+Mausoleum Rotunda	Rotonda del mausoleo	Rotunda do mausoléu	Rotonde du mausolée	Rotunda mauzoleum	霊廟の円堂	영묘 원형 건물	陵墓圆厅	Ротонда мавзолея
+Theatre Tiers	Gradas del teatro	Arquibancadas do teatro	Gradins du théâtre	Widownia teatru	劇場の観客席	극장 관람석	剧场看台	Ярусы театра
+Glassblower's Pavilion	Pabellón del soplador de vidrio	Pavilhão do soprador de vidro	Pavillon du souffleur de verre	Pawilon dmuchacza szkła	ガラス吹き職人の東屋	유리 장인의 정자	吹玻璃匠凉亭	Павильон стеклодува
+Appetizer House	Casa de aperitivos	Casa de petiscos	Maison des entrées	Dom przystawek	前菜の家	전채 요리집	开胃菜馆	Закусочная
+Kosmetician's Workshop	Taller del cosmético	Oficina do cosmeticista	Atelier du cosméticien	Warsztat kosmetyka	化粧師の工房	화장품 작업장	化妆品工坊	Мастерская косметолога
+Pomegranate Tower	Torre de granadas	Torre de romãs	Tour des grenades	Wieża granatów	ザクロの塔	석류 탑	石榴塔	Гранатовая башня
+Warehouses	Almacenes	Armazéns	Entrepôts	Magazyny	倉庫	창고들	仓库群	Склады
+Open Storage Hall	Almacén abierto	Armazém aberto	Entrepôt ouvert	Otwarta hala magazynowa	開放貯蔵庫	개방형 저장고	开放仓库	Открытое хранилище
+Open-ended Storage Hall	Almacén de extremos abiertos	Armazém de pontas abertas	Entrepôt à extrémités ouvertes	Hala magazynowa z otwartymi końcami	両端開放の貯蔵庫	양끝 개방형 저장고	两端开放仓库	Хранилище с открытыми торцами
+Closed Storage Hall	Almacén cerrado	Armazém fechado	Entrepôt fermé	Zamknięta hala magazynowa	閉じた貯蔵庫	폐쇄형 저장고	封闭仓库	Закрытое хранилище
+Large Closed Storage Hall	Almacén cerrado grande	Armazém fechado grande	Grand entrepôt fermé	Duża zamknięta hala magazynowa	大きな閉じた貯蔵庫	큰 폐쇄형 저장고	大型封闭仓库	Большое закрытое хранилище
+Vaulted Storehouse	Almacén abovedado	Armazém abobadado	Entrepôt voûté	Sklepiony magazyn	ヴォールト天井の倉庫	궁륭 창고	拱顶仓库	Сводчатый склад
+Large Depot	Depósito grande	Depósito grande	Grand dépôt	Duży skład	大きな集積所	큰 보급소	大型仓储站	Большой склад
+Armory Hall	Sala de armas	Salão de armas	Salle d'armes	Zbrojownia	武器庫の広間	무기고 전당	军械大厅	Оружейный зал
+Stable	Establo	Estábulo	Écurie	Stajnia	厩舎	마구간	马厩	Конюшня
+Pigsty	Pocilga	Chiqueiro	Porcherie	Chlew	豚小屋	돼지우리	猪圈	Свинарник
+Trade Office Level 3	Nivel de oficina comercial 3	Nível de escritório comercial 3	Niveau de comptoir 3	Poziom biura handlowego 3	交易所の段階 3	무역 사무소 단계 3	贸易办事处等级 3	Уровень торговой конторы 3
+Trade Office Level 2	Nivel de oficina comercial 2	Nível de escritório comercial 2	Niveau de comptoir 2	Poziom biura handlowego 2	交易所の段階 2	무역 사무소 단계 2	贸易办事处等级 2	Уровень торговой конторы 2
+Boat Storage	Almacén de barcas	Garagem de barcos	Remise à bateaux	Przechowalnia łodzi	船置き場	보트 보관소	船只存放处	Лодочный склад
+Pigment Hall	Sala de pigmentos	Salão de pigmentos	Salle des pigments	Hala pigmentów	顔料の館	안료 전당	颜料厅	Зал пигментов
+Military Stables	Establos militares	Estábulos militares	Écuries militaires	Stajnie wojskowe	軍用厩舎	군마구간	军用马厩	Военные конюшни
+Silica Huts	Cabañas de sílice	Cabanas de sílica	Huttes de silice	Chaty krzemionki	珪砂の小屋	규사 오두막	硅砂小屋	Кремнезёмные хижины
+Latium Production	Producción de Latium	Produção do Lácio	Production du Latium	Produkcja Lacjum	ラティウムの生産施設	라티움 생산 시설	拉丁姆生产建筑	Производство Лация
+Fisheries & Sea Produce	Pesquerías y productos del mar	Pescarias e produtos do mar	Pêcheries et produits de la mer	Łowiska i owoce morza	漁業と海産物	어업과 해산물	渔业与海产	Рыбные промыслы и морепродукты
+Weavers	Tejedores	Tecelões	Tisserands	Tkacze	織工たち	직조공들	织工们	Ткачи
+Craftsman	Artesano	Artesão	Artisan	Rzemieślnik	職人	기술공	手艺人	Мастер
+Artisans	Artesanos	Artesãos	Artisans	Rzemieślnicy	職人たち	장인들	工匠们	Ремесленники
+Farms & Plantations	Granjas y plantaciones	Fazendas e plantações	Fermes et plantations	Farmy i plantacje	農場と農園	농장과 대농장	农场与种植园	Фермы и плантации
+Animal Farms	Granjas de animales	Fazendas de animais	Élevages	Hodowle zwierząt	畜産農場	가축 농장	畜牧农场	Животноводческие фермы
+Food Production	Producción de alimentos	Produção de alimentos	Production alimentaire	Produkcja żywności	食料生産	식량 생산	食物生产	Производство еды
+Smiths	Herreros	Ferreiros	Forgerons	Kowale	鍛冶屋たち	대장장이들	铁匠们	Кузнецы
+Raw Materials	Materias primas	Matérias-primas	Matières premières	Surowce	原材料	원자재	原材料	Сырьё
+Industry	Industria	Indústria	Industrie	Przemysł	産業	산업	工业	Промышленность
+Celtic Timber	Madera celta	Madeira celta	Bois celte	Celtyckie drewno	ケルトの木造	켈트 목조	凯尔特木构	Кельтская древесина
+Thatch-Roofed	Con tejado de paja	Com telhado de palha	À toit de chaume	Kryte strzechą	茅葺き	초가지붕	茅草顶	С соломенной крышей
+Thatch Shack	Choza de paja	Barraco de palha	Cabane en chaume	Szałas kryty strzechą	茅葺きの小屋	초가 판잣집	茅草棚屋	Соломенная лачуга
+Stilted Shack	Choza sobre pilotes	Barraco sobre palafitas	Cabane sur pilotis	Szałas na palach	高床式の掘っ立て小屋	기둥 위 판잣집	高脚棚屋	Лачуга на сваях
+Slave House	Casa de esclavos	Casa de escravos	Maison des esclaves	Dom niewolników	奴隷の家	노예 숙소	奴隶屋	Дом рабов
+Animal Stalls	Establos	Estábulos	Étables	Zagrody dla zwierząt	家畜小屋	가축 우리	牲畜棚	Стойла
+Hemp Huts	Cabañas de cáñamo	Cabanas de cânhamo	Huttes de chanvre	Chaty konopne	麻の小屋	대마 오두막	大麻小屋	Конопляные хижины
+Oat Farmhouse	Casa de la granja de avena	Casa da fazenda de aveia	Ferme à avoine	Dom farmy owsa	オーツ麦農家	귀리 농가	燕麦农舍	Дом овсяной фермы
+Amber Hut	Cabaña de ámbar	Cabana de âmbar	Hutte d'ambre	Chata bursztynowa	琥珀小屋	호박 오두막	琥珀小屋	Янтарная хижина
+Granite Hut	Cabaña de granito	Cabana de granito	Hutte de granit	Granitowa chata	花崗岩の小屋	화강암 오두막	花岗岩小屋	Гранитная хижина
+Morrigan Harbour	Puerto de Morrigan	Porto de Morrigan	Port de Morrigan	Port Morrigan	モリガンの港	모리건 항구	莫瑞甘港	Гавань Морриган
+Sawmill Hall	Nave del aserradero	Galpão da serraria	Halle de la scierie	Hala tartaku	製材所の広間	제재소 홀	锯木厂大厅	Зал лесопилки
+Lye Hall	Sala de la lejía	Salão da lixívia	Salle de la lessive	Hala ługu	灰汁の館	잿물 전당	碱液厅	Щелочной зал
+Brew Hall	Sala de cervecería	Salão cervejeiro	Salle de brassage	Warzelnia	醸造所の広間	양조장	酿酒厅	Пивоваренный зал
+Clan Hall	Salón del clan	Salão do clã	Salle du clan	Sala klanu	氏族の広間	씨족 회관	氏族大厅	Зал клана
+Bronze Smith's Hut	Cabaña del broncista	Cabana do bronzeiro	Hutte du bronzier	Chata brązownika	青銅職人の小屋	청동 장인의 오두막	青铜匠小屋	Хижина бронзовщика
+Cockle Hut	Cabaña de berberechos	Cabana de berbigões	Hutte à coques	Chata sercówek	ザルガイ小屋	새조개 오두막	鸟蛤小屋	Хижина сердцевидок
+Butcher's Roundhouse	Casa redonda del carnicero	Casa redonda do açougueiro	Maison ronde du boucher	Okrągły dom rzeźnika	肉屋の円形家屋	정육점 원형 가옥	屠夫圆屋	Круглый дом мясника
+Eel Hut	Cabaña de anguilas	Cabana de enguias	Hutte à anguilles	Chata węgorzy	ウナギ小屋	장어 오두막	鳗鱼小屋	Хижина угрей
+Herbalist's House	Casa del herbolario	Casa do herbalista	Maison de l'herboriste	Dom zielarza	薬草師の家	약초상의 집	草药师之家	Дом травника
+Moor Huts	Cabañas del páramo	Cabanas do charco	Huttes de la lande	Chaty wrzosowiskowe	荒れ地の小屋	황무지 오두막	荒原小屋	Хижины на пустоши
+Thatch Warehouse	Almacén de paja	Armazém de palha	Entrepôt à chaume	Magazyn strzechy	茅葺きの倉庫	초가 창고	茅草仓库	Соломенный склад
+Celtic Harbor Storehouse	Almacén portuario celta	Armazém portuário celta	Entrepôt portuaire celte	Celtycki magazyn portowy	ケルトの港湾倉庫	켈트 항구 창고	凯尔特港口仓库	Кельтский портовый склад
+Sheep Barn	Aprisco	Aprisco	Bergerie	Owczarnia	羊小屋	양 헛간	羊舍	Овчарня
+Barley Barn	Granero de cebada	Celeiro de cevada	Grange à orge	Stodoła jęczmienia	大麦の納屋	보리 헛간	大麦谷仓	Ячменный амбар
+Reed Shoe Huts	Cabañas de calzado de junco	Cabanas de calçados de junco	Huttes de chaussures en roseau	Chaty obuwia z trzciny	葦の履物小屋	갈대 신발 오두막	芦苇鞋小屋	Хижины тростниковой обуви
+Torc Longhouse	Casa larga del torque	Casa comprida do torque	Longue maison du torque	Długi dom torkwesu	トルクの長屋	토크 긴 집	项圈长屋	Длинный дом торквеса
+Samphire Hut	Cabaña de hinojo marino	Cabana de funcho-marinho	Hutte de salicorne	Chata sołonki	サンファイア小屋	퉁퉁마디 오두막	海蓬子小屋	Хижина солероса
+Malt House	Maltería	Maltaria	Malterie	Słodownia	麦芽製造所	맥아 제조소	麦芽坊	Солодовня
+Round Thatch-Roofed	Redondo con tejado de paja	Redondo com telhado de palha	Rond à toit de chaume	Okrągłe kryte strzechą	円形の茅葺き	원형 초가지붕	圆形茅草顶	Круглые с соломенной крышей
+Stilt Hut	Cabaña sobre pilotes	Cabana sobre palafitas	Hutte sur pilotis	Chata na palach	高床式の小屋	수상 오두막	高脚小屋	Хижина на сваях
+Aurochs Hut	Cabaña de uros	Cabana de auroques	Hutte d'aurochs	Chata turów	オーロックス小屋	오록스 오두막	原牛小屋	Хижина туров
+Celtic Warrior's Hut	Cabaña del guerrero celta	Cabana do guerreiro celta	Hutte du guerrier celte	Chata celtyckiego wojownika	ケルト戦士の小屋	켈트 전사의 오두막	凯尔特战士小屋	Хижина кельтского воина
+Round Wooden House	Casa de madera redonda	Casa de madeira redonda	Maison en bois ronde	Okrągły drewniany dom	円形の木造家屋	원형 목조 가옥	圆形木屋	Круглый деревянный дом
+Round Celtic House	Casa celta redonda	Casa celta redonda	Maison celte ronde	Okrągły dom celtycki	ケルトの円形家屋	켈트 원형 가옥	凯尔特圆屋	Круглый кельтский дом
+Weaver's Roundhouse	Casa redonda del tejedor	Casa redonda do tecelão	Maison ronde du tisserand	Okrągły dom tkacza	織工の円形家屋	직조공 원형 가옥	织工圆屋	Круглый дом ткача
+Cheese Roundhouse	Casa redonda del queso	Casa redonda do queijo	Maison ronde du fromage	Okrągły dom serowara	チーズの円形家屋	치즈 원형 가옥	奶酪圆屋	Круглый сырный дом
+Dyer's Hut	Cabaña del tintorero	Cabana do tintureiro	Hutte du teinturier	Chata farbiarza	染物師の小屋	염색공의 오두막	染匠小屋	Хижина красильщика
+Reed Hut	Cabaña de juncos	Cabana de juncos	Hutte en roseaux	Chata z trzciny	葦の小屋	갈대 오두막	芦苇小屋	Тростниковая хижина
+Dye Plant Huts	Cabañas de plantas tintóreas	Cabanas de plantas tintureiras	Huttes de plantes tinctoriales	Chaty roślin barwierskich	染料植物の小屋	염료 식물 오두막	染料植物小屋	Хижины красильных растений
+Thatch Materials Warehouse	Almacén de materiales de paja	Armazém de materiais de palha	Entrepôt de chaume	Magazyn materiałów na strzechę	茅葺き材料の倉庫	초가 자재 창고	茅草材料仓库	Склад кровельной соломы
+Round Storehouse	Almacén redondo	Armazém redondo	Entrepôt rond	Okrągły magazyn	円形の倉庫	원형 창고	圆形仓库	Круглый склад
+Large Thatch-Roofed	Grande con tejado de paja	Grande com telhado de palha	Grand à toit de chaume	Duże kryte strzechą	大きな茅葺き	큰 초가지붕	大型茅草顶	Большие с соломенной крышей
+Long Celtic House	Casa celta alargada	Casa celta comprida	Longue maison celte	Długi dom celtycki	ケルトの長屋	켈트 긴 집	凯尔特长屋	Длинный кельтский дом
+Kontor	Kontor	Kontor	Comptoir	Kantor	商館	상관	商馆	Контора
+Manx Town Hall	Ayuntamiento de Manx	Prefeitura de Manx	Hôtel de ville de Manx	Ratusz Manx	マンクスの町役場	맹크스 시청	曼克斯市政厅	Мэнская ратуша
+Chariot Hall	Sala de carros	Salão de carros	Salle des chars	Hala rydwanów	戦車の広間	전차 전당	战车大厅	Зал колесниц
+Horn Carver's Hall	Sala del tallista de cuerno	Salão do entalhador de chifre	Salle du sculpteur de corne	Hala rzeźbiarza w rogu	角細工師の館	뿔 조각가의 전당	角雕匠大厅	Зал резчика по рогу
+Tailor's Longhouse	Casa larga del sastre	Casa comprida do alfaiate	Longue maison du tailleur	Długi dom krawca	仕立屋の長屋	재단사의 긴 집	裁缝长屋	Длинный дом портного
+Furrier's Roundhouse	Casa redonda del peletero	Casa redonda do peleteiro	Maison ronde du fourreur	Okrągły dom kuśnierza	毛皮職人の円形家屋	모피공 원형 가옥	毛皮匠圆屋	Круглый дом скорняка
+Wheelwright's Shop	Taller del carretero	Oficina do carpinteiro de rodas	Atelier du charron	Warsztat kołodzieja	車大工の工房	수레바퀴 장인 작업장	车轮匠铺	Мастерская колёсника
+Herder's Huts	Cabañas del pastor	Cabanas do pastor	Huttes du berger	Chaty pasterza	牧人の小屋	목동의 오두막	牧人小屋	Хижины пастуха
+Thatched Barn	Granero con tejado de paja	Celeiro com telhado de palha	Grange à toit de chaume	Stodoła kryta strzechą	茅葺きの納屋	초가 헛간	茅草谷仓	Амбар под соломой
+Wood & Shingles	Madera y tejas de madera	Madeira e telhas de madeira	Bois et bardeaux	Drewno i gonty	木と板葺き	목재와 지붕널	木材与木瓦	Дерево и гонт
+Manx Big House	Casa grande de Manx	Casa grande de Manx	Grande maison de Manx	Duży dom Manx	マンクスの大邸宅	맹크스 큰 집	曼克斯大宅	Большой мэнский дом
+Wooden Tannery	Curtiduría de madera	Curtume de madeira	Tannerie en bois	Drewniana garbarnia	木造のなめし場	나무 무두질 공방	木制制革坊	Деревянная дубильня
+Fowler's Tower	Torre del pajarero	Torre do passarinheiro	Tour de l'oiseleur	Wieża ptasznika	鳥猟師の塔	새 사냥꾼의 탑	捕禽人之塔	Башня птицелова
+Wig Tower	Torre de pelucas	Torre de perucas	Tour des perruques	Wieża perukarza	かつらの塔	가발 탑	假发塔	Башня париков
+Logger's Hut	Cabaña del leñador	Cabana do lenhador	Hutte du bûcheron	Chata drwala	木こり小屋	벌목꾼 오두막	伐木工小屋	Хижина лесоруба
+Watchtower	Atalaya	Torre de vigia	Tour de guet	Wieża strażnicza	物見櫓	감시탑	瞭望塔	Сторожевая башня
+Wooden Shack	Choza de madera	Barraco de madeira	Cabane en bois	Drewniana szopa	木の掘っ立て小屋	나무 판잣집	木棚屋	Деревянная лачуга
+Timber Hut	Cabaña de madera	Cabana de madeira	Hutte en bois	Drewniana chata	木造小屋	목조 오두막	木屋	Деревянная хижина
+Small Barn	Granero pequeño	Celeiro pequeno	Petite grange	Mała stodoła	小さな納屋	작은 헛간	小谷仓	Малый амбар
+Tall Wooden Barn	Granero de madera alto	Celeiro de madeira alto	Haute grange en bois	Wysoka drewniana stodoła	高い木造の納屋	높은 나무 헛간	高木谷仓	Высокий деревянный амбар
+Large Granary	Granero grande	Celeiro grande	Grand grenier	Duży spichlerz	大きな穀物倉	큰 곡물 창고	大粮仓	Большое зернохранилище
+Manx Long Barn	Granero largo de Manx	Celeiro comprido de Manx	Longue grange de Manx	Długa stodoła Manx	マンクスの長い納屋	맹크스 긴 헛간	曼克斯长谷仓	Длинный мэнский амбар
+Open-faced Depot	Depósito de frente abierto	Depósito de frente aberta	Dépôt à façade ouverte	Skład z otwartym frontem	前面開放の集積所	전면 개방형 보급소	前开放仓储站	Склад с открытым фасадом
+Half-Timbered Storehouse (Small)	Almacén de entramado (Pequeño)	Armazém enxaimel (Pequeno)	Entrepôt à colombages (Petit)	Magazyn szachulcowy (Mały)	木骨造りの倉庫（小）	목골조 창고 (소)	半木结构仓库（小）	Фахверковый склад (Малый)
+Half-Timbered Storehouse (Medium)	Almacén de entramado (Mediano)	Armazém enxaimel (Médio)	Entrepôt à colombages (Moyen)	Magazyn szachulcowy (Średni)	木骨造りの倉庫（中）	목골조 창고 (중)	半木结构仓库（中）	Фахверковый склад (Средний)
+Half-Timbered Storehouse (Large)	Almacén de entramado (Grande)	Armazém enxaimel (Grande)	Entrepôt à colombages (Grand)	Magazyn szachulcowy (Duży)	木骨造りの倉庫（大）	목골조 창고 (대)	半木结构仓库（大）	Фахверковый склад (Большой)
+Wooden Colonnade	Columnata de madera	Colunata de madeira	Colonnade en bois	Drewniana kolumnada	木の列柱廊	나무 열주랑	木柱廊	Деревянная колоннада
+Wooden Covered Walkway	Pasarela cubierta de madera	Passarela coberta de madeira	Passerelle couverte en bois	Drewniane zadaszone przejście	屋根付きの木の通路	지붕 있는 나무 통로	木制带顶走道	Крытый деревянный переход
+Wooden Covered Enclosure	Cercado cubierto de madera	Cercado coberto de madeira	Enclos couvert en bois	Drewniana zadaszona zagroda	屋根付きの木の囲い	지붕 있는 나무 우리	木制带顶围栏	Крытый деревянный загон
+Albion Production	Producción de Albion	Produção de Albion	Production d'Albion	Produkcja Albionu	アルビオンの生産施設	알비온 생산 시설	阿尔比恩生产建筑	Производство Альбиона
+Marsh Production	Producción de pantano	Produção de pântano	Production des marais	Produkcja bagienna	湿地の生産施設	늪지 생산 시설	沼泽生产建筑	Болотное производство
+Hunting & Gathering	Caza y recolección	Caça e coleta	Chasse et cueillette	Łowiectwo i zbieractwo	狩猟と採集	수렵과 채집	狩猎与采集	Охота и собирательство
+Animal Farms	Granjas de animales	Fazendas de animais	Élevages	Hodowle zwierząt	畜産農場	가축 농장	畜牧农场	Животноводческие фермы
+Food Production	Producción de alimentos	Produção de alimentos	Production alimentaire	Produkcja żywności	食料生産	식량 생산	食物生产	Производство еды
+Farms & Plantations	Granjas y plantaciones	Fazendas e plantações	Fermes et plantations	Farmy i plantacje	農場と農園	농장과 대농장	农场与种植园	Фермы и плантации
+Craftsman	Artesano	Artesão	Artisan	Rzemieślnik	職人	기술공	手艺人	Мастер
+Clothiers	Sastres	Alfaiates	Tailleurs	Krawcy	仕立屋	재단사들	裁缝铺	Портные
+Smiths	Herreros	Ferreiros	Forgerons	Kowale	鍛冶屋たち	대장장이들	铁匠们	Кузнецы
+Industry	Industria	Indústria	Industrie	Przemysł	産業	산업	工业	Промышленность
+Raw Materials	Materias primas	Matérias-primas	Matières premières	Surowce	原材料	원자재	原材料	Сырьё
+Aegyptian Mudbrick	Adobe egipcio	Adobe egípcio	Brique crue égyptienne	Egipska cegła mułowa	エジプトの日干し煉瓦	이집트 진흙 벽돌	埃及泥砖	Египетский саман
+Small Buildings	Edificios pequeños	Edifícios pequenos	Petits bâtiments	Małe budynki	小さな建物	작은 건물	小型建筑	Малые здания
+Barley Storehouse	Almacén de cebada	Depósito de cevada	Entrepôt à orge	Spichlerz jęczmienia	大麦の倉庫	보리 창고	大麦仓库	Ячменное хранилище
+Malt Tower	Torre de malta	Torre de malte	Tour à malt	Wieża słodowa	麦芽の塔	맥아 탑	麦芽塔	Солодовая башня
+Oil Press Tower	Torre de la prensa de aceite	Torre da prensa de azeite	Tour du pressoir à huile	Wieża tłoczni oliwy	搾油の塔	기름 압착 탑	榨油塔	Башня маслобойни
+Collar Maker's House	Casa del fabricante de collares	Casa do fabricante de colares	Maison du faiseur de colliers	Dom wytwórcy obroży	首輪職人の家	목걸이 장인의 집	项圈匠之家	Дом мастера ошейников
+Kahk Bakery	Panadería de kahk	Padaria de kahk	Boulangerie à kahk	Piekarnia kahk	カアク菓子屋	카크 제과점	卡克饼坊	Пекарня кахка
+Lotus Shrine House	Casa santuario del loto	Casa santuário do lótus	Maison-sanctuaire du lotus	Dom-kapliczka lotosu	睡蓮の祠の家	연꽃 사당 가옥	莲花神龛屋	Дом-святилище лотоса
+Sesame House	Casa del sésamo	Casa do gergelim	Maison du sésame	Dom sezamu	ゴマの家	참깨 공방	芝麻坊	Кунжутный дом
+Limestone Works	Cantera de caliza	Pedreira de calcário	Carrière de calcaire	Wytwórnia wapienia	石灰岩工場	석회암 작업장	石灰岩工场	Известняковая мастерская
+Egyptian Shack	Choza egipcia	Barraco egípcio	Cabane égyptienne	Egipska chata	エジプトの掘っ立て小屋	이집트 판잣집	埃及棚屋	Египетская лачуга
+Narrow alley house	Casa de callejón estrecho	Casa de beco estreito	Maison de ruelle étroite	Wąski dom w zaułku	狭い路地の家	좁은 골목집	窄巷房屋	Дом в узком переулке
+Stone Pavilion	Pabellón de piedra	Pavilhão de pedra	Pavillon en pierre	Kamienny pawilon	石の東屋	돌 정자	石亭	Каменный павильон
+Brickmaker's Tower	Torre del ladrillero	Torre do oleiro	Tour du briquetier	Wieża ceglarza	煉瓦職人の塔	벽돌공의 탑	制砖匠之塔	Башня кирпичника
+Bead Maker's House	Casa del abalorero	Casa do miçangueiro	Maison du perlier	Dom koralikarza	ビーズ職人の家	구슬 장인의 집	珠子匠之家	Дом бусинщика
+Mud Hut	Choza de barro	Cabana de barro	Hutte en terre	Lepianka	泥の小屋	진흙 오두막	泥屋	Глинобитная хижина
+Reed Cutter's Hut	Cabaña del cortador de juncos	Cabana do cortador de juncos	Hutte du coupeur de roseaux	Chata trzcinarza	葦刈りの小屋	갈대 베는 사람의 오두막	割苇人小屋	Хижина резчика тростника
+Quarry Hut	Cabaña de cantera	Cabana da pedreira	Hutte de carrière	Chata kamieniołomu	採石場の小屋	채석장 오두막	采石场小屋	Хижина каменоломни
+Concrete Works House	Casa de la obra de hormigón	Casa da obra de concreto	Maison de la bétonnerie	Dom wytwórni betonu	コンクリート工房	콘크리트 공방	混凝土作坊	Дом бетонной мастерской
+Faience Workshop	Taller de loza	Oficina de faiança	Atelier de faïence	Warsztat fajansu	ファイアンス工房	파이앙스 작업장	彩陶工坊	Фаянсовая мастерская
+Medium Buildings	Edificios medianos	Edifícios médios	Bâtiments moyens	Średnie budynki	中くらいの建物	중간 건물	中型建筑	Средние здания
+Chieftain House	Casa del jefe	Casa do chefe	Maison du chef	Dom wodza	族長の家	족장의 집	酋长之家	Дом вождя
+Naukratis Flats	Viviendas de Naucratis	Apartamentos de Náucratis	Logements de Naucratis	Mieszkania Naukratis	ナウクラティスの集合住宅	나우크라티스 공동주택	瑙克拉提斯公寓	Жилища Навкратиса
+Wattle Sheds	Cobertizos de zarzo	Galpões de pau a pique	Abris en clayonnage	Szopy plecione	編み垣の小屋	엮은 헛간	编篱棚屋	Плетёные сараи
+Blue Pigment House	Casa de pigmento azul	Casa de pigmento azul	Maison du pigment bleu	Dom niebieskiego barwnika	青色顔料の家	파란 안료 공방	蓝色颜料坊	Дом синего пигмента
+Brewery	Cervecería	Cervejaria	Brasserie	Browar	醸造所	양조장	酿酒厂	Пивоварня
+Cheese Hut	Cabaña del queso	Cabana do queijo	Hutte à fromage	Chata serowara	チーズ小屋	치즈 오두막	奶酪小屋	Сырная хижина
+Date Farmhouse	Casa de la granja de dátiles	Casa da fazenda de tâmaras	Ferme à dattes	Dom farmy daktyli	ナツメヤシ農家	대추야자 농가	椰枣农舍	Дом финиковой фермы
+Kohl Pavilion	Pabellón del kohl	Pavilhão do kohl	Pavillon du khôl	Pawilon kohlu	コールの東屋	콜 정자	眼影粉亭	Павильон сурьмы
+Hippo Keeper's Rotunda	Rotonda del cuidador de hipopótamos	Rotunda do tratador de hipopótamos	Rotonde du gardien d'hippopotames	Rotunda opiekuna hipopotamów	カバ飼いの円堂	하마 사육사의 원형 건물	河马饲养员圆厅	Ротонда смотрителя гиппопотамов
+Goose Kitchen	Cocina de ocas	Cozinha de gansos	Cuisine à oies	Kuchnia gęsia	ガチョウの厨房	거위 부엌	鹅厨房	Гусиная кухня
+Lotus Tea House	Casa de té del loto	Casa de chá do lótus	Maison de thé du lotus	Herbaciarnia lotosu	睡蓮の茶館	연꽃 찻집	莲花茶馆	Чайный дом лотоса
+Lamp Maker's Rotunda	Rotonda del lamparero	Rotunda do fabricante de lamparinas	Rotonde du fabricant de lampes	Rotunda lampiarza	ランプ職人の円堂	등불 장인의 원형 건물	制灯匠圆厅	Ротонда ламповщика
+Shenti Workshop	Taller de shenti	Oficina de shenti	Atelier de shenti	Warsztat shenti	シェンティ工房	셴티 작업장	腰布工坊	Мастерская шенти
+Kalasiris Tower	Torre de kalasiris	Torre de kalasiris	Tour des kalasiris	Wieża kalasiris	カラシリスの塔	칼라시리스 탑	长袍塔	Башня каласириса
+Perfumery	Perfumería	Perfumaria	Parfumerie	Perfumeria	香水工房	향수 공방	香料坊	Парфюмерная
+Sistrum Workshop	Taller de sistros	Oficina de sistros	Atelier de sistres	Warsztat sistrów	シストラム工房	시스트룸 작업장	叉铃工坊	Мастерская систров
+Large Buildings	Edificios grandes	Edifícios grandes	Grands bâtiments	Duże budynki	大きな建物	큰 건물	大型建筑	Большие здания
+Seat of the Kandis	Sede de los Kandis	Sede dos Kandis	Siège des Kandis	Siedziba Kandis	カンディスの座所	칸디스의 본거지	坎迪斯府邸	Резиденция Кандиса
+Kandis Tomb Gatehouse	Portería de la tumba de Kandis	Portaria da tumba de Kandis	Corps de garde du tombeau de Kandis	Grobowiec Kandis: brama	カンディスの墓の門楼	칸디스 무덤 문루	坎迪斯墓门楼	Привратная гробницы Кандиса
+Kandis Tomb Entrance Hall	Vestíbulo de la tumba de Kandis	Saguão da tumba de Kandis	Hall d'entrée du tombeau de Kandis	Grobowiec Kandis: sala wejściowa	カンディスの墓の玄関	칸디스 무덤 입구 홀	坎迪斯墓门厅	Входной зал гробницы Кандиса
+Kandis Tomb Stairway	Escalinata de la tumba de Kandis	Escadaria da tumba de Kandis	Escalier du tombeau de Kandis	Grobowiec Kandis: schody	カンディスの墓の階段	칸디스 무덤 계단	坎迪斯墓阶梯	Лестница гробницы Кандиса
+Kandis Tomb Twin Courtyards	Patios gemelos de la tumba de Kandis	Pátios gêmeos da tumba de Kandis	Cours jumelles du tombeau de Kandis	Grobowiec Kandis: podwójny dziedziniec	カンディスの墓の双子の中庭	칸디스 무덤 쌍둥이 안뜰	坎迪斯墓双庭院	Двойные дворы гробницы Кандиса
+Kandis Tomb Terraces	Terrazas de la tumba de Kandis	Terraços da tumba de Kandis	Terrasses du tombeau de Kandis	Grobowiec Kandis: tarasy	カンディスの墓の段丘	칸디스 무덤 테라스	坎迪斯墓梯台	Террасы гробницы Кандиса
+Kumatic Quarter Temple	Templo del barrio kumático	Templo do bairro kumático	Temple du quartier kumatique	Świątynia w dzielnicy kumackiej	クマティック地区の神殿	쿠마틱 구역 신전	库马蒂克区神庙	Храм кумического квартала
+Columned Entrance	Entrada con columnas	Entrada com colunas	Entrée à colonnes	Wejście z kolumnami	柱のある入口	기둥 입구	列柱入口	Вход с колоннами
+Sanctuary Main Chamber	Cámara principal del santuario	Câmara principal do santuário	Chambre principale du sanctuaire	Główna komnata sanktuarium	聖域の主室	성소 본실	圣所主殿	Главный зал святилища
+Tomb Entrance	Entrada de la tumba	Entrada da tumba	Entrée du tombeau	Wejście do grobowca	墓の入口	무덤 입구	墓穴入口	Вход в гробницу
+Rock Tomb Entrance	Entrada de tumba rupestre	Entrada de tumba rupestre	Entrée de tombeau rupestre	Wejście do grobowca skalnego	岩窟墓の入口	암굴묘 입구	岩墓入口	Вход в скальную гробницу
+Granaries & Stables	Graneros y establos	Celeiros e estábulos	Greniers et écuries	Spichlerze i stajnie	穀物倉と厩舎	곡물 창고와 마구간	粮仓与马厩	Амбары и конюшни
+Stone Warehouse	Almacén de piedra	Armazém de pedra	Entrepôt en pierre	Kamienny magazyn	石造りの倉庫	석조 창고	石仓库	Каменный склад
+Granary	Granero	Celeiro	Grenier	Spichlerz	穀物倉	곡물 창고	粮仓	Зернохранилище
+Depot	Depósito	Depósito	Dépôt	Skład	集積所	보급소	仓储站	Склад
+Sanga Cow Stable	Establo de vacas sanga	Estábulo de vacas sanga	Étable à vaches sanga	Obora krów sanga	サンガ牛の牛舎	상가 소 외양간	桑加牛棚	Коровник санга
+Harbour Stall	Puesto del puerto	Barraca do porto	Étal du port	Stragan portowy	港の露店	항구 가판대	港口摊位	Портовый прилавок
+Camel Stable	Establo de camellos	Estábulo de camelos	Écurie à chameaux	Stajnia wielbłądów	ラクダ小屋	낙타 마구간	骆驼厩	Верблюжья конюшня
+Aegyptian Production	Producción egipcia	Produção egípcia	Production égyptienne	Produkcja egipska	エジプトの生産施設	이집트 생산 시설	埃及生产建筑	Египетское производство
+Riverbank Farms	Granjas ribereñas	Fazendas ribeirinhas	Fermes de berge	Farmy nadrzeczne	川岸の農場	강변 농장	河岸农场	Прибрежные фермы
+Farms	Granjas	Fazendas	Fermes	Farmy	農場	농장들	农场	Фермы
+Plantations	Plantaciones	Plantações	Plantations	Plantacje	農園	대농장	种植园	Плантации
+Animal Farms & Hunting	Granjas de animales y caza	Fazendas de animais e caça	Élevages et chasse	Hodowle i łowiectwo	畜産農場と狩猟	가축 농장 및 사냥	畜牧与狩猎	Фермы и охота
+Weaver	Tejedor	Tecelão	Tisserand	Tkacz	織工	직조공	织工	Ткач
+Artisan	Artesano	Artesão	Artisan	Rzemieślnik	職人	장인	工匠	Ремесленник
+Food Production	Producción de alimentos	Produção de alimentos	Production alimentaire	Produkcja żywności	食料生産	식량 생산	食物生产	Производство еды
+Craftsman	Artesano	Artesão	Artisan	Rzemieślnik	職人	기술공	手艺人	Мастер
+Raw Materials	Materias primas	Matérias-primas	Matières premières	Surowce	原材料	원자재	原材料	Сырьё
+Industry	Industria	Indústria	Industrie	Przemysł	産業	산업	工业	Промышленность
+Construction	Construcción	Construção	Construction	Budowa	建設中	건설 중	施工	Стройка
+Complexes	Complejos	Complexos	Complexes	Kompleksy	複合施設	복합 건물	建筑群	Комплексы
+Heron Complex	Complejo de Herón	Complexo de Heron	Complexe de Héron	Kompleks Herona	ヘロンの複合施設	헤론 복합 건물	希罗建筑群	Комплекс Герона
+Naukratis Administration	Administración de Naucratis	Administração de Náucratis	Administration de Naucratis	Administracja Naukratis	ナウクラティスの行政庁	나우크라티스 행정청	瑙克拉提斯行政厅	Администрация Навкратиса
+Naukratis Peregrine Quarter	Barrio de peregrinos de Naucratis	Bairro dos peregrinos de Náucratis	Quartier des pérégrins de Naucratis	Dzielnica peregrynów Naukratis	ナウクラティスの外国人地区	나우크라티스 외국인 구역	瑙克拉提斯外邦人区	Квартал перегринов Навкратиса
+Hippolytum Village Rock	Roca de la aldea de Hippolytum	Rocha da aldeia de Hippolytum	Rocher du village d'Hippolytum	Skała wioski Hippolytum	ヒッポリュトゥム村の岩	히폴리툼 마을 바위	希波吕图姆村岩石	Скала деревни Ипполитум
+Tomb Work Area	Zona de trabajo de la tumba	Área de trabalho da tumba	Zone de travail du tombeau	Teren prac przy grobowcu	墓の作業場	무덤 작업 구역	墓地作业区	Рабочая зона гробницы
+Villa Complex	Complejo de villa	Complexo da vila	Complexe de villa	Kompleks willi	邸宅の複合施設	빌라 단지	别墅建筑群	Комплекс виллы
+Is-Geirr Post Office	Oficina de correos de Is-Geirr	Agência de correio de Is-Geirr	Bureau de poste d'Is-Geirr	Poczta Is-Geirr	イス・ゲイルの郵便局	이스게이르 우체국	伊斯盖尔驿站	Почта Ис-Гейрр
+Whitecliff Gaol	Cárcel de Whitecliff	Cadeia de Whitecliff	Geôle de Whitecliff	Więzienie Whitecliff	ホワイトクリフ監獄	화이트클리프 감옥	白崖监狱	Тюрьма Уайтклифф
+Is-Geirr Prison	Prisión de Is-Geirr	Prisão de Is-Geirr	Prison d'Is-Geirr	Więzienie Is-Geirr	イス・ゲイルの牢獄	이스게이르 감옥	伊斯盖尔监狱	Тюрьма Ис-Гейрр
+Workers Quarters	Alojamientos de los trabajadores	Alojamentos dos trabalhadores	Quartiers des ouvriers	Kwatery robotników	労働者の宿舎	노동자 숙소	工人宿舍	Жилища рабочих
+Cliffside Quarters	Alojamientos del acantilado	Alojamentos do penhasco	Quartiers de la falaise	Dzielnica na klifie	崖の居住区	절벽 숙소	崖边住所	Жилища на утёсе
+Cliffside Quarters 2	Alojamientos del acantilado 2	Alojamentos do penhasco 2	Quartiers de la falaise 2	Dzielnica na klifie 2	崖の居住区 2	절벽 숙소 2	崖边住所 2	Жилища на утёсе 2
+Port of Naukratis	Puerto de Naucratis	Porto de Náucratis	Port de Naucratis	Port w Naukratis	ナウクラティスの港	나우크라티스 항구	瑙克拉提斯港	Порт Навкратиса
+Baths	Baños	Banhos	Bains	Łaźnie	浴場	목욕탕	浴场	Бани
+Bathhouse	Casa de baños	Casa de banhos	Établissement de bains	Łaźnia	浴場	목욕탕	浴室	Баня
+Bathroom End Piece	Pieza final de baño	Peça final de banheiro	Pièce d'extrémité de salle de bain	Element końcowy łazienki	浴室の端部	욕실 끝 부분	浴室端件	Концевая часть бани
+Bathroom Main Section	Sección principal de baño	Seção principal de banheiro	Section principale de salle de bain	Główna część łazienki	浴室の主要部	욕실 본체	浴室主体	Основная часть бани
+Bath Multi-Pools	Baño de varias piscinas	Banho de várias piscinas	Bains à plusieurs bassins	Łaźnia z wieloma basenami	複数浴槽の浴場	다중 욕조 목욕탕	多池浴场	Баня с несколькими бассейнами
+Rectangular Pool	Piscina rectangular	Piscina retangular	Bassin rectangulaire	Prostokątny basen (napełniony)	長方形のプール	직사각형 수영장	矩形水池	Прямоугольный бассейн
+Temple Pool Water	Agua del estanque del templo	Água do lago do templo	Eau du bassin du temple	Woda basenu świątynnego	神殿の池の水	신전 연못 물	神庙池水	Вода храмового бассейна
+Pool Pavilion	Pabellón de la piscina	Pavilhão da piscina	Pavillon du bassin	Pawilon basenu	プールの東屋	수영장 정자	水池凉亭	Павильон у бассейна
+Bathroom Walls	Muros de baño	Paredes de banheiro	Murs de salle de bain	Ściany łazienki	浴室の壁	욕실 벽들	浴室墙体	Стены бани
+Sunken Bath	Baño hundido	Banho rebaixado	Bain encastré	Zagłębiona łaźnia	掘り込み式の浴場	움푹한 욕탕	下沉浴池	Утопленная купальня
+Bath End	Extremo de baño	Extremidade de banho	Extrémité de bains	Zakończenie łaźni	浴場の端	목욕탕 끝	浴场末端	Конец бани
+Bath Mosaic	Mosaico de baño	Mosaico de banho	Mosaïque de bains	Mozaika łaźni	浴場のモザイク	목욕탕 모자이크	浴场马赛克	Банная мозаика
+Bath Pool Edge	Borde de piscina de baño	Borda de piscina de banho	Bord de bassin	Krawędź basenu	浴槽の縁	욕조 가장자리	浴池边缘	Край бассейна
+Bath Pool Modular 03 02	Piscina de baño modular 03 02	Piscina de banho modular 03 02	Bassin modulaire 03 02	Basen łaźni, moduł 03 02	モジュール式浴槽 03 02	모듈식 욕조 03 02	模块化浴池 03 02	Модульный бассейн 03 02
+Bath Pool Floor	Suelo de piscina de baño	Piso de piscina de banho	Fond de bassin	Dno basenu	浴槽の床	욕조 바닥	浴池底	Дно бассейна
+Small Bath Pool	Piscina de baño pequeña	Piscina de banho pequena	Petit bassin de bains	Mały basen kąpielowy	小さな浴槽	작은 욕조	小浴池	Малый банный бассейн
+Small Bath Pool Pieces	Piezas de piscina de baño pequeña	Peças de piscina de banho pequena	Éléments de petit bassin	Elementy małego basenu łaźni	小さな浴槽のパーツ	작은 욕조 부품	小浴池部件	Части малого банного бассейна
+Bath Pavilion	Pabellón de baño	Pavilhão de banho	Pavillon de bains	Pawilon łaźni	浴場の東屋	목욕 정자	浴场凉亭	Банный павильон
+Bath Temple	Templo de baños	Templo de banhos	Temple des bains	Świątynia łaźni	浴場の神殿	목욕탕 신전	浴场神殿	Банный храм
+Bath 2nd Floor	Baño, 2.ª planta	Banho, 2º andar	Bains, 2e étage	Łaźnia, 2. piętro	浴場 2階	목욕탕 2층	浴场二层	Баня, 2-й этаж
+Bath Platform	Plataforma de baño	Plataforma de banho	Plate-forme de bains	Platforma łaźni	浴場の台座	목욕탕 단	浴场平台	Банная платформа
+Bath Platform Tile	Losa de plataforma de baño	Ladrilho de plataforma de banho	Dalle de plate-forme de bains	Płytka platformy łaźni	浴場の台座タイル	목욕탕 단 타일	浴场平台砖	Плита банной платформы
+Bath Pool Stairs	Escaleras de piscina de baño	Escadas de piscina de banho	Escalier de bassin	Schody basenu	浴槽の階段	욕조 계단	浴池台阶	Лестница бассейна
+Water (1x1)	Agua (1x1)	Água (1x1)	Eau (1x1)	Woda (1x1)	水（1x1）	물 (1x1)	水（1x1）	Вода (1x1)
+Shrines & Temples	Santuarios y templos	Santuários e templos	Sanctuaires et temples	Kapliczki i świątynie	祠と神殿	사당과 신전	神龛与神庙	Святилища и храмы
+Celtic God Temples	Templos de dioses celtas	Templos de deuses celtas	Temples des dieux celtes	Świątynie celtyckich bogów	ケルトの神々の神殿	켈트 신 신전	凯尔特神祇神庙	Храмы кельтских богов
+Egyptian God Temples	Templos de dioses egipcios	Templos de deuses egípcios	Temples des dieux égyptiens	Świątynie egipskich bogów	エジプトの神々の神殿	이집트 신 신전	埃及神祇神庙	Храмы египетских богов
+Roman God Temples	Templos de dioses romanos	Templos de deuses romanos	Temples des dieux romains	Świątynie rzymskich bogów	ローマの神々の神殿	로마 신 신전	罗马神祇神庙	Храмы римских богов
+Aegyptus Temple	Templo de Aegyptus	Templo de Aegyptus	Temple d'Aegyptus	Świątynia Aegyptusa	アエギュプトゥスの神殿	아이깁투스 신전	埃及神庙	Египетский храм
+Valeria Temple	Templo de Valeria	Templo de Valéria	Temple de Valeria	Świątynia Valerii	ウァレリアの神殿	발레리아 신전	瓦莱里娅神庙	Храм Валерии
+Temple of Flora	Templo de Flora	Templo de Flora	Temple de Flore	Świątynia Flory	フローラの神殿	플로라 신전	芙罗拉神庙	Храм Флоры
+Roman God Sanctuaries	Santuarios de dioses romanos	Santuários de deuses romanos	Sanctuaires des dieux romains	Sanktuaria rzymskich bogów	ローマの神々の聖域	로마 신 성소	罗马神祇圣所	Святилища римских богов
+Celtic God Sanctuaries	Santuarios de dioses celtas	Santuários de deuses celtas	Sanctuaires des dieux celtes	Sanktuaria celtyckich bogów	ケルトの神々の聖域	켈트 신 성소	凯尔特神祇圣所	Святилища кельтских богов
+Egyptian God Sanctuaries	Santuarios de dioses egipcios	Santuários de deuses egípcios	Sanctuaires des dieux égyptiens	Sanktuaria egipskich bogów	エジプトの神々の聖域	이집트 신 성소	埃及神祇圣所	Святилища египетских богов
+Fanum Vulkanos	Fanum de Vulcano	Fanum de Vulcano	Fanum de Vulcain	Fanum Vulkanos	ウルカヌスの聖所	불카누스 성소	伏尔甘圣所	Святилище Вулкана
+Augustan Mausoleum	Mausoleo de Augusto	Mausoléu de Augusto	Mausolée d'Auguste	Mauzoleum Augusta	アウグストゥス廟	아우구스투스 영묘	奥古斯都陵墓	Мавзолей Августа
+Tholos	Tholos	Tholos	Tholos	Tolos	トロス	톨로스	圆殿	Толос
+Tholos half	Medio tholos	Meio tholos	Demi-tholos	Połowa tolosu	トロス（半分）	톨로스 절반	半圆殿	Половина толоса
+Oracle Podium	Podio del oráculo	Pódio do oráculo	Podium de l'oracle	Podium wyroczni	神託の壇	신탁 단상	神谕讲台	Подиум оракула
+Valeria Tholos (Colourful)	Tholos de Valeria (Colorido)	Tholos de Valéria (Colorido)	Tholos de Valeria (Coloré)	Tolos Valerii (kolorowy)	ウァレリアのトロス（カラフル）	발레리아 톨로스 (화려한 색)	瓦莱里娅圆殿（彩色）	Толос Валерии (Разноцветный)
+Shrine Building	Edificio del santuario	Edifício do santuário	Bâtiment du sanctuaire	Budynek kapliczki	祠の建物	사당 건물	神龛建筑	Здание часовни
+Sanctuary Circle	Círculo del santuario	Círculo do santuário	Cercle du sanctuaire	Krąg sanktuarium	聖域の円環	성소 원	圣所圆环	Круг святилища
+Egyptian God Shrines	Capillas de dioses egipcios	Capelas de deuses egípcios	Sanctuaires égyptiens	Kapliczki egipskich bogów	エジプトの神々の祠	이집트 신 사당	埃及神祇神龛	Часовни египетских богов
+Replica Sphinx Shrine	Réplica de santuario de la esfinge	Réplica do santuário da esfinge	Réplique du sanctuaire du sphinx	Replika świątyni sfinksa	スフィンクスの祠のレプリカ	스핑크스 사당 복제품	狮身人面像神龛复制品	Копия святилища сфинкса
+Egyptian Altar	Altar egipcio	Altar egípcio	Autel égyptien	Egipski ołtarz	エジプトの祭壇	이집트 제단	埃及祭坛	Египетский алтарь
+Under-Construction Shrine	Santuario en construcción	Santuário em construção	Sanctuaire en construction	Kapliczka w budowie	建設中の祠	건설 중인 사당	在建神龛	Строящееся святилище
+Sanctuary (unfinished)	Santuario (sin terminar)	Santuário (inacabado)	Sanctuaire (inachevé)	Sanktuarium (niedokończone)	聖域（未完成）	성소 (미완성)	圣所（未完成）	Святилище (незаконченный)
+Small Temples	Templos pequeños	Templos pequenos	Petits temples	Małe świątynie	小さな神殿	작은 신전	小型神庙	Малые храмы
+Round Temples	Templos redondos	Templos redondos	Temples ronds	Okrągłe świątynie	円形神殿	원형 신전	圆形神庙	Круглые храмы
+Large Temples	Templos grandes	Templos grandes	Grands temples	Duże świątynie	大きな神殿	큰 신전	大型神庙	Большие храмы
+Monoptery	Monópteros	Monópteros	Monoptères	Monoptery	モノプテロス	모놉테로스	圆亭	Моноптеры
+Exedras	Exedras	Êxedras	Exèdres	Eksedry	エクセドラ	엑세드라	半圆厅	Экседры
+Leisure exedras	Exedras de ocio	Êxedras de lazer	Exèdres de loisir	Eksedry rekreacyjne	憩いのエクセドラ	휴식용 엑세드라	休闲半圆厅	Экседры для отдыха
+Public Buildings	Edificios públicos	Edifícios públicos	Bâtiments publics	Budynki publiczne	公共建築物	공공 건물	公共建筑	Общественные здания
+Colosseum	Coliseo	Coliseu	Colisée	Koloseum	コロッセオ	콜로세움	斗兽场	Колизей
+Forum Bright Foundation	Foro de cimientos claros	Fórum de fundação clara	Forum à fondations claires	Forum, jasny fundament	明るい基礎のフォルム	밝은 기초 포룸	浅色地基广场	Форум на светлом основании
+Dark Foundation Forum	Foro de cimientos oscuros	Fórum de fundação escura	Forum à fondations sombres	Forum na ciemnym fundamencie	暗色の基礎のフォルム	어두운 기초 포룸	深色地基广场	Форум на тёмном основании
+Governor Villa	Villa del gobernador	Vila do governador	Villa du gouverneur	Willa namiestnika	総督の邸宅	총독 빌라	总督别墅	Вилла наместника
+Officium	Officium	Officium	Officium	Oficjum	オフィキウム	오피키움	官署	Оффициум
+Villa Guesthouse	Casa de huéspedes de la villa	Casa de hóspedes da vila	Maison d'hôtes de la villa	Dom gościnny willi	邸宅の客殿	빌라 객사	别墅客房	Гостевой дом виллы
+Library	Biblioteca	Biblioteca	Bibliothèque	Biblioteka	図書館	도서관	图书馆	Библиотека
+Theatre	Teatro	Teatro	Théâtre	Teatr	劇場	극장	剧场	Театр
+Baths	Baños	Banhos	Bains	Łaźnie	浴場	목욕탕	浴场	Бани
+Aleatorium	Aleatorium	Aleatorium	Aleatorium	Aleatorium	アレアトリウム	알레아토리움	赌场	Алеаториум
+Gambling House (Greek-Roman)	Casa de juego (Grecorromano)	Casa de jogos (Greco-romano)	Maison de jeu (Gréco-romain)	Szulernia (grecko-rzymska)	賭博場（ギリシャ・ローマ）	도박장 (그리스·로마)	赌坊（希腊罗马）	Игорный дом (Греко-римский)
+Grammaticus	Gramático	Gramático	Grammairien	Grammaticus	文法教師	문법 교사	文法教师	Грамматик
+Valeria Tavern	Taberna de Valeria	Taverna de Valéria	Taverne de Valeria	Karczma Valerii	ウァレリアの酒場	발레리아 선술집	瓦莱里娅酒馆	Таверна Валерии
+Tavern	Taberna	Taverna	Taverne	Karczma	酒場	선술집	酒馆	Таверна
+Hall of Echoes	Sala de los ecos	Salão dos ecos	Salle des échos	Sala echa	こだまの広間	메아리의 전당	回声大厅	Зал эха
+Market	Mercado	Mercado	Marché	Targowisko	市場	시장	集市	Рынок
+Apothecary	Botica	Boticário	Apothicaire	Aptekarz	薬屋	약방	药铺	Аптека
+Vigiles	Vigiles	Vigias	Vigiles	Wigilowie	夜警隊	야경대	守夜队	Вигилы
+Vigiles on wooden planks	Vigiles sobre tablones	Vigias sobre tábuas	Vigiles sur planches	Wigilowie na drewnianych deskach	板の上の夜警隊	나무판 위의 야경대	木板上的守夜队	Вигилы на досках
+Custodia	Custodia	Custódia	Custodia	Kustodia	クストディア	쿠스토디아	库斯托迪亚	Кустодия
+Custodia on wooden planks	Custodia sobre tablones	Custódia sobre tábuas	Custodia sur planches	Strażnica miejska na drewnianych deskach	板の上のクストディア	나무판 위의 쿠스토디아	木板上的库斯托迪亚	Кустодия на досках
+Medici	Médici	Médici	Médicis	Medyceusze	メディチ	메디치	美第奇	Медичи
+Medici on wooden planks	Médici sobre tablones	Médici sobre tábuas	Médicis sur planches	Medycy na drewnianych deskach	板の上のメディチ	나무판 위의 메디치	木板上的美第奇	Медичи на досках
+Latrine	Letrina	Latrina	Latrines	Latryna	公衆便所	공중화장실	公厕	Отхожее место
+Firepit	Fogata	Fogueira	Foyer	Ognisko	焚き火台	화덕	火坑	Кострище
+Observatory	Observatorio	Observatório	Observatoire	Obserwatorium	天文台	천문대	天文台	Обсерватория
+Well	Pozo	Poço	Puits	Studnia	井戸	우물	井	Колодец
+Watchtower	Atalaya	Torre de vigia	Tour de guet	Wieża strażnicza	物見櫓	감시탑	瞭望塔	Сторожевая башня
+Houses	Casas	Casas	Maisons	Domy	家屋	집	房屋	Дома
+Libertus Residence	Residencia del liberto	Residência do liberto	Résidence de l'affranchi	Dom Wyzwoleńca	解放奴隷の邸宅	해방민 저택	自由民府邸	Резиденция вольноотпущенника
+Libertus Residence (Shadow of Syrah)	Residencia del liberto (Sombra de Syrah)	Residência do liberto (Sombra de Syrah)	Résidence de l'affranchi (Ombre de Syrah)	Rezydencja wyzwoleńca (Cień Syrah)	解放奴隷の邸宅（シラーの影）	해방민 저택 (시라의 그림자)	自由民府邸（西拉之影）	Резиденция вольноотпущенника (Тень Сиры)
+Libertus Residence (Painted)	Residencia del liberto (Pintado)	Residência do liberto (Pintado)	Résidence de l'affranchi (Peint)	Rezydencja wyzwoleńca (Malowany)	解放奴隷の邸宅（彩色）	해방민 저택 (채색된)	自由民府邸（彩绘）	Резиденция вольноотпущенника (Расписной)
+Libertus Residence (Hellenic Blue)	Residencia del liberto (Azul helénico)	Residência do liberto (Azul helênico)	Résidence de l'affranchi (Bleu hellénique)	Rezydencja wyzwoleńca (Helleński niebieski)	解放奴隷の邸宅（ギリシャの青）	해방민 저택 (헬레니즘 파랑)	自由民府邸（希腊蓝）	Резиденция вольноотпущенника (Эллинский синий)
+Libertus Residence (Terracotta)	Residencia del liberto (Terracota)	Residência do liberto (Terracota)	Résidence de l'affranchi (Terre cuite)	Rezydencja wyzwoleńca (Terakota)	解放奴隷の邸宅（テラコッタ）	해방민 저택 (테라코타)	自由民府邸（陶瓦）	Резиденция вольноотпущенника (Терракота)
+Plebeian Residence	Residencia plebeya	Residência plebeia	Résidence plébéienne	Dom Plebejusza	平民の住居	평민 주택	平民住宅	Дом плебея
+Plebeian Residence (Shadow of Syrah)	Residencia plebeya (Sombra de Syrah)	Residência plebeia (Sombra de Syrah)	Résidence plébéienne (Ombre de Syrah)	Rezydencja plebejska (Cień Syrah)	平民の住居（シラーの影）	평민 주택 (시라의 그림자)	平民住宅（西拉之影）	Дом плебея (Тень Сиры)
+Plebeian Residence (Painted)	Residencia plebeya (Pintado)	Residência plebeia (Pintado)	Résidence plébéienne (Peint)	Rezydencja plebejska (Malowany)	平民の住居（彩色）	평민 주택 (채색된)	平民住宅（彩绘）	Дом плебея (Расписной)
+Plebeian Residence (Terracotta)	Residencia plebeya (Terracota)	Residência plebeia (Terracota)	Résidence plébéienne (Terre cuite)	Rezydencja plebejska (Terakota)	平民の住居（テラコッタ）	평민 주택 (테라코타)	平民住宅（陶瓦）	Дом плебея (Терракота)
+Eques Residence	Residencia del eques	Residência do eques	Résidence de l'eques	Dom Ekwity	エクィテスの邸宅	기사 계급 저택	骑士阶层府邸	Резиденция всадника
+Eques Residence (Shadow of Syrah)	Residencia del eques (Sombra de Syrah)	Residência do eques (Sombra de Syrah)	Résidence de l'eques (Ombre de Syrah)	Rezydencja ekwity (Cień Syrah)	エクィテスの邸宅（シラーの影）	기사 계급 저택 (시라의 그림자)	骑士阶层府邸（西拉之影）	Резиденция всадника (Тень Сиры)
+Eques Residence (Painted)	Residencia del eques (Pintado)	Residência do eques (Pintado)	Résidence de l'eques (Peint)	Rezydencja ekwity (Malowany)	エクィテスの邸宅（彩色）	기사 계급 저택 (채색된)	骑士阶层府邸（彩绘）	Резиденция всадника (Расписной)
+Eques Residence (Terracotta)	Residencia del eques (Terracota)	Residência do eques (Terracota)	Résidence de l'eques (Terre cuite)	Rezydencja ekwity (Terakota)	エクィテスの邸宅（テラコッタ）	기사 계급 저택 (테라코타)	骑士阶层府邸（陶瓦）	Резиденция всадника (Терракота)
+Eques Residence (Red Terracotta)	Residencia del eques (Terracota roja)	Residência do eques (Terracota vermelha)	Résidence de l'eques (Terre cuite rouge)	Rezydencja ekwity (Czerwona terakota)	エクィテスの邸宅（赤いテラコッタ）	기사 계급 저택 (붉은 테라코타)	骑士阶层府邸（红色陶瓦）	Резиденция всадника (Красная терракота)
+Eques Residence (Greco-Roman Blue)	Residencia del eques (Azul grecorromano)	Residência do eques (Azul greco-romano)	Résidence de l'eques (Bleu gréco-romain)	Rezydencja ekwity (Grecko-rzymski niebieski)	エクィテスの邸宅（ギリシャ・ローマの青）	기사 계급 저택 (그리스·로마 파랑)	骑士阶层府邸（希腊罗马蓝）	Резиденция всадника (Греко-римский синий)
+Patrician Residence	Residencia patricia	Residência patrícia	Résidence patricienne	Dom Patrycjusza	貴族の邸宅	귀족 저택	贵族府邸	Резиденция патриция
+Patrician Residence (Shadow of Syrah)	Residencia patricia (Sombra de Syrah)	Residência patrícia (Sombra de Syrah)	Résidence patricienne (Ombre de Syrah)	Rezydencja patrycjuszowska (Cień Syrah)	貴族の邸宅（シラーの影）	귀족 저택 (시라의 그림자)	贵族府邸（西拉之影）	Резиденция патриция (Тень Сиры)
+Patrician Residence (Painted)	Residencia patricia (Pintado)	Residência patrícia (Pintado)	Résidence patricienne (Peint)	Rezydencja patrycjuszowska (Malowany)	貴族の邸宅（彩色）	귀족 저택 (채색된)	贵族府邸（彩绘）	Резиденция патриция (Расписной)
+Patrician Residence (Painted, Brown Terracotta)	Residencia patricia (Pintado, Terracota marrón)	Residência patrícia (Pintado, Terracota marrom)	Résidence patricienne (Peint, Terre cuite brune)	Rezydencja patrycjuszowska (Malowany, Brązowa terakota)	貴族の邸宅（彩色、茶色のテラコッタ）	귀족 저택 (채색된, 갈색 테라코타)	贵族府邸（彩绘、棕色陶瓦）	Резиденция патриция (Расписной, Коричневая терракота)
+Patrician Residence (Terracotta)	Residencia patricia (Terracota)	Residência patrícia (Terracota)	Résidence patricienne (Terre cuite)	Rezydencja patrycjuszowska (Terakota)	貴族の邸宅（テラコッタ）	귀족 저택 (테라코타)	贵族府邸（陶瓦）	Резиденция патриция (Терракота)
+Patrician Residence (Greco-Roman Blue)	Residencia patricia (Azul grecorromano)	Residência patrícia (Azul greco-romano)	Résidence patricienne (Bleu gréco-romain)	Rezydencja patrycjuszowska (Grecko-rzymski niebieski)	貴族の邸宅（ギリシャ・ローマの青）	귀족 저택 (그리스·로마 파랑)	贵族府邸（希腊罗马蓝）	Резиденция патриция (Греко-римский синий)
+Wader Residence	Residencia del vadeador	Residência do vadeador	Résidence de l'échassier	Domy Wędrowca	渉猟者の住居	얕은 물 건너는 사람의 집	涉水者住宅	Дом бродильщика
+Wader Residence (Moss-Ridden)	Residencia del vadeador (Cubierto de musgo)	Residência do vadeador (Coberto de musgo)	Résidence de l'échassier (Couvert de mousse)	Rezydencja brodzącego (Porośnięty mchem)	渉猟者の住居（苔むした）	얕은 물 건너는 사람의 집 (이끼 낀)	涉水者住宅（长满苔藓）	Дом бродильщика (Замшелый)
+Smith Residence	Residencia del herrero	Residência do ferreiro	Résidence du forgeron	Dom Rzemieślnika	鍛冶屋の住居	대장장이 주택	铁匠住宅	Дом кузнеца
+Smith Residence (Moss-Ridden)	Residencia del herrero (Cubierto de musgo)	Residência do ferreiro (Coberto de musgo)	Résidence du forgeron (Couvert de mousse)	Rezydencja kowala (Porośnięty mchem)	鍛冶屋の住居（苔むした）	대장장이 주택 (이끼 낀)	铁匠住宅（长满苔藓）	Дом кузнеца (Замшелый)
+Mercator Residence	Residencia del mercader	Residência do mercador	Résidence du marchand	Domy merkatora	商人の邸宅	상인 저택	商人府邸	Резиденция купца
+Mercator Residence (Painted)	Residencia del mercader (Pintado)	Residência do mercador (Pintado)	Résidence du marchand (Peint)	Rezydencja kupca (Malowany)	商人の邸宅（彩色）	상인 저택 (채색된)	商人府邸（彩绘）	Резиденция купца (Расписной)
+Mercator Residence (Terracotta)	Residencia del mercader (Terracota)	Residência do mercador (Terracota)	Résidence du marchand (Terre cuite)	Rezydencja kupca (Terakota)	商人の邸宅（テラコッタ）	상인 저택 (테라코타)	商人府邸（陶瓦）	Резиденция купца (Терракота)
+Alderman Residence	Residencia de concejal	Residência de vereador	Résidence d'échevin	Dom Starszego	参事の邸宅	시의원 저택	市议员府邸	Резиденция олдермена
+Alderman Residence (Moss-Ridden)	Residencia de concejal (Cubierto de musgo)	Residência de vereador (Coberto de musgo)	Résidence d'échevin (Couvert de mousse)	Rezydencja rajcy (Porośnięty mchem)	参事の邸宅（苔むした）	시의원 저택 (이끼 낀)	市议员府邸（长满苔藓）	Резиденция олдермена (Замшелый)
+Noble Residence	Residencia noble	Residência nobre	Résidence noble	Dom wielmoży	貴族の邸宅	귀족 저택	贵族府邸	Резиденция знати
+Noble Residence (Painted)	Residencia noble (Pintado)	Residência nobre (Pintado)	Résidence noble (Peint)	Szlachecka rezydencja (Malowany)	貴族の邸宅（彩色）	귀족 저택 (채색된)	贵族府邸（彩绘）	Резиденция знати (Расписной)
+Noble Residence (Terracotta)	Residencia noble (Terracota)	Residência nobre (Terracota)	Résidence noble (Terre cuite)	Szlachecka rezydencja (Terakota)	貴族の邸宅（テラコッタ）	귀족 저택 (테라코타)	贵族府邸（陶瓦）	Резиденция знати (Терракота)
+Thresher Residence	Residencia del trillador	Residência do debulhador	Résidence du batteur	Domostwo rolniczki	脱穀者の住居	탈곡공 주택	打谷人住宅	Дом молотильщика
+Potter Residence	Residencia del alfarero	Residência do oleiro	Résidence du potier	Domostwo garncarza	陶工の住居	도공 주택	陶工住宅	Дом гончара
+Chanter Residence	Residencia del cantor	Residência do cantor	Résidence du chantre	Domostwo śpiewaczki	詠唱者の邸宅	영창자 저택	吟唱者府邸	Резиденция певчего
+Scribe Residence (Greek-Roman)	Residencia del escriba (Grecorromano)	Residência do escriba (Greco-romano)	Résidence du scribe (Gréco-romain)	Domostwo skryby (grecko-rzymskie)	書記の邸宅（ギリシャ・ローマ）	서기관 저택 (그리스·로마)	书吏府邸（希腊罗马）	Резиденция писца (Греко-римский)
+Gymnasiarch Residence (Greek-Roman)	Residencia del gimnasiarca (Grecorromano)	Residência do ginasiarca (Greco-romano)	Résidence du gymnasiarque (Gréco-romain)	Domostwo gimnazjarchini (grecko-rzymskie)	体育長官の邸宅（ギリシャ・ローマ）	김나시아르코스 저택 (그리스·로마)	体育官府邸（希腊罗马）	Резиденция гимнасиарха (Греко-римский)
+Greco-Roman Residence	Residencia grecorromana	Residência greco-romana	Résidence gréco-romaine	Grecko-rzymskie domostwo	ギリシャ・ローマ風の邸宅	그리스·로마식 저택	希腊罗马式府邸	Греко-римская резиденция
+Syracuse Slave House	Casa de esclavos de Siracusa	Casa de escravos de Siracusa	Maison des esclaves de Syracuse	Syrakuzański dom niewolników	シラクサの奴隷の家	시라쿠사 노예 숙소	叙拉古奴隶屋	Дом рабов Сиракуз
+Harbour & Warehouses	Puerto y almacenes	Porto e armazéns	Port et entrepôts	Port i magazyny	港と倉庫	항구와 창고	港口与仓库	Гавань и склады
+Harbour Buildings	Edificios portuarios	Edifícios portuários	Bâtiments portuaires	Budynki portowe	港の建物	항구 건물	港口建筑	Портовые здания
+Nile Boat Shipyard	Astillero de barcas del Nilo	Estaleiro de barcos do Nilo	Chantier naval du Nil	Stocznia łodzi nilowych	ナイル川の造船所	나일강 조선소	尼罗河船坞	Верфь нильских лодок
+Trading Pier	Muelle comercial	Píer comercial	Jetée commerciale	Molo handlowe	交易の桟橋	무역 부두	贸易码头	Торговый пирс
+Repair Crane	Grúa de reparación	Guindaste de reparo	Grue de réparation	Dźwig remontowy	修理用クレーン	수리 크레인	维修起重机	Ремонтный кран
+Krokopis	Krokopis	Krokopis	Krokopis	Krokopis	クロコピス	크로코피스	克罗科皮斯	Крокопис
+Heron's Harbour Pier	Muelle portuario de Herón	Píer portuário de Heron	Jetée portuaire de Héron	Molo portowe Herona	ヘロンの港の桟橋	헤론의 항구 부두	希罗港口码头	Портовый пирс Герона
+Stone Lighthouse	Faro de piedra	Farol de pedra	Phare en pierre	Kamienna latarnia morska	石の灯台	돌 등대	石灯塔	Каменный маяк
+Aegyptian Lighthouse	Faro egipcio	Farol egípcio	Phare égyptien	Egipska latarnia morska	エジプトの灯台	이집트 등대	埃及灯塔	Египетский маяк
+Military Harbour	Puerto militar	Porto militar	Port militaire	Port wojskowy	軍港	군항	军港	Военная гавань
+Trade Harbor	Puerto comercial	Porto comercial	Port de commerce	Port handlowy	交易港	무역항	贸易港	Торговая гавань
+Krokopis Harbour Houses	Casas portuarias de Krokopis	Casas portuárias de Krokopis	Maisons portuaires de Krokopis	Domy portowe Krokopis	クロコピスの港の家々	크로코피스 항구 주택	克罗科皮斯港口房屋	Портовые дома Крокописа
+Trading Post Level 1	Nivel de puesto comercial 1	Nível de entreposto 1	Niveau de comptoir commercial 1	Poziom faktorii 1	交易所の段階 1	교역소 단계 1	贸易站等级 1	Уровень фактории 1
+Trading Post Level 2	Nivel de puesto comercial 2	Nível de entreposto 2	Niveau de comptoir commercial 2	Poziom faktorii 2	交易所の段階 2	교역소 단계 2	贸易站等级 2	Уровень фактории 2
+Trading Post Level 3	Nivel de puesto comercial 3	Nível de entreposto 3	Niveau de comptoir commercial 3	Kantor handlowy, poziom 3	交易所の段階 3	교역소 단계 3	贸易站等级 3	Уровень фактории 3
+Military Trading Post	Puesto comercial militar	Entreposto militar	Comptoir militaire	Wojskowa faktoria	軍の交易所	군 교역소	军事贸易站	Военная фактория
+Wooden Lighthouse	Faro de madera	Farol de madeira	Phare en bois	Drewniana latarnia morska	木の灯台	나무 등대	木灯塔	Деревянный маяк
+Fishing Shack	Choza de pesca	Barraco de pesca	Cabane de pêche	Szałas rybacki	漁師小屋	어부 판잣집	渔棚	Рыбацкая лачуга
+Bridges & Piers	Puentes y embarcaderos	Pontes e píeres	Ponts et jetées	Mosty i pomosty	橋と桟橋	다리와 부두	桥梁与码头	Мосты и пирсы
+Bridge	Puente	Ponte	Pont	Most	橋	다리	桥	Мост
+Straight Rope Bridge	Puente de cuerda recto	Ponte de corda reta	Pont de corde droit	Prosty most linowy	まっすぐな吊り橋	직선 밧줄 다리	直绳桥	Прямой верёвочный мост
+Rope Bridge Down Angle	Puente de cuerda inclinado hacia abajo	Ponte de corda inclinada para baixo	Pont de corde incliné vers le bas	Most linowy, opadający	下り傾斜の吊り橋	하향 경사 밧줄 다리	下斜绳桥	Верёвочный мост с уклоном вниз
+Rope Bridge Down Angle V2	Puente de cuerda inclinado hacia abajo V2	Ponte de corda inclinada para baixo V2	Pont de corde incliné vers le bas V2	Most linowy, opadający V2	下り傾斜の吊り橋 V2	하향 경사 밧줄 다리 V2	下斜绳桥 V2	Верёвочный мост с уклоном вниз V2
+Wooden Pier	Muelle de madera	Píer de madeira	Jetée en bois	Drewniane molo	木の桟橋	나무 부두	木码头	Деревянный пирс
+Wooden Pier Balconies	Balcones de muelle de madera	Varandas de píer de madeira	Balcons de jetée en bois	Balkony drewnianego mola	木の桟橋のバルコニー	나무 부두 발코니	木码头阳台	Балконы деревянного пирса
+Wooden Footbridge	Pasarela de madera	Passarela de madeira	Passerelle en bois	Drewniana kładka	木の歩道橋	나무 인도교	木人行桥	Деревянный мостик
+3-Pronged Wharf	Muelle de tres brazos	Cais de três braços	Quai à trois branches	Nabrzeże trójramienne	三叉の埠頭	세 갈래 부두	三叉码头	Трёхлучевая пристань
+Crane Platform	Plataforma de grúa	Plataforma de guindaste	Plate-forme de grue	Platforma dźwigu	クレーンの台座	크레인 단	起重机平台	Платформа крана
+Quay Deck	Cubierta del muelle	Deque do cais	Tablier de quai	Pokład nabrzeża	岸壁の床	부두 갑판	码头甲板	Настил набережной
+Quay Walkway	Pasarela del muelle	Passarela do cais	Passerelle de quai	Chodnik nabrzeża	岸壁の通路	부두 통로	码头走道	Проход набережной
+Quay Ramp	Rampa del muelle	Rampa do cais	Rampe de quai	Rampa nabrzeża	岸壁のスロープ	부두 경사로	码头坡道	Пандус набережной
+Plank Path	Sendero de tablones	Caminho de tábuas	Chemin de planches	Ścieżka z desek	板の小道	판자 길	木板小路	Дощатая дорожка
+Round Platform (Large)	Plataforma redonda (Grande)	Plataforma redonda (Grande)	Plate-forme ronde (Grand)	Okrągła platforma (duża)	円形の台座（大）	원형 단 (대)	圆形平台（大）	Круглая платформа (Большой)
+Round Platform (Small)	Plataforma redonda (Pequeño)	Plataforma redonda (Pequeno)	Plate-forme ronde (Petit)	Okrągła platforma (mała)	円形の台座（小）	원형 단 (소)	圆形平台（小）	Круглая платформа (Малый)
+Juliana's Pier	Muelle de Juliana	Píer de Juliana	Jetée de Juliana	Molo Juliany	ユリアナの桟橋	율리아나의 부두	尤利安娜码头	Пирс Юлианы
+Quays	Muelles	Cais	Quais	Nabrzeża	岸壁	부두	码头	Набережные
+Stone Quay	Muelle de piedra	Cais de pedra	Quai en pierre	Kamienne nabrzeże	石の岸壁	돌 부두	石码头	Каменная набережная
+Caeso Harbor Platform A	Plataforma portuaria de Caeso A	Plataforma portuária de Caeso A	Plate-forme portuaire de Caeso A	Platforma portowa Caeso A	カエソの港湾台座 A	카이소 항구 단 A	凯索港口平台 A	Портовая платформа Цезона A
+Caeso Harbor Platform B	Plataforma portuaria de Caeso B	Plataforma portuária de Caeso B	Plate-forme portuaire de Caeso B	Platforma portowa Caeso B	カエソの港湾台座 B	카이소 항구 단 B	凯索港口平台 B	Портовая платформа Цезона B
+Caeso Harbor Platform C	Plataforma portuaria de Caeso C	Plataforma portuária de Caeso C	Plate-forme portuaire de Caeso C	Platforma portowa Caeso C	カエソの港湾台座 C	카이소 항구 단 C	凯索港口平台 C	Портовая платформа Цезона C
+Warehouses & Storage	Almacenes y almacenaje	Armazéns e armazenamento	Entrepôts et stockage	Magazyny i składowanie	倉庫と保管	창고와 저장	仓库与储存	Склады и хранение
+Trade Office Level 3	Nivel de oficina comercial 3	Nível de escritório comercial 3	Niveau de comptoir 3	Poziom biura handlowego 3	交易所の段階 3	무역 사무소 단계 3	贸易办事处等级 3	Уровень торговой конторы 3
+Trade Office Level 2	Nivel de oficina comercial 2	Nível de escritório comercial 2	Niveau de comptoir 2	Poziom biura handlowego 2	交易所の段階 2	무역 사무소 단계 2	贸易办事处等级 2	Уровень торговой конторы 2
+Boat Storage	Almacén de barcas	Garagem de barcos	Remise à bateaux	Przechowalnia łodzi	船置き場	보트 보관소	船只存放处	Лодочный склад
+Warehouse	Almacén	Armazém	Entrepôt	Magazyn	倉庫	창고	仓库	Склад
+Warehouse (Riverbank)	Almacén (Ribera)	Armazém (Margem do rio)	Entrepôt (Berge)	Magazyn (Brzeg rzeki)	倉庫（川岸）	창고 (강둑)	仓库（河岸）	Склад (Берег реки)
+Krokopis	Krokopis	Krokopis	Krokopis	Krokopis	クロコピス	크로코피스	克罗科皮斯	Крокопис
+Large Depot	Depósito grande	Depósito grande	Grand dépôt	Duży skład	大きな集積所	큰 보급소	大型仓储站	Большой склад
+Open Storage Hall	Almacén abierto	Armazém aberto	Entrepôt ouvert	Otwarta hala magazynowa	開放貯蔵庫	개방형 저장고	开放仓库	Открытое хранилище
+Open-ended Storage Hall	Almacén de extremos abiertos	Armazém de pontas abertas	Entrepôt à extrémités ouvertes	Hala magazynowa z otwartymi końcami	両端開放の貯蔵庫	양끝 개방형 저장고	两端开放仓库	Хранилище с открытыми торцами
+Closed Storage Hall	Almacén cerrado	Armazém fechado	Entrepôt fermé	Zamknięta hala magazynowa	閉じた貯蔵庫	폐쇄형 저장고	封闭仓库	Закрытое хранилище
+Large Closed Storage Hall	Almacén cerrado grande	Armazém fechado grande	Grand entrepôt fermé	Duża zamknięta hala magazynowa	大きな閉じた貯蔵庫	큰 폐쇄형 저장고	大型封闭仓库	Большое закрытое хранилище
+Vaulted Storehouse	Almacén abovedado	Armazém abobadado	Entrepôt voûté	Sklepiony magazyn	ヴォールト天井の倉庫	궁륭 창고	拱顶仓库	Сводчатый склад
+Half-Timbered Storehouse (Small)	Almacén de entramado (Pequeño)	Armazém enxaimel (Pequeno)	Entrepôt à colombages (Petit)	Magazyn szachulcowy (Mały)	木骨造りの倉庫（小）	목골조 창고 (소)	半木结构仓库（小）	Фахверковый склад (Малый)
+Half-Timbered Storehouse (Medium)	Almacén de entramado (Mediano)	Armazém enxaimel (Médio)	Entrepôt à colombages (Moyen)	Magazyn szachulcowy (Średni)	木骨造りの倉庫（中）	목골조 창고 (중)	半木结构仓库（中）	Фахверковый склад (Средний)
+Half-Timbered Storehouse (Large)	Almacén de entramado (Grande)	Armazém enxaimel (Grande)	Entrepôt à colombages (Grand)	Magazyn szachulcowy (Duży)	木骨造りの倉庫（大）	목골조 창고 (대)	半木结构仓库（大）	Фахверковый склад (Большой)
+Open-faced Depot	Depósito de frente abierto	Depósito de frente aberta	Dépôt à façade ouverte	Skład z otwartym frontem	前面開放の集積所	전면 개방형 보급소	前开放仓储站	Склад с открытым фасадом
+Celtic Harbor Storehouse	Almacén portuario celta	Armazém portuário celta	Entrepôt portuaire celte	Celtycki magazyn portowy	ケルトの港湾倉庫	켈트 항구 창고	凯尔特港口仓库	Кельтский портовый склад
+Thatch Materials Warehouse	Almacén de materiales de paja	Armazém de materiais de palha	Entrepôt de chaume	Magazyn materiałów na strzechę	茅葺き材料の倉庫	초가 자재 창고	茅草材料仓库	Склад кровельной соломы
+Thatch Warehouse	Almacén de paja	Armazém de palha	Entrepôt à chaume	Magazyn strzechy	茅葺きの倉庫	초가 창고	茅草仓库	Соломенный склад
+Tall Wooden Barn	Granero de madera alto	Celeiro de madeira alto	Haute grange en bois	Wysoka drewniana stodoła	高い木造の納屋	높은 나무 헛간	高木谷仓	Высокий деревянный амбар
+Manx Long Barn	Granero largo de Manx	Celeiro comprido de Manx	Longue grange de Manx	Długa stodoła Manx	マンクスの長い納屋	맹크스 긴 헛간	曼克斯长谷仓	Длинный мэнский амбар
+Large Granary	Granero grande	Celeiro grande	Grand grenier	Duży spichlerz	大きな穀物倉	큰 곡물 창고	大粮仓	Большое зернохранилище
+Stone Warehouse	Almacén de piedra	Armazém de pedra	Entrepôt en pierre	Kamienny magazyn	石造りの倉庫	석조 창고	石仓库	Каменный склад
+Depot	Depósito	Depósito	Dépôt	Skład	集積所	보급소	仓储站	Склад
+Infrastructure	Infraestructura	Infraestrutura	Infrastructure	Infrastruktura	インフラ	기반 시설	基础设施	Инфраструктура
+Roman Stone Fortifications	Fortificaciones romanas de piedra	Fortificações romanas de pedra	Fortifications romaines en pierre	Rzymskie kamienne fortyfikacje	ローマの石造りの要塞	로마 석조 요새	罗马石制防御工事	Римские каменные укрепления
+Stone Wall	Muro de piedra	Muro de pedra	Mur de pierre	Kamienny mur	石の壁	돌담	石墙	Каменная стена
+Wall head	Remate de muro	Topo de muro	Tête de mur	Głowica muru	壁の頭部	벽 머리	墙头	Оголовок стены
+Defensive Wall End	Extremo de muralla defensiva	Extremidade de muralha defensiva	Extrémité de rempart	Mur obronny, zakończenie	防壁の端	방벽 끝	防御墙端	Конец оборонительной стены
+Roman Tower	Torre romana	Torre romana	Tour romaine	Rzymska wieża	ローマの塔	로마 탑	罗马塔	Римская башня
+Stone Gate	Puerta de piedra	Portão de pedra	Porte en pierre	Kamienna brama	石の門	돌문	石门	Каменные ворота
+Flat-Roofed Wall Walkway	Pasarela de muralla de techo plano	Passarela de muralha de telhado plano	Chemin de ronde à toit plat	Budynek świątyni łaźni 1	平屋根の壁の通路	평지붕 성벽 통로	平顶墙走道	Проход стены с плоской крышей
+Flat-Roofed Wall Narrow Walkway	Pasarela estrecha de muralla de techo plano	Passarela estreita de muralha de telhado plano	Chemin de ronde étroit à toit plat	Budynek świątyni łaźni 2	平屋根の壁の狭い通路	평지붕 성벽 좁은 통로	平顶墙窄走道	Узкий проход стены с плоской крышей
+Roofed Wall Walkway	Pasarela de muralla techada	Passarela de muralha coberta	Chemin de ronde couvert	Budynek świątyni łaźni 1 (dach)	屋根付きの壁の通路	지붕 있는 성벽 통로	带顶墙走道	Крытый проход стены
+Short Stone Tower	Torre de piedra baja	Torre de pedra baixa	Tour en pierre basse	Średnia kamienna wieża	低い石の塔	낮은 돌탑	矮石塔	Низкая каменная башня
+Tall Stone Tower	Torre de piedra alta	Torre de pedra alta	Haute tour en pierre	Duża kamienna wieża	高い石の塔	높은 돌탑	高石塔	Высокая каменная башня
+Harbour Wall Pillar	Pilar del muro del puerto	Pilar do muro do porto	Pilier du mur du port	Wieża muru portowego	港の防波壁の柱	항구 벽 기둥	港口墙柱	Опора портовой стены
+Harbour Wall (1 Tile)	Muro del puerto (1 casilla)	Muro do porto (1 bloco)	Mur du port (1 case)	Mur portowy (1 pole)	港の防波壁（1マス）	항구 벽 (1칸)	港口墙（1格）	Портовая стена (1 клетка)
+Harbour Wall (2 Tiles)	Muro del puerto (2 casillas)	Muro do porto (2 blocos)	Mur du port (2 cases)	Mur portowy (2 pola)	港の防波壁（2マス）	항구 벽 (2칸)	港口墙（2格）	Портовая стена (2 клетки)
+Harbour Wall (4 Tiles)	Muro del puerto (4 casillas)	Muro do porto (4 blocos)	Mur du port (4 cases)	Mur portowy (4 pola)	港の防波壁（4マス）	항구 벽 (4칸)	港口墙（4格）	Портовая стена (4 клетки)
+Fortress Wall	Muralla de fortaleza	Muralha da fortaleza	Rempart de forteresse	Mur twierdzy (8 pól)	要塞の壁	요새 성벽	要塞墙	Крепостная стена
+Fortress Wall (No Battlements)	Muralla de fortaleza (Sin almenas)	Muralha da fortaleza (Sem ameias)	Rempart de forteresse (Sans créneaux)	Mur twierdzy (8 pól, bez blanków)	要塞の壁（胸壁なし）	요새 성벽 (총안 없음)	要塞墙（无城垛）	Крепостная стена (Без зубцов)
+Harbour Wall Bridge	Puente del muro del puerto	Ponte do muro do porto	Pont du mur du port	Most muru portowego	港の防波壁の橋	항구 벽 다리	港口墙桥	Мост портовой стены
+Harbour Wall Round	Muro del puerto redondo	Muro do porto redondo	Mur du port rond	Mur portowy (okrągły 1)	港の防波壁（円形）	항구 벽 (원형)	港口墙（圆）	Круглая портовая стена
+Gallery, 2-story	Galería, 2 plantas	Galeria, 2 andares	Galerie, 2 étages	Galeria, dwupiętrowa	回廊（2階建て）	회랑 (2층)	画廊（两层）	Галерея, двухэтажная
+Gallery, 2-story (Solid)	Galería, 2 plantas (Macizo)	Galeria, 2 andares (Maciço)	Galerie, 2 étages (Plein)	Galeria, dwupiętrowa (Pełny)	回廊（2階建て）（壁付き）	회랑 (2층) (막힌)	画廊（两层）（实心）	Галерея, двухэтажная (Сплошной)
+Flat Roofed Tower	Torre de techo plano	Torre de telhado plano	Tour à toit plat	Syrakuzańska wieża V1	平屋根の塔	평지붕 탑	平顶塔	Башня с плоской крышей
+Watchtower	Atalaya	Torre de vigia	Tour de guet	Wieża strażnicza	物見櫓	감시탑	瞭望塔	Сторожевая башня
+Semicircular Bastion	Bastión semicircular	Bastião semicircular	Bastion semi-circulaire	Półokrągły bastion	半円形の稜堡	반원형 보루	半圆形棱堡	Полукруглый бастион
+Pirate Tower	Torre pirata	Torre pirata	Tour pirate	Wieża piratów	海賊の塔	해적 탑	海盗塔	Пиратская башня
+Celtic Wooden Fortifications	Fortificaciones celtas de madera	Fortificações celtas de madeira	Fortifications celtes en bois	Celtyckie drewniane fortyfikacje	ケルトの木造要塞	켈트 목조 요새	凯尔特木制防御工事	Кельтские деревянные укрепления
+Oppidum Wall	Muralla del oppidum	Muralha do oppidum	Rempart d'oppidum	Mur oppidum	オッピドゥムの壁	오피둠 성벽	城寨墙	Стена оппидума
+Druwid's Gate	Puerta del druida	Portão do druida	Porte du druide	Brama druida	ドルイドの門	드루이드의 문	德鲁伊之门	Врата друида
+Palisade	Empalizada	Paliçada	Palissade	Palisada	柵塁	목책	木栅	Частокол
+Wooden Defense Wall	Muralla defensiva de madera	Muralha defensiva de madeira	Rempart en bois	Drewniany mur obronny	木の防壁	나무 방벽	木制防御墙	Деревянная оборонительная стена
+Palisade gate	Puerta de empalizada	Portão de paliçada	Porte de palissade	Brama palisady	柵塁の門	목책 문	木栅门	Ворота частокола
+Military Gate	Puerta militar	Portão militar	Porte militaire	Brama wojskowa	軍用の門	군용 문	军用大门	Военные ворота
+Gate Wing	Ala de puerta	Ala de portão	Aile de porte	Skrzydło bramy	門の翼	문 날개	门翼	Крыло ворот
+Wooden Wall Tower V1	Torre de muralla de madera V1	Torre de muralha de madeira V1	Tour de rempart en bois V1	Wieża drewnianego muru V1	木の壁の塔 V1	나무 성벽 탑 V1	木墙塔 V1	Деревянная башня стены V1
+Wooden Wall Tower V2	Torre de muralla de madera V2	Torre de muralha de madeira V2	Tour de rempart en bois V2	Wieża drewnianego muru V2	木の壁の塔 V2	나무 성벽 탑 V2	木墙塔 V2	Деревянная башня стены V2
+Wooden tower	Torre de madera	Torre de madeira	Tour en bois	Drewniana wieża	木の塔	나무 탑	木塔	Деревянная башня
+Platform tower	Torre de plataforma	Torre de plataforma	Tour sur plate-forme	Wieża z platformą	台座の塔	단 위 탑	平台塔	Башня на платформе
+Small defense tower	Torre defensiva pequeña	Torre de defesa pequena	Petite tour de défense	Mała wieża obronna	小さな防衛塔	작은 방어탑	小型防御塔	Малая оборонительная башня
+Large Defense Tower	Torre defensiva grande	Torre de defesa grande	Grande tour de défense	Duża wieża obronna	大きな防衛塔	큰 방어탑	大型防御塔	Большая оборонительная башня
+Storm Poles	Postes de tormenta	Postes de tempestade	Poteaux de tempête	Słupy burzowe	嵐の柱	폭풍 장대	风暴柱	Штормовые шесты
+Lookout	Mirador	Mirante	Poste d'observation	Punkt obserwacyjny	見張り台	망루	瞭望台	Смотровая площадка
+Aegyptian Mudbrick Fortifications	Fortificaciones egipcias de adobe	Fortificações egípcias de adobe	Fortifications égyptiennes en brique crue	Egipskie fortyfikacje z cegły mułowej	エジプトの日干し煉瓦の要塞	이집트 진흙 벽돌 요새	埃及泥砖防御工事	Египетские саманные укрепления
+Fortress Wall	Muralla de fortaleza	Muralha da fortaleza	Rempart de forteresse	Mur twierdzy (4 pola)	要塞の壁	요새 성벽	要塞墙	Крепостная стена
+Fortress Wall (No Battlements)	Muralla de fortaleza (Sin almenas)	Muralha da fortaleza (Sem ameias)	Rempart de forteresse (Sans créneaux)	Mur twierdzy (4 pola, bez blanków)	要塞の壁（胸壁なし）	요새 성벽 (총안 없음)	要塞墙（无城垛）	Крепостная стена (Без зубцов)
+Temple Wall	Muro del templo	Muro do templo	Mur du temple	Mur świątynny	神殿の壁	신전 벽	神庙墙	Стена храма
+Decorated Temple Wall	Muro de templo decorado	Muro de templo decorado	Mur de temple décoré	Zdobiony mur świątyni	装飾された神殿の壁	장식된 신전 벽	装饰神庙墙	Украшенная стена храма
+Fortress Wall Tower	Torre de muralla de fortaleza	Torre da muralha da fortaleza	Tour de rempart de forteresse	Wieża muru twierdzy	要塞の壁の塔	요새 성벽 탑	要塞墙塔	Башня крепостной стены
+Temple Defence Tower	Torre defensiva del templo	Torre de defesa do templo	Tour de défense du temple	Świątynna wieża obronna	神殿の防衛塔	신전 방어탑	神庙防御塔	Оборонительная башня храма
+Temple Pillar	Pilar del templo	Pilar do templo	Pilier du temple	Filar świątynny	神殿の角柱	신전 석주	神庙石柱	Храмовый столп
+Temple Wall Tower	Torre del muro del templo	Torre do muro do templo	Tour du mur du temple	Wieża muru świątynnego	神殿の壁の塔	신전 벽 탑	神庙墙塔	Башня стены храма
+Sanctuary Gate	Puerta del santuario	Portão do santuário	Porte du sanctuaire	Brama sanktuarium	聖域の門	성소 문	圣所之门	Врата святилища
+Sanctuary Pylon	Pilono del santuario	Pilone do santuário	Pylône du sanctuaire	Pylon sanktuarium	聖域の塔門	성소 탑문	圣所塔门	Пилон святилища
+Temple Archway	Arco del templo	Arco do templo	Arche du temple	Świątynna brama łukowa	神殿のアーチ	신전 아치	神庙拱门	Арка храма
+Temple Bridge	Puente del templo	Ponte do templo	Pont du temple	Świątynny most	神殿の橋	신전 다리	神庙桥	Храмовый мост
+Fortress Gate	Puerta de fortaleza	Portão da fortaleza	Porte de forteresse	Brama twierdzy	要塞の門	요새 문	要塞门	Крепостные ворота
+Mudbrick Wall	Muro de adobe	Muro de adobe	Mur en brique crue	Mur z cegły mułowej	日干し煉瓦の壁	진흙 벽돌 벽	泥砖墙	Саманная стена
+Inner Wall	Muro interior	Muro interno	Mur intérieur	Mur wewnętrzny	内壁	내벽	内墙	Внутренняя стена
+Inner Wall Corner	Esquina de muro interior	Canto de muro interno	Angle de mur intérieur	Mur wewnętrzny, narożnik	内壁の角	내벽 모서리	内墙转角	Угол внутренней стены
+Inner Wall Pillar	Pilar de muro interior	Pilar de muro interno	Pilier de mur intérieur	Mur wewnętrzny, filar	内壁の柱	내벽 기둥	内墙柱	Столб внутренней стены
+Small Walls	Muros pequeños	Muros pequenos	Petits murs	Małe mury	小さな壁	작은 벽	小墙	Малые стены
+Wall of the Domus	Muro de la domus	Muro da domus	Mur de la domus	Mur domusu	ドムスの壁	도무스의 벽	宅邸之墙	Стена домуса
+Gate of the Domus	Puerta de la domus	Portão da domus	Porte de la domus	Brama domusu	ドムスの門	도무스의 문	宅邸之门	Ворота домуса
+Dry-Stone Wall	Muro de piedra seca	Muro de pedra seca	Mur en pierre sèche	Mur z suchego kamienia	空積みの石垣	건식 돌담	干砌石墙	Стена сухой кладки
+Roman Wall	Muralla romana	Muralha romana	Mur romain	Rzymski mur	ローマの城壁	로마 성벽	罗马城墙	Римская стена
+Roman Wall	Muralla romana	Muralha romana	Mur romain	Rzymski mur	ローマの城壁	로마 성벽	罗马城墙	Римская стена
+Roman Wall (Brown Roof)	Muralla romana (Tejado marrón)	Muralha romana (Telhado marrom)	Mur romain (Toit brun)	Rzymski mur (Brązowy dach)	ローマの城壁（茶色の屋根）	로마 성벽 (갈색 지붕)	罗马城墙（棕色屋顶）	Римская стена (Коричневая крыша)
+Roman Wall (Rustic Roof)	Muralla romana (Tejado rústico)	Muralha romana (Telhado rústico)	Mur romain (Toit rustique)	Rzymski mur (Rustykalny dach)	ローマの城壁（素朴な屋根）	로마 성벽 (소박한 지붕)	罗马城墙（质朴屋顶）	Римская стена (Деревенская крыша)
+Roman Wall (Black Roof)	Muralla romana (Tejado negro)	Muralha romana (Telhado preto)	Mur romain (Toit noir)	Rzymski mur (Czarny dach)	ローマの城壁（黒い屋根）	로마 성벽 (검은 지붕)	罗马城墙（黑色屋顶）	Римская стена (Чёрная крыша)
+Roman Wall (Blue Roof)	Muralla romana (Tejado azul)	Muralha romana (Telhado azul)	Mur romain (Toit bleu)	Rzymski mur (Niebieski dach)	ローマの城壁（青い屋根）	로마 성벽 (파란 지붕)	罗马城墙（蓝色屋顶）	Римская стена (Синяя крыша)
+Roman Gateway	Portal romano	Portal romano	Portail romain	Rzymska brama	ローマの門	로마 관문	罗马门户	Римские врата
+Hortical Wall	Muro hortícola	Muro hortícola	Mur horticole	Mur ogrodowy	園芸の壁	원예 벽	园艺墙	Садовая стена
+Gate of Heroes	Puerta de los héroes	Portão dos heróis	Porte des héros	Brama bohaterów	英雄の門	영웅의 문	英雄之门	Врата героев
+Rock Wall	Muro de roca	Muro de rocha	Mur de roche	Ściana skalna	岩の壁	바위 벽	岩墙	Скальная стена
+Slate Wall	Muro de pizarra	Muro de ardósia	Mur d'ardoise	Mur łupkowy	スレートの壁	슬레이트 벽	板岩墙	Сланцевая стена
+Low Stone Wall	Muro bajo de piedra	Muro baixo de pedra	Muret de pierre	Niski mur z kamiennych bloków	低い石の壁	낮은 돌담	低石墙	Низкая каменная стена
+Stone block wall high	Muro de bloques de piedra alto	Muro de blocos de pedra alto	Mur en blocs de pierre haut	Mur z bloków kamiennych, wysoki	石積みの壁（高）	높은 돌 블록 벽	高石块墙	Высокая стена из каменных блоков
+Stone block wall High Curve 1	Muro de bloques de piedra, curva alta 1	Muro de blocos de pedra, curva alta 1	Mur en blocs de pierre, courbe haute 1	Mur z bloków kamiennych, wysoki, łuk 1	石積みの壁（高・曲線） 1	돌 블록 벽 높은 곡선 1	石块墙 高弯道 1	Стена из каменных блоков, высокий изгиб 1
+Stone block wall High Curve 2	Muro de bloques de piedra, curva alta 2	Muro de blocos de pedra, curva alta 2	Mur en blocs de pierre, courbe haute 2	Mur z bloków kamiennych, wysoki, łuk 2	石積みの壁（高・曲線） 2	돌 블록 벽 높은 곡선 2	石块墙 高弯道 2	Стена из каменных блоков, высокий изгиб 2
+Stone block wall, high curve 3	Muro de bloques de piedra, curva alta 3	Muro de blocos de pedra, curva alta 3	Mur en blocs de pierre, courbe haute 3	Mur z bloków kamiennych, wysoki, łuk 3	石積みの壁（高い曲線） 3	돌 블록 벽, 높은 곡선 3	石块墙，高弯道 3	Стена из каменных блоков, высокий изгиб 3
+Stone block wall, medium	Muro de bloques de piedra, mediano	Muro de blocos de pedra, médio	Mur en blocs de pierre, moyen	Mur z bloków kamiennych, średni	石積みの壁（中）	돌 블록 벽, 중간	石块墙，中等	Стена из каменных блоков, средняя
+Stone block wall, center curve 1	Muro de bloques de piedra, curva central 1	Muro de blocos de pedra, curva central 1	Mur en blocs de pierre, courbe centrale 1	Mur z bloków kamiennych, środkowy, łuk 1	石積みの壁（中央曲線） 1	돌 블록 벽, 중앙 곡선 1	石块墙，中央弯道 1	Стена из каменных блоков, центральный изгиб 1
+Stone block wall, middle curve 2	Muro de bloques de piedra, curva media 2	Muro de blocos de pedra, curva média 2	Mur en blocs de pierre, courbe moyenne 2	Mur z bloków kamiennych, środkowy, łuk 2	石積みの壁（中間曲線） 2	돌 블록 벽, 중간 곡선 2	石块墙，中弯道 2	Стена из каменных блоков, средний изгиб 2
+Stone block wall 2 Curve 3	Muro de bloques de piedra, curva 2 3	Muro de blocos de pedra, curva 2 3	Mur en blocs de pierre, courbe 2 3	Mur z bloków kamiennych 2, łuk 3	石積みの壁（曲線2） 3	돌 블록 벽 곡선 2 3	石块墙 弯道2 3	Стена из каменных блоков, изгиб 2 3
+Ashlar Wall	Muro de sillería	Muro de cantaria	Mur en pierre de taille	Mur z ciosów	切石の壁	마름돌 벽	方石墙	Стена из тёсаного камня
+Ashlar Wall End	Extremo de muro de sillería	Extremidade de muro de cantaria	Extrémité de mur en pierre de taille	Zakończenie muru z ciosanego kamienia 1	切石の壁の端	마름돌 벽 끝	方石墙端	Конец стены из тёсаного камня
+Temple Low Wall	Muro bajo del templo	Muro baixo do templo	Muret du temple	Niski mur świątynny	神殿の低い壁	신전 낮은 벽	神庙矮墙	Низкая стена храма
+Temple Low Wall End Piece	Pieza final del muro bajo del templo	Peça final do muro baixo do templo	Extrémité du muret du temple	Niski mur świątynny (zakończenie)	神殿の低い壁の端部	신전 낮은 벽 끝 부분	神庙矮墙端件	Концевая часть низкой стены храма
+Mud-Brick Wall	Muro de adobe	Muro de adobe	Mur en brique crue	Mur z cegieł z mułu	日干し煉瓦の壁	진흙 벽돌 벽	泥砖墙	Саманная стена
+Low Plaster Wall	Muro bajo de yeso	Muro baixo de reboco	Muret enduit	Niski tynkowany mur	低い漆喰の壁	낮은 회반죽 벽	低灰泥墙	Низкая оштукатуренная стена
+Stone Wall Pillar	Pilar de muro de piedra	Pilar de muro de pedra	Pilier de mur en pierre	Filar kamiennego muru	石の壁の柱	돌담 기둥	石墙柱	Столб каменной стены
+Defensive Wall Gate	Puerta de muralla defensiva	Portão de muralha defensiva	Porte de rempart	Mur obronny, brama	防壁の門	방벽 문	防御墙门	Ворота оборонительной стены
+Sanctuary Wall Round	Muro del santuario redondo	Muro do santuário redondo	Mur du sanctuaire rond	Mur sanktuarium (okrągły)	聖域の壁（円形）	성소 벽 (원형)	圣所墙（圆）	Круглая стена святилища
+Sanctuary Wall Straight	Muro del santuario recto	Muro do santuário reto	Mur du sanctuaire droit	Mur sanktuarium (prosty)	聖域の壁（直線）	성소 벽 (직선)	圣所墙（直）	Прямая стена святилища
+Valeria Stone Wall	Muro de piedra de Valeria	Muro de pedra de Valéria	Mur de pierre de Valeria	Kamienny mur Walerii	ウァレリアの石壁	발레리아 돌담	瓦莱里娅石墙	Каменная стена Валерии
+Stone Platforms	Plataformas de piedra	Plataformas de pedra	Plates-formes en pierre	Kamienne platformy	石の台座	돌 단	石平台	Каменные платформы
+Stone Plaza	Plaza de piedra	Praça de pedra	Place en pierre	Kamienny blok	石の広場	돌 광장	石广场	Каменная площадь
+Marble Plaza	Plaza de mármol	Praça de mármore	Place en marbre	Podwyższony marmurowy plac	大理石の広場	대리석 광장	大理石广场	Мраморная площадь
+Marble Platform	Plataforma de mármol	Plataforma de mármore	Plate-forme en marbre	Marmurowa platforma	大理石の台座	대리석 단	大理石平台	Мраморная платформа
+Tiled Platform	Plataforma embaldosada	Plataforma ladrilhada	Plate-forme carrelée	Platforma z płytek	タイル張りの台座	타일 단	铺砖平台	Плиточная платформа
+Raised Plaza	Plaza elevada	Praça elevada	Place surélevée	Podwyższony plac	高台の広場	높은 광장	高台广场	Приподнятая площадь
+Stone Wedge	Cuña de piedra	Cunha de pedra	Coin de pierre	Kamienny klin	石のくさび	돌 쐐기	石楔	Каменный клин
+Round Stone Wedge	Cuña de piedra redonda	Cunha de pedra redonda	Coin de pierre rond	Okrągły kamienny klin 1	丸い石のくさび	둥근 돌 쐐기	圆石楔	Круглый каменный клин
+Amphitheatre Seating	Gradas del anfiteatro	Arquibancada do anfiteatro	Gradins d'amphithéâtre	Widownia amfiteatru	円形闘技場の観客席	원형극장 관람석	圆形剧场座席	Трибуны амфитеатра
+Brick Platform	Plataforma de ladrillo	Plataforma de tijolo	Plate-forme en brique	Platforma cywilna	煉瓦の台座	벽돌 단	砖砌平台	Кирпичная платформа
+Cloth Merchant Terrace	Terraza del mercader de telas	Terraço do mercador de tecidos	Terrasse du drapier	Taras kupca sukna	布商人のテラス	옷감 상인의 테라스	布商露台	Терраса торговца тканями
+Clay Pit Platform	Plataforma de pozo de arcilla	Plataforma de barreiro	Plate-forme de fosse à argile	Platforma glinianki	粘土採掘場の台座	점토 채취장 단	黏土坑平台	Платформа глиняного карьера
+Gold Wash Terrace	Terraza de lavado de oro	Terraço de lavagem de ouro	Terrasse d'orpaillage	Taras płukania złota	砂金洗いの段	사금 채취 단	淘金台	Терраса золотопромывки
+Forum Magnum	Forum Magnum	Forum Magnum	Forum Magnum	Forum Magnum	フォルム・マグヌム	포룸 마그눔	大广场	Большой форум
+Wooden Platforms	Plataformas de madera	Plataformas de madeira	Plates-formes en bois	Drewniane platformy	木の台座	나무 단들	木平台群	Деревянные платформы
+Wooden Platform 1	Plataforma de madera 1	Plataforma de madeira 1	Plate-forme en bois 1	Drewniana platforma 1	木の台座 1	나무 단 1	木平台 1	Деревянная платформа 1
+Wooden Platform 2	Plataforma de madera 2	Plataforma de madeira 2	Plate-forme en bois 2	Drewniana platforma 2	木の台座 2	나무 단 2	木平台 2	Деревянная платформа 2
+Wooden Platform 3	Plataforma de madera 3	Plataforma de madeira 3	Plate-forme en bois 3	Drewniana platforma 3	木の台座 3	나무 단 3	木平台 3	Деревянная платформа 3
+Wooden Platform 4	Plataforma de madera 4	Plataforma de madeira 4	Plate-forme en bois 4	Drewniana platforma 4	木の台座 4	나무 단 4	木平台 4	Деревянная платформа 4
+Wooden Platform 5	Plataforma de madera 5	Plataforma de madeira 5	Plate-forme en bois 5	Drewniana platforma 5	木の台座 5	나무 단 5	木平台 5	Деревянная платформа 5
+Wooden Platform 6	Plataforma de madera 6	Plataforma de madeira 6	Plate-forme en bois 6	Drewniana platforma 6	木の台座 6	나무 단 6	木平台 6	Деревянная платформа 6
+Large storage platform	Plataforma de almacenaje grande	Plataforma de armazenamento grande	Grande plate-forme de stockage	Duża platforma magazynowa	大きな保管台	큰 저장 단	大型存储平台	Большая складская платформа
+Small storage platform	Plataforma de almacenaje pequeña	Plataforma de armazenamento pequena	Petite plate-forme de stockage	Mała platforma magazynowa	小さな保管台	작은 저장 단	小型存储平台	Малая складская платформа
+Wooden Platform	Plataforma de madera	Plataforma de madeira	Plate-forme en bois	Drewniana platforma (1x1)	木の台座	나무 단	木平台	Деревянная платформа
+Boardwalk	Pasarela de madera	Passarela de madeira	Promenade en bois	Pomost z desek	板張りの遊歩道	나무 산책로	木栈道	Деревянный настил
+Scaffolding	Andamio	Andaime	Échafaudage	Rusztowanie	足場	비계	脚手架	Строительные леса
+Scaffold Platform 1	Plataforma de andamio 1	Plataforma de andaime 1	Plate-forme d'échafaudage 1	Platforma rusztowania 1	足場の台 1	비계 단 1	脚手架平台 1	Платформа лесов 1
+Scaffold Platform 2	Plataforma de andamio 2	Plataforma de andaime 2	Plate-forme d'échafaudage 2	Platforma rusztowania 2	足場の台 2	비계 단 2	脚手架平台 2	Платформа лесов 2
+Scaffold Platform 3	Plataforma de andamio 3	Plataforma de andaime 3	Plate-forme d'échafaudage 3	Platforma rusztowania 3	足場の台 3	비계 단 3	脚手架平台 3	Платформа лесов 3
+Scaffold Platform 4	Plataforma de andamio 4	Plataforma de andaime 4	Plate-forme d'échafaudage 4	Platforma rusztowania 4	足場の台 4	비계 단 4	脚手架平台 4	Платформа лесов 4
+Scaffold Platform 5	Plataforma de andamio 5	Plataforma de andaime 5	Plate-forme d'échafaudage 5	Platforma rusztowania 5	足場の台 5	비계 단 5	脚手架平台 5	Платформа лесов 5
+Scaffold Platform 6	Plataforma de andamio 6	Plataforma de andaime 6	Plate-forme d'échafaudage 6	Platforma rusztowania 6	足場の台 6	비계 단 6	脚手架平台 6	Платформа лесов 6
+Scaffold Platform 7	Plataforma de andamio 7	Plataforma de andaime 7	Plate-forme d'échafaudage 7	Platforma rusztowania 7	足場の台 7	비계 단 7	脚手架平台 7	Платформа лесов 7
+Wooden Stand	Puesto de madera	Barraca de madeira	Étal en bois	Drewniany stojak	木の台	나무 가판대	木架	Деревянная стойка
+Wooden Balcony	Balcón de madera	Varanda de madeira	Balcon en bois	Drewniany balkon	木のバルコニー	나무 발코니	木阳台	Деревянный балкон
+Ladder	Escalera de mano	Escada de mão	Échelle	Drabina	はしご	사다리	梯子	Лестница-стремянка
+Construction Ramp	Rampa de construcción	Rampa de construção	Rampe de construction	Rampa budowlana	建設用スロープ	공사용 경사로	施工坡道	Строительный пандус
+Wooden Ramp	Rampa de madera	Rampa de madeira	Rampe en bois	Drewniana rampa	木のスロープ	나무 경사로	木坡道	Деревянный пандус
+Dye House Platform	Plataforma de tintorería	Plataforma de tinturaria	Plate-forme de teinturerie	Platforma farbiarni	染物屋の台座	염색소 단	染坊平台	Платформа красильни
+Mill Boardwalk	Pasarela del molino	Passarela do moinho	Passerelle du moulin	Pomost młyński	水車小屋の板張り通路	방앗간 나무 통로	磨坊栈道	Мельничный настил
+Cockle Pier	Muelle de berberechos	Píer de berbigões	Jetée à coques	Pomost sercówek	ザルガイの桟橋	새조개 부두	鸟蛤码头	Пирс сердцевидок
+Mudbrick Platforms	Plataformas de adobe	Plataformas de adobe	Plates-formes en brique crue	Platformy z cegły mułowej	日干し煉瓦の壇	진흙 벽돌 단들	泥砖平台群	Саманные платформы
+Mudbrick Platform	Plataforma de adobe	Plataforma de adobe	Plate-forme en brique crue	Komnata świątynna	日干し煉瓦の壇	진흙 벽돌 단	泥砖平台	Саманная платформа
+Mudbrick Pedestal	Pedestal de adobe	Pedestal de adobe	Socle en brique crue	Cokoł świątynny	日干し煉瓦の台座	진흙 벽돌 받침대	泥砖基座	Саманный постамент
+Roof Corner (Left)	Esquina de tejado (Izquierda)	Canto de telhado (Esquerda)	Angle de toit (Gauche)	Narożnik dachu świątyni (lewy)	屋根の角（左）	지붕 모서리 (왼쪽)	屋顶转角（左）	Угол крыши (Левый)
+Roof Corner (Right)	Esquina de tejado (Derecha)	Canto de telhado (Direita)	Angle de toit (Droite)	Narożnik dachu świątyni (prawy)	屋根の角（右）	지붕 모서리 (오른쪽)	屋顶转角（右）	Угол крыши (Правый)
+Roof End	Extremo de tejado	Extremidade de telhado	Extrémité de toit	Zakończenie dachu świątyni	屋根の端	지붕 끝	屋顶末端	Конец крыши
+Roof Cornice	Cornisa de tejado	Cornija de telhado	Corniche de toit	Gzyms dachu świątyni	屋根の軒蛇腹	지붕 처마 장식	屋檐	Карниз крыши
+Roof (Straight)	Tejado (Recto)	Telhado (Reto)	Toit (Droit)	Dach świątyni (prosty)	屋根（直線）	지붕 (직선)	屋顶（直）	Крыша (Прямой)
+Roof (Straight, Variant 2)	Tejado (Recto, Variante 2)	Telhado (Reto, Variante 2)	Toit (Droit, Variante 2)	Dach świątyni (prosty, wariant 2)	屋根（直線、バリエーション 2）	지붕 (직선, 변형 2)	屋顶（直、变体 2）	Крыша (Прямой, Вариант 2)
+Stairs	Escaleras	Escadas	Escalier	Schody	階段	계단	台阶	Лестница
+Wall Stairs	Escaleras de muro	Escadas de muro	Escalier de mur	Schody przy murze	壁の階段	벽 계단	墙梯	Лестница у стены
+Sanctuary Stairs	Escaleras del santuario	Escadas do santuário	Escalier du sanctuaire	Schody sanktuarium	聖域の階段	성소 계단	圣所台阶	Лестница святилища
+Temple Stairs (Narrow)	Escalinata del templo (Estrecho)	Escadaria do templo (Estreito)	Escalier du temple (Étroit)	Schody świątynne (wąskie)	神殿の階段（幅狭）	신전 계단 (좁음)	神庙台阶（窄）	Храмовая лестница (Узкий)
+Temple Stairs (Wide)	Escalinata del templo (Ancho)	Escadaria do templo (Largo)	Escalier du temple (Large)	Schody świątynne (szerokie)	神殿の階段（幅広）	신전 계단 (넓음)	神庙台阶（宽）	Храмовая лестница (Широкий)
+Temple Stairs	Escalinata del templo	Escadaria do templo	Escalier du temple	Schody świątynne	神殿の階段	신전 계단	神庙台阶	Храмовая лестница
+Temple Stair Entrance	Entrada con escalinata del templo	Entrada com escadaria do templo	Entrée à escalier du temple	Schodowe wejście do świątyni	神殿の階段入口	신전 계단 입구	神庙台阶入口	Лестничный вход храма
+Grand Temple Stairs	Gran escalinata del templo	Grande escadaria do templo	Grand escalier du temple	Wielkie schody świątynne	大神殿の階段	대신전 계단	大神庙台阶	Парадная лестница храма
+Grand Stair Wall	Muro de la gran escalinata	Muro da grande escadaria	Mur du grand escalier	Mur wielkich schodów	大階段の壁	대계단 벽	大台阶墙	Стена парадной лестницы
+Stone Stairs Narrow	Escaleras de piedra estrechas	Escadas de pedra estreitas	Escalier en pierre étroit	Wąskie kamienne schody	石段（幅狭）	돌계단 (좁음)	石阶（窄）	Узкая каменная лестница
+Stone Stairs Wide	Escaleras de piedra anchas	Escadas de pedra largas	Escalier en pierre large	Szerokie kamienne schody	石段（幅広）	돌계단 (넓음)	石阶（宽）	Широкая каменная лестница
+Stone Stairs Extra Wide	Escaleras de piedra extraanchas	Escadas de pedra extralargas	Escalier en pierre très large	Bardzo szerokie kamienne schody	石段（特大幅）	돌계단 (특대 폭)	石阶（特宽）	Очень широкая каменная лестница
+Round Stone Stairs	Escaleras de piedra redondas	Escadas de pedra redondas	Escalier en pierre rond	Okrągłe kamienne schody	円形の石段	원형 돌계단	圆形石阶	Круглая каменная лестница
+Lighthouse Stairs	Escaleras del faro	Escadas do farol	Escalier du phare	Schody latarni morskiej	灯台の階段	등대 계단	灯塔台阶	Лестница маяка
+Caeso Stairs Narrow	Escaleras de Caeso estrechas	Escadas de Caeso estreitas	Escalier de Caeso étroit	Schody Caeso wąskie	カエソの階段（幅狭）	카이소 계단 (좁음)	凯索台阶（窄）	Узкая лестница Цезона
+Caeso Stairs Wide	Escaleras de Caeso anchas	Escadas de Caeso largas	Escalier de Caeso large	Schody Caeso szerokie	カエソの階段（幅広）	카이소 계단 (넓음)	凯索台阶（宽）	Широкая лестница Цезона
+Red Marble Stairs	Escaleras de mármol rojo	Escadas de mármore vermelho	Escalier en marbre rouge	Schody szulerni 01	赤大理石の階段	붉은 대리석 계단	红色大理石台阶	Лестница из красного мрамора
+Stairs 07	Escaleras 07	Escadas 07	Escalier 07	Schody 07	階段 07	계단 07	台阶 07	Лестница 07
+Stairs Wooden 01	Escaleras de madera 01	Escadas de madeira 01	Escalier en bois 01	Drewniane schody 01	木の階段 01	나무 계단 01	木台阶 01	Деревянная лестница 01
+Villa Stairs	Escaleras de la villa	Escadas da vila	Escalier de la villa	Schody willi 01	邸宅の階段	빌라 계단	别墅台阶	Лестница виллы
+Moats	Fosos	Fossos	Douves	Fosy	堀	해자	护城河	Рвы
+Moat Curve	Curva de foso	Curva de fosso	Courbe de douve	Fosa – łuk	堀の曲線	해자 곡선	护城河弯道	Изгиб рва
+Moat End	Extremo de foso	Extremidade de fosso	Extrémité de douve	Fosa – zakończenie	堀の端	해자 끝	护城河端	Конец рва
+Moat Long 1	Foso largo 1	Fosso longo 1	Douve longue 1	Długa fosa 1	堀（長） 1	해자 (긴) 1	护城河（长） 1	Длинный ров 1
+Moat Long 2	Foso largo 2	Fosso longo 2	Douve longue 2	Długa fosa 2	堀（長） 2	해자 (긴) 2	护城河（长） 2	Длинный ров 2
+Moat Long 3	Foso largo 3	Fosso longo 3	Douve longue 3	Długa fosa 3	堀（長） 3	해자 (긴) 3	护城河（长） 3	Длинный ров 3
+Moat Long 4	Foso largo 4	Fosso longo 4	Douve longue 4	Długa fosa 4	堀（長） 4	해자 (긴) 4	护城河（长） 4	Длинный ров 4
+Moat Straight 1	Foso recto 1	Fosso reto 1	Douve droite 1	Prosta fosa 1	堀（直線） 1	해자 (직선) 1	护城河（直） 1	Прямой ров 1
+Moat Straight 2	Foso recto 2	Fosso reto 2	Douve droite 2	Prosta fosa 2	堀（直線） 2	해자 (직선) 2	护城河（直） 2	Прямой ров 2
+Pyramid Construction	Construcción de pirámide	Construção de pirâmide	Chantier de pyramide	Budowa piramidy	ピラミッドの建設	피라미드 건설	金字塔施工	Строительство пирамиды
+Great Pyramid (Stage 1)	Gran pirámide (Escenario 1)	Grande pirâmide (Palco 1)	Grande pyramide (Scène 1)	Wielka piramida (Scena 1)	大ピラミッド（舞台 1）	대피라미드 (무대 1)	大金字塔（舞台 1）	Великая пирамида (Сцена 1)
+Great Pyramid (Stage 2)	Gran pirámide (Escenario 2)	Grande pirâmide (Palco 2)	Grande pyramide (Scène 2)	Wielka piramida (Scena 2)	大ピラミッド（舞台 2）	대피라미드 (무대 2)	大金字塔（舞台 2）	Великая пирамида (Сцена 2)
+Great Pyramid (Stage 3)	Gran pirámide (Escenario 3)	Grande pirâmide (Palco 3)	Grande pyramide (Scène 3)	Wielka piramida (Scena 3)	大ピラミッド（舞台 3）	대피라미드 (무대 3)	大金字塔（舞台 3）	Великая пирамида (Сцена 3)
+Great Pyramid (Stage 4)	Gran pirámide (Escenario 4)	Grande pirâmide (Palco 4)	Grande pyramide (Scène 4)	Wielka piramida (Scena 4)	大ピラミッド（舞台 4）	대피라미드 (무대 4)	大金字塔（舞台 4）	Великая пирамида (Сцена 4)
+Great Pyramid (Stage 5)	Gran pirámide (Escenario 5)	Grande pirâmide (Palco 5)	Grande pyramide (Scène 5)	Wielka piramida (Scena 5)	大ピラミッド（舞台 5）	대피라미드 (무대 5)	大金字塔（舞台 5）	Великая пирамида (Сцена 5)
+Pyramidion (Gold Cap)	Piramidión (Remate dorado)	Piramídio (Topo dourado)	Pyramidion (Chapeau doré)	Pyramidion (złoty szczyt)	ピラミディオン（金の頂部）	피라미디온 (금 덮개)	金字塔顶石（金顶）	Пирамидион (Золотое навершие)
+Ruins	Ruinas	Ruínas	Ruines	Ruiny	廃墟	폐허	遗迹	Руины
+Strange Gate	Puerta extraña	Portão estranho	Porte étrange	Dziwna brama	奇妙な門	이상한 문	奇异之门	Странные врата
+Secret Stash	Escondite secreto	Esconderijo secreto	Cachette secrète	Tajna skrytka	秘密の隠し場所	비밀 은닉처	秘密藏匿处	Тайник
+Destroyed Harmonia	Harmonia destruida	Harmonia destruída	Harmonia détruite	Zniszczona Harmonia	破壊されたハルモニア	파괴된 하르모니아	被毁的哈耳摩尼亚	Разрушенная Гармония
+Ruined Column Hall	Sala de columnas en ruinas	Salão de colunas em ruínas	Salle à colonnes en ruine	Zrujnowana sala kolumnowa	廃墟の列柱の間	폐허 기둥 홀	残破柱厅	Разрушенный колонный зал
+Burnt-out ruins with cascade	Ruinas quemadas con cascada	Ruínas queimadas com cascata	Ruines incendiées avec cascade	Wypalone ruiny z kaskadą	滝のある焼け跡	폭포가 있는 불탄 폐허	带瀑布的焚毁遗迹	Сгоревшие руины с каскадом
+Sanctuary Ruins	Ruinas del santuario	Ruínas do santuário	Ruines du sanctuaire	Ruiny sanktuarium	聖域の遺跡	성소 폐허	圣所遗迹	Руины святилища
+Colosseum Ruins	Ruinas del Coliseo	Ruínas do Coliseu	Ruines du Colisée	Ruiny Koloseum	コロッセオの遺跡	콜로세움 폐허	斗兽场遗迹	Руины Колизея
+Aleatorium Ruins	Ruinas del aleatorium	Ruínas do aleatorium	Ruines de l'aleatorium	Ruiny Aleatorium	アレアトリウムの遺跡	알레아토리움 폐허	赌场遗迹	Руины алеаториума
+Burnt-Down Hut	Cabaña quemada	Cabana queimada	Hutte incendiée	Spalona chata	焼け落ちた小屋	불탄 오두막	烧毁的小屋	Сгоревшая хижина
+Temple Ruins	Ruinas del templo	Ruínas do templo	Ruines du temple	Ruiny świątyni	神殿の遺跡	신전 폐허	神庙遗迹	Руины храма
+Pyre	Pira	Pira	Bûcher	Stos	火葬台	장작더미	火葬堆	Погребальный костёр
+Ruins (Variable)	Ruinas (Variable)	Ruínas (Variável)	Ruines (Variable)	Ruiny (zmienne)	廃墟（可変）	폐허 (가변)	遗迹（可变）	Руины (Переменный)
+House Ruins	Ruinas de casa	Ruínas de casa	Ruines de maison	Ruiny domu	家の廃墟	집 폐허	房屋遗迹	Руины дома
+Ruined Colonnade Arch	Arco de columnata en ruinas	Arco de colunata em ruínas	Arche de colonnade en ruine	Zrujnowany łuk kolumnady	廃墟の列柱廊のアーチ	폐허 열주랑 아치	残破柱廊拱门	Разрушенная арка колоннады
+Ruined City	Ciudad en ruinas	Cidade em ruínas	Ville en ruine	Zrujnowane miasto	廃墟の都市	폐허 도시	废城	Разрушенный город
+Great Pyramid (Ruin)	Gran pirámide (Ruina)	Grande pirâmide (Ruína)	Grande pyramide (Ruine)	Wielka piramida (w ruinie)	大ピラミッド（廃墟）	대피라미드 (폐허)	大金字塔（遗迹）	Великая пирамида (Руина)
+Derelict Temple of Nekhbet	Templo abandonado de Nekhbet	Templo abandonado de Nekhbet	Temple délabré de Nekhbet	Opuszczona świątynia Nechbet	荒廃したネクベト神殿	버려진 네크베트 신전	荒废的奈赫贝特神庙	Заброшенный храм Нехбет
+Royal Tomb Of Piankhy	Tumba real de Piye	Tumba real de Piye	Tombeau royal de Piânkhy	Królewski grobowiec Piankhiego	ピアンキの王墓	피앙키 왕릉	皮安希王陵	Царская гробница Пианхи
+Sobek Temple Ruin	Ruina del templo de Sobek	Ruína do templo de Sobek	Ruine du temple de Sobek	Ruiny świątyni Sobka	セベク神殿の遺跡	소베크 신전 폐허	索贝克神庙遗迹	Руины храма Собека
+Rubble Wall (Corner)	Muro de mampostería (Esquina)	Muro de entulho (Canto)	Mur en moellons (Angle)	Mur z łamanego kamienia (narożnik)	野石積みの壁（角）	잡석 벽 (모서리)	毛石墙（转角）	Бутовая стена (Угол)
+Rubble Wall	Muro de mampostería	Muro de entulho	Mur en moellons	Mur z łamanego kamienia	野石積みの壁	잡석 벽	毛石墙	Бутовая стена
+Column ruin shaft section	Sección de fuste de columna en ruinas	Seção de fuste de coluna em ruínas	Tronçon de fût de colonne en ruine	Ruina kolumny, fragment trzonu	廃墟の柱身の一部	폐허 기둥 몸통 조각	残柱柱身段	Фрагмент ствола разрушенной колонны
+Broken Column Ruin	Ruina de columna rota	Ruína de coluna quebrada	Ruine de colonne brisée	Ruina złamanej kolumny	折れた柱の遺跡	부러진 기둥 폐허	断柱遗迹	Руины сломанной колонны
+Roman ruin column	Columna en ruinas romana	Coluna em ruínas romana	Colonne romaine en ruine	Rzymska kolumna w ruinie	ローマの廃墟の柱	로마 폐허 기둥	罗马残柱	Римская разрушенная колонна
+Ruin column segment lying down	Segmento de columna en ruinas tendido	Segmento de coluna em ruínas deitado	Segment de colonne en ruine couché	Leżący segment kolumny w ruinie	横たわる廃墟の柱の断片	누운 폐허 기둥 조각	横卧残柱段	Лежащий фрагмент разрушенной колонны
+Column shaft tilted	Fuste de columna inclinado	Fuste de coluna inclinado	Fût de colonne incliné	Trzon kolumny, pochylony	傾いた柱身	기울어진 기둥 몸통	倾斜柱身	Наклонённый ствол колонны
+Volcanic column stump	Tocón de columna volcánica	Toco de coluna vulcânica	Tronçon de colonne volcanique	Kikut wulkanicznej kolumny	火山の柱の切り株	화산 기둥 그루터기	火山残柱	Обломок вулканической колонны
+Kandis Pirate Ruins	Ruinas piratas de Kandis	Ruínas piratas de Kandis	Ruines pirates de Kandis	Pirackie ruiny Kandis	カンディスの海賊の遺跡	칸디스 해적 폐허	坎迪斯海盗遗迹	Пиратские руины Кандиса
+Kandis Rock Tombs	Tumbas rupestres de Kandis	Tumbas rupestres de Kandis	Tombeaux rupestres de Kandis	Skalne grobowce Kandis	カンディスの岩窟墓	칸디스 암굴묘	坎迪斯岩墓	Скальные гробницы Кандиса
+Kontor Ruins	Ruinas del kontor	Ruínas do kontor	Ruines du comptoir	Ruiny kantoru	商館の廃墟	상관 폐허	商馆遗迹	Руины конторы
+Sanctuary Pillar Ruins	Ruinas de pilar del santuario	Ruínas de pilar do santuário	Ruines de pilier du sanctuaire	Ruiny filaru sanktuarium	聖域の柱の遺跡	성소 기둥 폐허	圣所石柱遗迹	Руины столпа святилища
+Large Temple Pillar Ruin	Ruina de pilar de templo grande	Ruína de pilar de templo grande	Ruine de grand pilier de temple	Ruina dużego filaru świątyni	大きな神殿の柱の遺跡	큰 신전 기둥 폐허	大型神庙柱遗迹	Руины большой храмовой колонны
+Sanctuary Colonnade Ruins	Ruinas de la columnata del santuario	Ruínas da colunata do santuário	Ruines de la colonnade du sanctuaire	Ruiny kolumnady sanktuarium	聖域の列柱廊の遺跡	성소 열주랑 폐허	圣所柱廊遗迹	Руины колоннады святилища
+Shipwreck Shack	Choza del naufragio	Barraco do naufrágio	Cabane d'épave	Szałas z wraku	難破船の小屋	난파선 판잣집	沉船棚屋	Лачуга из обломков

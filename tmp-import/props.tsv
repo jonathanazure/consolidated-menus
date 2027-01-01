@@ -1,0 +1,927 @@
+Market	Mercado	Mercado	Marché	Targ	市場	시장	集市	Рынок
+Stalls	Puestos	Barracas	Étals	Stragany	露店	가판대	摊位	Прилавки
+Common Market Stall	Puesto de mercado común	Barraca de feira comum	Étal de marché ordinaire	Zwykły stragan	一般的な市場の露店	일반 시장 가판대	普通集市摊位	Обычный рыночный прилавок
+Common Market Stall	Puesto de mercado común	Barraca de feira comum	Étal de marché ordinaire	Zwykły stragan	一般的な市場の露店	일반 시장 가판대	普通集市摊位	Обычный рыночный прилавок
+Common Market Stall	Puesto de mercado común	Barraca de feira comum	Étal de marché ordinaire	Zwykły stragan	一般的な市場の露店	일반 시장 가판대	普通集市摊位	Обычный рыночный прилавок
+Traders' stand	Puesto de comerciantes	Barraca dos comerciantes	Étal des marchands	Stragan kupców	商人の露店	상인 가판대	商人摊位	Прилавок торговцев
+Blacksmith's Stand	Puesto de herrero	Barraca de ferreiro	Étal de forgeron	Stragan kowala	鍛冶屋の露店	대장장이 가판대	铁匠摊	Прилавок кузнеца
+Fish stall	Puesto de pescado	Barraca de peixe	Étal de poisson	Stragan z rybami	魚の露店	생선 가판대	鱼摊	Рыбный прилавок
+Market stall with drinking trough	Puesto de mercado con abrevadero	Barraca de feira com bebedouro	Étal de marché avec abreuvoir	Stragan z poidłem	水飲み桶付きの露店	물통 있는 가판대	带水槽的摊位	Прилавок с поилкой
+Market stall general merchandise V1	Puesto de mercado de mercancías variadas V1	Barraca de feira de mercadorias variadas V1	Étal de marché marchandises diverses V1	Stragan z różnymi towarami V1	雑貨の露店 V1	잡화 가판대 V1	杂货摊 V1	Прилавок с разными товарами V1
+Market stall general merchandise V2	Puesto de mercado de mercancías variadas V2	Barraca de feira de mercadorias variadas V2	Étal de marché marchandises diverses V2	Stragan z różnymi towarami V2	雑貨の露店 V2	잡화 가판대 V2	杂货摊 V2	Прилавок с разными товарами V2
+Market stall pottery small	Puesto de mercado de cerámica pequeño	Barraca de feira de cerâmica pequena	Petit étal de marché poterie	Mały stragan z ceramiką	陶器の露店（小）	도자기 가판대 (소)	陶器摊（小）	Малый прилавок с керамикой
+Market stall refreshments	Puesto de mercado de refrescos	Barraca de feira de refrescos	Étal de marché rafraîchissements	Stragan z napojami	軽食の露店	음료 가판대	饮品摊	Прилавок с напитками
+Market stall carpets & fabrics	Puesto de mercado de alfombras y telas	Barraca de feira de tapetes e tecidos	Étal de marché tapis et tissus	Stragan z dywanami i tkaninami	絨毯と布の露店	양탄자와 옷감 가판대	地毯与布料摊	Прилавок с коврами и тканями
+Market stall general goods V3	Puesto de mercado de productos variados V3	Barraca de feira de produtos variados V3	Étal de marché articles divers V3	Stragan z różnymi towarami V3	雑貨の露店 V3	잡화 가판대 V3	杂货摊 V3	Прилавок с разными товарами V3
+Small market stall for fruit & vegetables	Puesto de mercado pequeño de frutas y verduras	Barraca de feira pequena de frutas e verduras	Petit étal de fruits et légumes	Mały stragan z owocami i warzywami	小さな青果の露店	작은 과일·채소 가판대	小型果蔬摊	Малый прилавок с фруктами и овощами
+Market stall general goods V4	Puesto de mercado de productos variados V4	Barraca de feira de produtos variados V4	Étal de marché articles divers V4	Stragan z różnymi towarami V4	雑貨の露店 V4	잡화 가판대 V4	杂货摊 V4	Прилавок с разными товарами V4
+Market stall Bread & Salt	Puesto de mercado de pan y sal	Barraca de feira de pão e sal	Étal de marché pain et sel	Stragan z chlebem i solą	パンと塩の露店	빵과 소금 가판대	面包与盐摊	Прилавок с хлебом и солью
+Market stall pottery	Puesto de mercado de cerámica	Barraca de feira de cerâmica	Étal de marché poterie	Stragan z ceramiką	陶器の露店	도자기 가판대	陶器摊	Прилавок с керамикой
+Market stall fruit & vegetables Medium	Puesto de mercado de frutas y verduras mediano	Barraca de feira de frutas e verduras média	Étal de marché fruits et légumes, moyen	Stragan z owocami i warzywami, średni	青果の露店（中）	과일·채소 가판대 (중)	果蔬摊（中）	Прилавок с фруктами и овощами, средний
+Large market stall for fruit & vegetables	Puesto de mercado grande de frutas y verduras	Barraca de feira grande de frutas e verduras	Grand étal de fruits et légumes	Duży stragan z owocami i warzywami	大きな青果の露店	큰 과일·채소 가판대	大型果蔬摊	Большой прилавок с фруктами и овощами
+Obelix's Dream Market Stall	Puesto de mercado «Sueño de Obélix»	Barraca «Sonho de Obelix»	Étal « Rêve d'Obélix »	Stragan „Marzenie Obeliksa”	オベリックスの夢の露店	오벨릭스의 꿈 가판대	奥贝里克斯之梦摊位	Прилавок «Мечта Обеликса»
+Market stall blacksmith's wares	Puesto de mercado de herrería	Barraca de feira de ferraria	Étal de marché de forge	Stragan z wyrobami kowalskimi	鍛冶製品の露店	대장간 물품 가판대	铁器摊	Прилавок с кузнечными изделиями
+Market stall furs & fabrics	Puesto de mercado de pieles y telas	Barraca de feira de peles e tecidos	Étal de marché fourrures et tissus	Stragan z futrami i tkaninami	毛皮と布の露店	모피와 옷감 가판대	毛皮与布料摊	Прилавок с мехами и тканями
+Market stall pottery large	Puesto de mercado de cerámica grande	Barraca de feira de cerâmica grande	Grand étal de marché poterie	Duży stragan z ceramiką	陶器の露店（大）	도자기 가판대 (대)	陶器摊（大）	Большой прилавок с керамикой
+Egyptian Market Stand	Puesto de mercado egipcio	Barraca de feira egípcia	Étal de marché égyptien	Egipski stragan	エジプトの市場の露店	이집트 시장 가판대	埃及集市摊位	Египетский рыночный прилавок
+Vegetable Stand	Puesto de verduras	Barraca de verduras	Étal de légumes	Stragan z warzywami	八百屋の露店	채소 가판대	蔬菜摊	Овощной прилавок
+Culture Market	Mercado cultural	Mercado cultural	Marché culturel	Targ kultury	文化市場	문화 시장	文化集市	Культурный рынок
+Displays	Expositores	Expositores	Présentoirs	Ekspozycje	陳列台	진열대	展示台	Витрины
+Market Table with Vegetable Boxes	Mesa de mercado con cajas de verduras	Mesa de feira com caixas de verduras	Table de marché avec caisses de légumes	Stół targowy ze skrzyniami warzyw	野菜箱付きの市場テーブル	채소 상자 있는 시장 탁자	带菜箱的集市桌	Рыночный стол с ящиками овощей
+Market Shelf	Estante de mercado	Estante de feira	Étagère de marché	Regał targowy	市場の棚	시장 선반	集市货架	Рыночная полка
+Oyster bank	Banco de ostras	Banco de ostras	Banc d'huîtres	Ławica ostryg	カキの養殖床	굴 양식장	牡蛎床	Устричная банка
+Brooch Display	Expositor de fíbulas	Expositor de broches	Présentoir de fibules	Ekspozycja fibul	ブローチの陳列台	브로치 진열대	胸针展示台	Витрина с фибулами
+Fresh Fish Rack	Estante de pescado fresco	Estante de peixe fresco	Étal de poisson frais	Stojak ze świeżymi rybami	鮮魚の棚	생선 진열대	鲜鱼架	Стойка со свежей рыбой
+Mosaic Table	Mesa de mosaico	Mesa de mosaico	Table en mosaïque	Mozaikowy stół	モザイクのテーブル	모자이크 탁자	马赛克桌	Мозаичный стол
+Mosaic Display Stand	Expositor de mosaicos	Expositor de mosaicos	Présentoir de mosaïque	Stojak z mozaiką	モザイクの陳列台	모자이크 진열대	马赛克展示架	Стенд с мозаикой
+Soft Doll	Muñeca de trapo	Boneca de pano	Poupée de chiffon	Szmaciana lalka	布人形	헝겊 인형	布娃娃	Тряпичная кукла
+Eel rack	Estante de anguilas	Varal de enguias	Séchoir à anguilles	Stojak z węgorzami	ウナギ干し台	장어 건조대	鳗鱼架	Стойка для угрей
+Glass table	Mesa de vidrio	Mesa de vidro	Table en verre	Szklany stół	ガラスのテーブル	유리 탁자	玻璃桌	Стеклянный стол
+Jewelry Display	Expositor de joyas	Expositor de joias	Présentoir à bijoux	Ekspozycja biżuterii	宝飾品の陳列台	보석 진열대	珠宝展示台	Витрина с украшениями
+Jewelry Table	Mesa de joyas	Mesa de joias	Table à bijoux	Stół z biżuterią	宝飾品のテーブル	보석 탁자	珠宝桌	Стол с украшениями
+Fresh meat rack	Estante de carne fresca	Estante de carne fresca	Étal de viande fraîche	Stojak ze świeżym mięsem	生肉の棚	생고기 진열대	鲜肉架	Стойка со свежим мясом
+Animal hide frame	Bastidor de pieles	Armação de peles	Cadre à peaux	Rama na skóry zwierzęce	獣皮の干し枠	동물 가죽 건조대	兽皮晾架	Рама для шкур
+Carpet frame	Bastidor de alfombras	Armação de tapetes	Cadre à tapis	Rama na dywany	絨毯の干し枠	양탄자 건조대	地毯晾架	Рама для ковров
+Market Stall	Puesto de mercado	Barraca de feira	Étal de marché	Stragan	市場の露店	시장 가판대	集市摊位	Рыночный прилавок
+Fabrics Market Table	Mesa de mercado de telas	Mesa de feira de tecidos	Table de marché à tissus	Stół targowy z tkaninami	布の市場テーブル	옷감 시장 탁자	布料集市桌	Рыночный стол с тканями
+Menu sign	Cartel de menú	Placa de cardápio	Panneau de menu	Tablica z menu	メニューの看板	메뉴판	菜单牌	Вывеска с меню
+Mirror stand	Soporte de espejo	Suporte de espelho	Support de miroir	Stojak z lustrem	鏡の台	거울 받침대	镜架	Подставка для зеркала
+Gaming Table	Mesa de juego	Mesa de jogo	Table de jeu	Stół do gry	ゲームテーブル	게임 탁자	游戏桌	Игровой стол
+Wig Stand	Soporte de pelucas	Suporte de perucas	Support à perruques	Stojak na peruki	かつら掛け	가발 거치대	假发架	Подставка для париков
+Wig Doll	Maniquí de peluca	Manequim de peruca	Tête à perruque	Manekin na perukę	かつらの人形	가발 인형	假发人偶	Манекен для парика
+Empty wooden shelf	Estante de madera vacío	Estante de madeira vazia	Étagère en bois vide	Pusta drewniana półka	空の木の棚	빈 나무 선반	空木架	Пустая деревянная полка
+Statue Shelf	Estante de estatuas	Estante de estátuas	Étagère à statuettes	Półka z posągami	像の棚	조각상 선반	雕像架	Полка со статуэтками
+Beer Shelf	Estante de cerveza	Estante de cerveja	Étagère à bière	Regał z piwem	ビールの棚	맥주 선반	啤酒架	Полка с пивом
+Market Table	Mesa de mercado	Mesa de feira	Table de marché	Stół targowy	市場のテーブル	시장 탁자	集市桌	Рыночный стол
+Brooch Showcase	Vitrina de fíbulas	Vitrine de broches	Vitrine à fibules	Gablota z fibulami	ブローチのショーケース	브로치 진열장	胸针橱窗	Витрина для фибул
+Market Decoration	Decoración de mercado	Decoração de feira	Décoration de marché	Dekoracja targowa	市場の装飾	시장 장식	集市装饰	Рыночное украшение
+Market Desk	Mostrador de mercado	Balcão de feira	Comptoir de marché	Pulpit targowy	市場の机	시장 책상	集市柜台	Рыночная конторка
+Standing Mirror	Espejo de pie	Espelho de pé	Miroir sur pied	Lustro stojące	姿見	전신 거울	落地镜	Напольное зеркало
+Fish Drying Tent	Tienda de secado de pescado	Tenda de secagem de peixe	Tente de séchage du poisson	Namiot do suszenia ryb	魚の干し場テント	생선 건조 천막	晒鱼帐篷	Шатёр для сушки рыбы
+Buildings (Market)	Edificios (Mercado)	Edifícios (Mercado)	Bâtiments (Marché)	Budynki (Targ)	建物（市場）	건물 (시장)	建筑（集市）	Здания (Рынок)
+Albion Market Building	Edificio de mercado de Albion	Edifício de mercado de Albion	Bâtiment de marché d'Albion	Budynek targu (Albion)	アルビオンの市場の建物	알비온 시장 건물	阿尔比恩市场建筑	Рыночное здание Альбиона
+Market building Latium V3	Edificio de mercado de Latium V3	Edifício de mercado do Lácio V3	Bâtiment de marché du Latium V3	Budynek targu Latium V3	ラティウムの市場の建物 V3	라티움 시장 건물 V3	拉丁姆市场建筑 V3	Рыночное здание Лация V3
+Market Canopy V1	Dosel de mercado V1	Dossel de feira V1	Auvent de marché V1	Zadaszenie targowe V1	市場の天蓋 V1	시장 차양 V1	集市顶篷 V1	Рыночный навес V1
+Market Canopy V2	Dosel de mercado V2	Dossel de feira V2	Auvent de marché V2	Zadaszenie targowe V2	市場の天蓋 V2	시장 차양 V2	集市顶篷 V2	Рыночный навес V2
+Market	Mercado	Mercado	Marché	Targowisko	市場	시장	集市	Рынок
+Market Canopy (Long)	Dosel de mercado (Largo)	Dossel de feira (Longo)	Auvent de marché (Long)	Zadaszenie targowe (długie)	市場の天蓋（長）	시장 차양 (긴)	集市顶篷（长）	Рыночный навес (Длинный)
+Is-Geirr Marketplace	Mercado de Is-Geirr	Mercado de Is-Geirr	Marché d'Is-Geirr	Targowisko Is-Geirr	イス・ゲイルの市場	이스게이르 시장	伊斯盖尔集市	Рынок Ис-Гейрр
+Courtyard Marketplace	Mercado del patio	Mercado do pátio	Marché de la cour	Targowisko na dziedzińcu	中庭の市場	안뜰 시장	庭院市集	Рынок во дворе
+Sun Shades	Sombrillas	Guarda-sóis	Pare-soleil	Osłony przeciwsłoneczne	日よけ	햇빛 가리개	遮阳伞	Тенты от солнца
+Sun Canopy (Long)	Toldo de sol (Largo)	Dossel de sol (Longo)	Auvent solaire (Long)	Daszek przeciwsłoneczny (długi)	日よけの天蓋（長）	햇빛 차양 (긴)	遮阳顶篷（长）	Навес от солнца (Длинный)
+Sun Canopy (Medium)	Toldo de sol (Mediano)	Dossel de sol (Médio)	Auvent solaire (Moyen)	Daszek przeciwsłoneczny (średni)	日よけの天蓋（中）	햇빛 차양 (중)	遮阳顶篷（中）	Навес от солнца (Средний)
+Sun Canopy (Corner)	Toldo de sol (Esquina)	Dossel de sol (Canto)	Auvent solaire (Angle)	Daszek przeciwsłoneczny (narożnik)	日よけの天蓋（角）	햇빛 차양 (모서리)	遮阳顶篷（转角）	Навес от солнца (Угол)
+Sun Sail 1	Vela solar 1	Vela de sol 1	Voile solaire 1	Żagiel przeciwsłoneczny 1	日よけの帆 1	햇빛 돛 1	遮阳帆 1	Солнечный парус 1
+Sun Sail 2	Vela solar 2	Vela de sol 2	Voile solaire 2	Żagiel przeciwsłoneczny 2	日よけの帆 2	햇빛 돛 2	遮阳帆 2	Солнечный парус 2
+Sun Sail 2 (Blue)	Vela solar 2 (Azul)	Vela de sol 2 (Azul)	Voile solaire 2 (Bleu)	Żagiel przeciwsłoneczny 2 (niebieski)	日よけの帆 2（青）	햇빛 돛 2 (파랑)	遮阳帆 2（蓝色）	Солнечный парус 2 (Синий)
+Sun Sail 3	Vela solar 3	Vela de sol 3	Voile solaire 3	Żagiel przeciwsłoneczny 3	日よけの帆 3	햇빛 돛 3	遮阳帆 3	Солнечный парус 3
+Sun Sail 4	Vela solar 4	Vela de sol 4	Voile solaire 4	Żagiel przeciwsłoneczny 4	日よけの帆 4	햇빛 돛 4	遮阳帆 4	Солнечный парус 4
+Noble Sunshade	Sombrilla noble	Guarda-sol nobre	Ombrelle noble	Wytworny parasol przeciwsłoneczny	貴族の日傘	귀족 햇빛 가리개	贵族遮阳伞	Зонт знатного
+Triangular sunshade	Parasol triangular	Guarda-sol triangular	Pare-soleil triangulaire	Trójkątny żagiel przeciwsłoneczny	三角形の日よけ	삼각형 햇빛 가리개	三角遮阳篷	Треугольный тент
+Hanging Leather Sails	Velas de cuero colgantes	Velas de couro penduradas	Voiles de cuir suspendues	Wiszące skórzane żagle	吊るした革の帆	걸린 가죽 돛	悬挂皮帆	Висящие кожаные паруса
+Cloth Awning	Toldo de tela	Toldo de tecido	Auvent en toile	Płócienna markiza	布の日よけ	천 차양	布遮阳篷	Тканевый навес
+Red Sail Streamers	Banderolas de vela rojas	Flâmulas de vela vermelhas	Banderoles de voile rouges	Czerwone proporce żaglowe	赤い帆の吹き流し	붉은 돛 장식끈	红色帆布飘带	Красные парусные ленты
+Pergolas & Tents	Pérgolas y tiendas	Pérgolas e tendas	Pergolas et tentes	Pergole i namioty	パーゴラとテント	퍼걸러와 천막	藤架与帐篷	Перголы и шатры
+Striped Canopy	Dosel a rayas	Dossel listrado	Auvent rayé	Pasiasty daszek przeciwsłoneczny	縞模様の天蓋	줄무늬 차양	条纹顶篷	Полосатый навес
+Purple Sail Shade	Vela de sombra púrpura	Toldo-vela roxo	Voile d'ombrage violette	Fioletowy żagiel przeciwsłoneczny	紫の帆の日よけ	보라 돛 그늘막	紫色帆布遮阳	Фиолетовый тент-парус
+Low Awning Frame	Armazón de toldo bajo	Armação de toldo baixo	Structure d'auvent basse	Niska rama markizy	低い日よけの骨組み	낮은 차양 틀	低遮阳篷框架	Низкий каркас навеса
+Golden Canopy	Dosel dorado	Dossel dourado	Baldaquin doré	Złoty baldachim	金の天蓋	금빛 차양	金色华盖	Золотой балдахин
+Striped Sail Shade	Vela de sombra a rayas	Toldo-vela listrado	Voile d'ombrage rayée	Pasiasty żagiel przeciwsłoneczny	縞模様の帆の日よけ	줄무늬 돛 그늘막	条纹帆布遮阳	Полосатый тент-парус
+Orange Sail Shade	Vela de sombra naranja	Toldo-vela laranja	Voile d'ombrage orange	Pomarańczowy żagiel przeciwsłoneczny	オレンジの帆の日よけ	주황 돛 그늘막	橙色帆布遮阳	Оранжевый тент-парус
+Blue Awning	Toldo azul	Toldo azul	Auvent bleu	Niebieska markiza	青い日よけ	파란 차양	蓝色遮阳篷	Синий навес
+Orange Awning	Toldo naranja	Toldo laranja	Auvent orange	Pomarańczowa markiza	オレンジの日よけ	주황 차양	橙色遮阳篷	Оранжевый навес
+Blue Awning Frame	Armazón de toldo azul	Armação de toldo azul	Structure d'auvent bleu	Niebieski stelaż markizy	青い日よけの骨組み	파란 차양 틀	蓝色遮阳篷框架	Каркас синего навеса
+Blue Awning Frame (Low)	Armazón de toldo azul (Bajo)	Armação de toldo azul (Baixo)	Structure d'auvent bleu (Bas)	Niebieski stelaż markizy (niski)	青い日よけの骨組み（低）	파란 차양 틀 (낮은)	蓝色遮阳篷框架（低）	Каркас синего навеса (Низкий)
+Orange Awning Frame	Armazón de toldo naranja	Armação de toldo laranja	Structure d'auvent orange	Pomarańczowa rama markizy	オレンジの日よけの骨組み	주황 차양 틀	橙色遮阳篷框架	Каркас оранжевого навеса
+Brown Tent Roof	Techo de tienda marrón	Teto de tenda marrom	Toit de tente brun	Brązowy dach namiotu	茶色のテント屋根	갈색 천막 지붕	棕色帐篷顶	Коричневая крыша шатра
+Brown Tent Roof (Wide)	Techo de tienda marrón (Ancho)	Teto de tenda marrom (Largo)	Toit de tente brun (Large)	Brązowy dach namiotu (szeroki)	茶色のテント屋根（幅広）	갈색 천막 지붕 (넓음)	棕色帐篷顶（宽）	Коричневая крыша шатра (Широкий)
+Wicker Canopy	Dosel de mimbre	Dossel de vime	Auvent en osier	Wiklinowy daszek przeciwsłoneczny	柳細工の天蓋	고리버들 차양	柳条顶篷	Плетёный навес
+Leather Awning	Toldo de cuero	Toldo de couro	Auvent en cuir	Skórzana markiza	革の日よけ	가죽 차양	皮革遮阳篷	Кожаный навес
+Leather Sunshade	Parasol de cuero	Guarda-sol de couro	Parasol en cuir	Skórzana osłona przed słońcem	革の日傘	가죽 햇빛 가리개	皮革遮阳伞	Кожаный зонт от солнца
+Pergola 1	Pérgola 1	Pérgola 1	Pergola 1	Pergola 1	パーゴラ 1	퍼걸러 1	藤架 1	Пергола 1
+Pergola 2	Pérgola 2	Pérgola 2	Pergola 2	Pergola 2	パーゴラ 2	퍼걸러 2	藤架 2	Пергола 2
+Pergola Wall	Muro de pérgola	Muro de pérgola	Mur de pergola	Mur pergoli	パーゴラの壁	퍼걸러 벽	藤架墙	Стена перголы
+Pergola 3	Pérgola 3	Pérgola 3	Pergola 3	Pergola 3	パーゴラ 3	퍼걸러 3	藤架 3	Пергола 3
+Pergola 4	Pérgola 4	Pérgola 4	Pergola 4	Pergola 4	パーゴラ 4	퍼걸러 4	藤架 4	Пергола 4
+Straw Pergola	Pérgola de paja	Pérgola de palha	Pergola en paille	Słomiana pergola	藁のパーゴラ	짚 퍼걸러	稻草藤架	Соломенная пергола
+Small grey-blue pergola	Pérgola gris azulada pequeña	Pérgola cinza-azulada pequena	Petite pergola gris-bleu	Mała szaroniebieska pergola	小さな灰青色のパーゴラ	작은 청회색 퍼걸러	小灰蓝藤架	Малая серо-голубая пергола
+Small Green Pergola	Pérgola verde pequeña	Pérgola verde pequena	Petite pergola verte	Mała zielona pergola	小さな緑のパーゴラ	작은 녹색 퍼걸러	小绿藤架	Малая зелёная пергола
+Pergola Yellow Small V1	Pérgola amarilla pequeña V1	Pérgola amarela pequena V1	Petite pergola jaune V1	Mała żółta pergola V1	パーゴラ（黄・小） V1	퍼걸러 (노랑, 소) V1	藤架（黄色，小） V1	Малая жёлтая пергола V1
+Pergola Yellow V1	Pérgola amarilla V1	Pérgola amarela V1	Pergola jaune V1	Żółta pergola V1	パーゴラ（黄） V1	퍼걸러 (노랑) V1	藤架（黄色） V1	Пергола жёлтая V1
+Pergola Red V1	Pérgola roja V1	Pérgola vermelha V1	Pergola rouge V1	Czerwona pergola V1	パーゴラ（赤） V1	퍼걸러 (빨강) V1	藤架（红色） V1	Пергола красная V1
+Pergola Yellow V2	Pérgola amarilla V2	Pérgola amarela V2	Pergola jaune V2	Żółta pergola V2	パーゴラ（黄） V2	퍼걸러 (노랑) V2	藤架（黄色） V2	Пергола жёлтая V2
+Pergola Orange Smooth	Pérgola naranja lisa	Pérgola laranja lisa	Pergola orange unie	Gładka pomarańczowa pergola	パーゴラ（オレンジ・無地）	퍼걸러 (주황, 민무늬)	藤架（橙色，素面）	Пергола оранжевая гладкая
+Pergola Green V1	Pérgola verde V1	Pérgola verde V1	Pergola verte V1	Zielona pergola V1	パーゴラ（緑） V1	퍼걸러 (녹색) V1	藤架（绿色） V1	Пергола зелёная V1
+Pergola Orange Pattern	Pérgola naranja estampada	Pérgola laranja estampada	Pergola orange à motif	Pomarańczowa pergola ze wzorem	パーゴラ（オレンジ・柄）	퍼걸러 (주황, 무늬)	藤架（橙色，花纹）	Пергола оранжевая с узором
+Pergola Beige V1	Pérgola beis V1	Pérgola bege V1	Pergola beige V1	Beżowa pergola V1	パーゴラ（ベージュ） V1	퍼걸러 (베이지) V1	藤架（米色） V1	Пергола бежевая V1
+Pergola Orange High	Pérgola naranja alta	Pérgola laranja alta	Pergola orange haute	Wysoka pomarańczowa pergola	パーゴラ（オレンジ・高）	퍼걸러 (주황, 높음)	藤架（橙色，高）	Пергола оранжевая высокая
+Dark red pergola	Pérgola rojo oscuro	Pérgola vermelho-escura	Pergola rouge foncé	Ciemnoczerwona pergola	暗赤色のパーゴラ	진홍색 퍼걸러	深红藤架	Тёмно-красная пергола
+Dark Red Pergola Small	Pérgola rojo oscuro pequeña	Pérgola vermelho-escura pequena	Petite pergola rouge foncé	Ciemnoczerwona pergola, mała	暗赤色のパーゴラ（小）	진홍색 퍼걸러 (소)	深红藤架（小）	Малая тёмно-красная пергола
+Cosmetic Tent	Tienda de cosméticos	Tenda de cosméticos	Tente de cosmétiques	Namiot kosmetyczny	化粧品のテント	화장품 천막	化妆品帐篷	Косметический шатёр
+Camp tent combination V1	Combinación de tiendas de campamento V1	Combinação de tendas de acampamento V1	Ensemble de tentes de camp V1	Zestaw namiotów obozowych V1	野営テントの組み合わせ V1	야영 천막 조합 V1	营帐组合 V1	Набор лагерных шатров V1
+Camp tent combination V2	Combinación de tiendas de campamento V2	Combinação de tendas de acampamento V2	Ensemble de tentes de camp V2	Zestaw namiotów obozowych V2	野営テントの組み合わせ V2	야영 천막 조합 V2	营帐组合 V2	Набор лагерных шатров V2
+Storage tent Bordeuax	Tienda de almacenaje burdeos	Tenda de armazenamento bordô	Tente de stockage bordeaux	Namiot magazynowy, bordowy	ボルドー色の貯蔵テント	버건디 저장 천막	酒红色储物帐篷	Бордовый складской шатёр
+Red storage tent	Tienda de almacenaje roja	Tenda de armazenamento vermelha	Tente de stockage rouge	Czerwony namiot magazynowy	赤い貯蔵テント	붉은 저장 천막	红色储物帐篷	Красный складской шатёр
+Small Combination Storage Tent	Tienda de almacenaje combinada pequeña	Tenda de armazenamento combinada pequena	Petite tente de stockage combinée	Mały namiot magazynowy, mieszany	小さな複合貯蔵テント	작은 복합 저장 천막	小型组合储物帐篷	Малый комбинированный складской шатёр
+Red Tent Festive	Tienda roja festiva	Tenda vermelha festiva	Tente rouge festive	Czerwony namiot odświętny	祝祭の赤いテント	붉은 축제 천막	红色节庆帐篷	Красный праздничный шатёр
+Pergola Red Checkered	Pérgola roja a cuadros	Pérgola vermelha xadrez	Pergola rouge à carreaux	Czerwona pergola w kratę	パーゴラ（赤・格子柄）	퍼걸러 (빨강, 체크)	藤架（红色格纹）	Пергола красная в клетку
+Green Quilted Pergola	Pérgola acolchada verde	Pérgola acolchoada verde	Pergola matelassée verte	Zielona pikowana pergola	緑のキルトのパーゴラ	녹색 누빔 퍼걸러	绿色绗缝藤架	Зелёная стёганая пергола
+Pergola Yellow Small V2	Pérgola amarilla pequeña V2	Pérgola amarela pequena V2	Petite pergola jaune V2	Mała żółta pergola V2	パーゴラ（黄・小） V2	퍼걸러 (노랑, 소) V2	藤架（黄色，小） V2	Малая жёлтая пергола V2
+Pergola Brown	Pérgola marrón	Pérgola marrom	Pergola brune	Brązowa pergola	パーゴラ（茶）	퍼걸러 (갈색)	藤架（棕色）	Пергола коричневая
+Light blue pergola	Pérgola azul claro	Pérgola azul-clara	Pergola bleu clair	Jasnoniebieska pergola	水色のパーゴラ	하늘색 퍼걸러	浅蓝藤架	Голубая пергола
+Roman military pergola	Pérgola militar romana	Pérgola militar romana	Pergola militaire romaine	Rzymska pergola wojskowa	ローマ軍のパーゴラ	로마 군용 퍼걸러	罗马军用藤架	Римская военная пергола
+Hanging Canopy (Rustic)	Dosel colgante (Rústico)	Dossel suspenso (Rústico)	Baldaquin suspendu (Rustique)	Wiszący baldachim (rustykalny)	吊り天蓋（素朴な）	매달린 차양 (소박한)	悬挂华盖（质朴）	Подвесной балдахин (Деревенский)
+Egyptian Tent	Tienda egipcia	Tenda egípcia	Tente égyptienne	Egipski namiot	エジプトのテント	이집트 천막	埃及帐篷	Египетский шатёр
+Market Tent	Tienda de mercado	Tenda de feira	Tente de marché	Namiot targowy	市場のテント	시장 천막	集市帐篷	Рыночный шатёр
+Oyster Pergola	Pérgola de ostras	Pérgola de ostras	Pergola à huîtres	Pergola ostrygowa	カキのパーゴラ	굴 퍼걸러	牡蛎藤架	Устричная пергола
+Honey Pergola	Pérgola de miel	Pérgola de mel	Pergola au miel	Pergola miodowa	蜂蜜のパーゴラ	꿀 퍼걸러	蜂蜜藤架	Медовая пергола
+Statues	Estatuas	Estátuas	Statues	Posągi	像	조각상	雕像	Статуи
+Emperors	Emperadores	Imperadores	Empereurs	Cesarze	皇帝	황제들	皇帝	Императоры
+Imperator Augustus	Emperador Augusto	Imperador Augusto	Empereur Auguste	Cesarz August	アウグストゥス帝	아우구스투스 황제	奥古斯都皇帝	Император Август
+Imperator Tiberius	Emperador Tiberio	Imperador Tibério	Empereur Tibère	Cesarz Tyberiusz	ティベリウス帝	티베리우스 황제	提比略皇帝	Император Тиберий
+Imperator Germanicus	Emperador Germánico	Imperador Germânico	Empereur Germanicus	Cesarz Germanik	ゲルマニクス帝	게르마니쿠스 황제	日耳曼尼库斯皇帝	Император Германик
+Imperator Claudius	Emperador Claudio	Imperador Cláudio	Empereur Claude	Cesarz Klaudiusz	クラウディウス帝	클라우디우스 황제	克劳狄乌斯皇帝	Император Клавдий
+Imperator Nero	Emperador Nerón	Imperador Nero	Empereur Néron	Cesarz Neron	ネロ帝	네로 황제	尼禄皇帝	Император Нерон
+Imperator Vespasianus	Emperador Vespasiano	Imperador Vespasiano	Empereur Vespasien	Cesarz Wespazjan	ウェスパシアヌス帝	베스파시아누스 황제	韦斯帕芗皇帝	Император Веспасиан
+Imperator Titus	Emperador Tito	Imperador Tito	Empereur Titus	Cesarz Tytus	ティトゥス帝	티투스 황제	提图斯皇帝	Император Тит
+Imperator Domicianus	Emperador Domiciano	Imperador Domiciano	Empereur Domitien	Cesarz Domicjan	ドミティアヌス帝	도미티아누스 황제	图密善皇帝	Император Домициан
+Imperator Nerva	Emperador Nerva	Imperador Nerva	Empereur Nerva	Cesarz Nerwa	ネルウァ帝	네르바 황제	涅尔瓦皇帝	Император Нерва
+Imperator Trajanus	Emperador Trajano	Imperador Trajano	Empereur Trajan	Cesarz Trajan	トラヤヌス帝	트라야누스 황제	图拉真皇帝	Император Траян
+Imperator Hadrianus	Emperador Adriano	Imperador Adriano	Empereur Hadrien	Cesarz Hadrian	ハドリアヌス帝	하드리아누스 황제	哈德良皇帝	Император Адриан
+Imperator Antoninus Pius	Emperador Antonino Pío	Imperador Antonino Pio	Empereur Antonin le Pieux	Cesarz Antoninus Pius	アントニヌス・ピウス帝	안토니누스 피우스 황제	安东尼·庇护皇帝	Император Антонин Пий
+Imperator Lucius Vero	Emperador Lucio Vero	Imperador Lúcio Vero	Empereur Lucius Verus	Cesarz Lucjusz Werus	ルキウス・ウェルス帝	루키우스 베루스 황제	卢修斯·维鲁斯皇帝	Император Луций Вер
+Imperator Marcus Aurelius	Emperador Marco Aurelio	Imperador Marco Aurélio	Empereur Marc Aurèle	Cesarz Marek Aureliusz	マルクス・アウレリウス帝	마르쿠스 아우렐리우스 황제	马可·奥勒留皇帝	Император Марк Аврелий
+Imperator Commodus	Emperador Cómodo	Imperador Cômodo	Empereur Commode	Cesarz Kommodus	コンモドゥス帝	콤모두스 황제	康茂德皇帝	Император Коммод
+Imperator Pertinax	Emperador Pertinax	Imperador Pertinax	Empereur Pertinax	Cesarz Pertynaks	ペルティナクス帝	페르티낙스 황제	佩蒂纳克斯皇帝	Император Пертинакс
+Imperator Septimius Severus	Emperador Septimio Severo	Imperador Septímio Severo	Empereur Septime Sévère	Imperator Septimius Severus	セプティミウス・セウェルス帝	셉티미우스 세베루스 황제	塞普蒂米乌斯·塞维鲁皇帝	Император Септимий Север
+Emperor statue, medium color	Estatua del emperador, color medio	Estátua do imperador, cor média	Statue de l'empereur, couleur moyenne	Posąg cesarza, średni, kolorowy	皇帝の像（中間色）	황제 조각상 (중간색)	皇帝雕像（中间色）	Статуя императора, средний цвет
+Emperor Statue Large	Estatua del emperador grande	Estátua do imperador grande	Grande statue de l'empereur	Posąg cesarza, duży	皇帝の像（大）	황제 조각상 (대)	皇帝雕像（大）	Большая статуя императора
+Emperor statue (gold)	Estatua del emperador (Oro)	Estátua do imperador (Ouro)	Statue de l'empereur (Or)	Posąg cesarza (złoty)	皇帝の像（金）	황제 조각상 (금)	皇帝雕像（黄金）	Статуя императора (Золото)
+Emperor Statue	Estatua del emperador	Estátua do imperador	Statue de l'empereur	Posąg cesarza	皇帝の像	황제 조각상	皇帝雕像	Статуя императора
+Colossus of Nero	Coloso de Nerón	Colosso de Nero	Colosse de Néron	Kolos Nerona	ネロの巨像	네로의 거상	尼禄巨像	Колосс Нерона
+Empresses	Emperatrices	Imperatrizes	Impératrices	Cesarzowe	皇后	황후들	皇后	Императрицы
+Octavia Minor	Octavia la Menor	Otávia, a Menor	Octavie la Jeune	Oktawia Młodsza	小オクタウィア	소 옥타비아	小屋大维娅	Октавия Младшая
+Iulia Augusta	Julia Augusta	Júlia Augusta	Julia Augusta	Julia Augusta	ユリア・アウグスタ	율리아 아우구스타	尤利娅·奥古斯塔	Юлия Августа
+Valeria Messalina	Valeria Mesalina	Valéria Messalina	Valeria Messaline	Waleria Messalina	ウァレリア・メッサリナ	발레리아 메살리나	瓦莱里娅·梅萨利娜	Валерия Мессалина
+Iulia Agrippina Augusta	Julia Agripina Augusta	Júlia Agripina Augusta	Julia Agrippina Augusta	Julia Agrypina Augusta	ユリア・アグリッピナ・アウグスタ	율리아 아그리피나 아우구스타	尤利娅·阿格里皮娜·奥古斯塔	Юлия Агриппина Августа
+Pompeia Plotina Augusta	Pompeya Plotina Augusta	Pompeia Plotina Augusta	Pompeia Plotina Augusta	Pompeja Plotyna Augusta	ポンペイア・プロティナ・アウグスタ	폼페이아 플로티나 아우구스타	庞培娅·普洛蒂娜·奥古斯塔	Помпея Плотина Августа
+Vibia Sabina Augusta	Vibia Sabina Augusta	Víbia Sabina Augusta	Vibia Sabina Augusta	Wibia Sabina Augusta	ウィビア・サビナ・アウグスタ	비비아 사비나 아우구스타	维比娅·萨比娜·奥古斯塔	Вибия Сабина Августа
+Faustina Maior	Faustina la Mayor	Faustina, a Maior	Faustine l'Aînée	Faustyna Starsza	大ファウスティナ	대 파우스티나	老福斯蒂娜	Фаустина Старшая
+Faustina Minor	Faustina la Menor	Faustina, a Menor	Faustine la Jeune	Faustyna Młodsza	小ファウスティナ	소 파우스티나	小福斯蒂娜	Фаустина Младшая
+Iulia Domna Augusta	Julia Domna Augusta	Júlia Domna Augusta	Julia Domna Augusta	Julia Domna Augusta	ユリア・ドムナ・アウグスタ	율리아 돔나 아우구스타	尤利娅·多姆娜·奥古斯塔	Юлия Домна Августа
+Generals & Consuls	Generales y cónsules	Generais e cônsules	Généraux et consuls	Generałowie i konsulowie	将軍と執政官	장군과 집정관	将军与执政官	Полководцы и консулы
+Lucius Quinctius Cincinnatus	Lucio Quincio Cincinato	Lúcio Quíncio Cincinato	Cincinnatus	Lucjusz Kwinkcjusz Cyncynat	ルキウス・クィンクティウス・キンキナトゥス	루키우스 퀸크티우스 킨킨나투스	辛辛纳图斯	Луций Квинкций Цинциннат
+Manius Curius Dentatus	Manio Curio Dentato	Mânio Cúrio Dentato	Manius Curius Dentatus	Maniusz Kuriusz Dentatus	マニウス・クリウス・デンタトゥス	마니우스 쿠리우스 덴타투스	马尼乌斯·库里乌斯·登塔图斯	Маний Курий Дентат
+Quintus Fabius Maximus Verrucosus	Quinto Fabio Máximo Verrucoso	Quinto Fábio Máximo Verrucoso	Fabius Cunctator	Kwintus Fabiusz Maksymus Werrukozus	クィントゥス・ファビウス・マクシムス・ウェッルコスス	퀸투스 파비우스 막시무스 베루코수스	费边	Квинт Фабий Максим Веррукоз
+Marcus Claudius Marcellus	Marco Claudio Marcelo	Marco Cláudio Marcelo	Marcus Claudius Marcellus	Marek Klaudiusz Marcellus	マルクス・クラウディウス・マルケッルス	마르쿠스 클라우디우스 마르켈루스	马塞勒斯	Марк Клавдий Марцелл
+Publius Cornelius Scipio Africanus	Publio Cornelio Escipión el Africano	Públio Cornélio Cipião Africano	Scipion l'Africain	Publiusz Korneliusz Scypion Afrykański	プブリウス・コルネリウス・スキピオ・アフリカヌス	푸블리우스 코르넬리우스 스키피오 아프리카누스	大西庇阿	Публий Корнелий Сципион Африканский
+Publius Cornelius Scipio Aemilianus	Publio Cornelio Escipión Emiliano	Públio Cornélio Cipião Emiliano	Scipion Émilien	Publiusz Korneliusz Scypion Emilianus	プブリウス・コルネリウス・スキピオ・アエミリアヌス	푸블리우스 코르넬리우스 스키피오 아이밀리아누스	小西庇阿	Публий Корнелий Сципион Эмилиан
+Gaius Marius	Cayo Mario	Caio Mário	Caius Marius	Gajusz Mariusz	ガイウス・マリウス	가이우스 마리우스	盖乌斯·马略	Гай Марий
+Lucius Cornelius Sulla Felix	Lucio Cornelio Sila Félix	Lúcio Cornélio Sula Félix	Sylla	Lucjusz Korneliusz Sulla Feliks	ルキウス・コルネリウス・スッラ・フェリクス	루키우스 코르넬리우스 술라 펠릭스	苏拉	Луций Корнелий Сулла Феликс
+Lucius Licinius Lucullus	Lucio Licinio Lúculo	Lúcio Licínio Luculo	Lucullus	Lucjusz Licyniusz Lukullus	ルキウス・リキニウス・ルクッルス	루키우스 리키니우스 루쿨루스	卢库卢斯	Луций Лициний Лукулл
+Marcus Licinius Crassus	Marco Licinio Craso	Marco Licínio Crasso	Crassus	Marek Licyniusz Krassus	マルクス・リキニウス・クラッスス	마르쿠스 리키니우스 크라수스	克拉苏	Марк Лициний Красс
+Gnaeus Pompeius Magnus	Cneo Pompeyo Magno	Cneu Pompeu Magno	Pompée le Grand	Gnejusz Pompejusz Wielki	グナエウス・ポンペイウス・マグヌス	그나이우스 폼페이우스 마그누스	庞培	Гней Помпей Великий
+Gaius Iulius Caesar	Cayo Julio César	Caio Júlio César	Caius Julius Caesar	Gajusz Juliusz Cezar	ガイウス・ユリウス・カエサル	가이우스 율리우스 카이사르	盖乌斯·尤利乌斯·凯撒	Гай Юлий Цезарь
+Marcus Vipsanius Agrippa	Marco Vipsanio Agripa	Marco Vipsânio Agripa	Agrippa	Marek Wipsaniusz Agryppa	マルクス・ウィプサニウス・アグリッパ	마르쿠스 빕사니우스 아그리파	阿格里帕	Марк Випсаний Агриппа
+Germanicus Iulius Caesar	Germánico Julio César	Germânico Júlio César	Germanicus	Germanik Juliusz Cezar	ゲルマニクス・ユリウス・カエサル	게르마니쿠스 율리우스 카이사르	日耳曼尼库斯	Германик Юлий Цезарь
+Gnaeus Domitius Corbulo	Cneo Domicio Corbulón	Cneu Domício Córbulo	Cnaeus Domitius Corbulo	Gnejusz Domicjusz Korbulon	グナエウス・ドミティウス・コルブロ	그나이우스 도미티우스 코르불로	科尔布罗	Гней Домиций Корбулон
+Gnaeus Iulius Agricola	Cneo Julio Agrícola	Cneu Júlio Agrícola	Cnaeus Julius Agricola	Gnejusz Juliusz Agrykola	グナエウス・ユリウス・アグリコラ	그나이우스 율리우스 아그리콜라	阿格里科拉	Гней Юлий Агрикола
+Lusius Quietus	Lusio Quieto	Lúsio Quieto	Lusius Quietus	Lusjusz Kwietus	ルシウス・クィエトゥス	루시우스 퀴에투스	卢西乌斯·奎埃图斯	Лузий Квиет
+Tiberius Claudius Pompeianus	Tiberio Claudio Pompeyano	Tibério Cláudio Pompeiano	Tiberius Claudius Pompeianus	Tyberiusz Klaudiusz Pompejanus	ティベリウス・クラウディウス・ポンペイアヌス	티베리우스 클라우디우스 폼페이아누스	庞培亚努斯	Тиберий Клавдий Помпеян
+Flavius Belisarius	Flavio Belisario	Flávio Belisário	Flavius Bélisaire	Flawiusz Belizariusz	フラウィウス・ベリサリウス	플라비우스 벨리사리우스	弗拉维乌斯·贝利撒留	Флавий Велизарий
+Advocates of Pax	Defensores de Pax	Defensores de Pax	Défenseurs de Pax	Orędownicy Pax	パクスの擁護者	팍스의 옹호자	和平拥护者	Защитники Пакс
+Equestrian Statue	Estatua ecuestre	Estátua equestre	Statue équestre	Posąg konny	騎馬像	기마상	骑马雕像	Конная статуя
+Golden Triumphal Arch	Arco de triunfo dorado	Arco do triunfo dourado	Arc de triomphe doré	Złoty łuk triumfalny	金の凱旋門	황금 개선문	金色凯旋门	Золотая триумфальная арка
+Roman Warrior Statue	Estatua de guerrero romano	Estátua de guerreiro romano	Statue de guerrier romain	Posąg rzymskiego wojownika	ローマの戦士の像	로마 전사 조각상	罗马战士雕像	Статуя римского воина
+Roman Centurion Statue	Estatua de centurión romano	Estátua de centurião romano	Statue de centurion romain	Posąg rzymskiego centuriona	ローマの百人隊長の像	로마 백인대장 조각상	罗马百夫长雕像	Статуя римского центуриона
+Chariot Monument	Monumento al carro	Monumento à biga	Monument au char	Pomnik rydwanu	戦車の記念碑	전차 기념비	战车纪念碑	Памятник колеснице
+Hippodrome Statues	Estatuas del hipódromo	Estátuas do hipódromo	Statues de l'hippodrome	Posągi hipodromu	競馬場の像	경마장 조각상	赛马场雕像	Статуи ипподрома
+Philosophers & Writers	Filósofos y escritores	Filósofos e escritores	Philosophes et écrivains	Filozofowie i pisarze	哲学者と作家	철학자와 작가	哲学家与作家	Философы и писатели
+Homerus	Homero	Homero	Homère	Homer	ホメロス	호메로스	荷马	Гомер
+Herodotus	Heródoto	Heródoto	Hérodote	Herodot	ヘロドトス	헤로도토스	希罗多德	Геродот
+Thucydides	Tucídides	Tucídides	Thucydide	Tukidydes	トゥキュディデス	투키디데스	修昔底德	Фукидид
+Socrates	Sócrates	Sócrates	Socrate	Sokrates	ソクラテス	소크라테스	苏格拉底	Сократ
+Plato	Platón	Platão	Platon	Platon	プラトン	플라톤	柏拉图	Платон
+Diogenes	Diógenes	Diógenes	Diogène	Diogenes	ディオゲネス	디오게네스	第欧根尼	Диоген
+Aristoteles	Aristóteles	Aristóteles	Aristote	Arystoteles	アリストテレス	아리스토텔레스	亚里士多德	Аристотель
+Epicurus	Epicuro	Epicuro	Épicure	Epikur	エピクロス	에피쿠로스	伊壁鸠鲁	Эпикур
+Marcus Tullius Cicero	Marco Tulio Cicerón	Marco Túlio Cícero	Cicéron	Marek Tuliusz Cyceron	マルクス・トゥッリウス・キケロ	마르쿠스 툴리우스 키케로	西塞罗	Марк Туллий Цицерон
+Lucius Annaeus Seneca	Lucio Anneo Séneca	Lúcio Aneu Sêneca	Sénèque	Lucjusz Anneusz Seneka	ルキウス・アンナエウス・セネカ	루키우스 안나이우스 세네카	塞涅卡	Луций Анней Сенека
+Gaius Suetonius Tranquillus	Cayo Suetonio Tranquilo	Caio Suetônio Tranquilo	Suétone	Gajusz Swetoniusz Trankwillus	ガイウス・スエトニウス・トランクィッルス	가이우스 수에토니우스 트란퀼루스	苏埃托尼乌斯	Гай Светоний Транквилл
+Seated Man Statue	Estatua de hombre sentado	Estátua de homem sentado	Statue d'homme assis	Posąg siedzącego mężczyzny	座る男性の像	앉은 남자 조각상	坐姿男子雕像	Статуя сидящего мужчины
+Gods	Dioses	Deuses	Dieux	Bogowie	神々	신들	众神	Боги
+Python and Apollo	Pitón y Apolo	Píton e Apolo	Python et Apollon	Pyton i Apollo	ピュトンとアポロン	피톤과 아폴론	皮同与阿波罗	Пифон и Аполлон
+Apollo Statue	Estatua de Apolo	Estátua de Apolo	Statue d'Apollon	Posąg Apollina	アポロン像	아폴론 조각상	阿波罗雕像	Статуя Аполлона
+Apollo	Apolo	Apolo	Apollon	Apollo	アポロン	아폴론	阿波罗	Аполлон
+Statue of Artemis Kalliste	Estatua de Artemisa Calliste	Estátua de Ártemis Calliste	Statue d'Artémis Kallistè	Posąg Artemidy Kalliste	アルテミス・カリステの像	아르테미스 칼리스테 조각상	最美阿耳忒弥斯雕像	Статуя Артемиды Каллисты
+Statue of Asclepios	Estatua de Asclepio	Estátua de Asclépio	Statue d'Asclépios	Posąg Asklepiosa	アスクレピオスの像	아스클레피오스 조각상	阿斯克勒庇俄斯雕像	Статуя Асклепия
+Pallas Athena	Palas Atenea	Palas Atena	Pallas Athéna	Pallas Atena	パラス・アテナ	팔라스 아테나	帕拉斯·雅典娜	Паллада Афина
+Bacchus Statue (Dionysus)	Estatua de Baco (Dioniso)	Estátua de Baco (Dionísio)	Statue de Bacchus (Dionysos)	Posąg Bachusa (Dionizos)	バッコス像（ディオニュソス）	바쿠스 조각상 (디오니소스)	巴克斯雕像（狄俄尼索斯）	Статуя Вакха (Дионис)
+Bacchus	Baco	Baco	Bacchus	Bachus	バッコス	바쿠스	巴克斯	Вакх
+Ceres	Ceres	Ceres	Cérès	Ceres	ケレス	케레스	刻瑞斯	Церера
+Ceres Statue	Estatua de Ceres	Estátua de Ceres	Statue de Cérès	Posąg Ceres	ケレス像	케레스 조각상	刻瑞斯雕像	Статуя Цереры
+Ceres offerings	Ofrendas a Ceres	Oferendas a Ceres	Offrandes à Cérès	Ofiary dla Ceres	ケレスへの供物	케레스 공물	刻瑞斯祭品	Подношения Церере
+Ceres Statue (Pedestal)	Estatua de Ceres (Pedestal)	Estátua de Ceres (Pedestal)	Statue de Cérès (Socle)	Posąg Ceres (na cokole)	ケレス像（台座）	케레스 조각상 (받침대)	刻瑞斯雕像（基座）	Статуя Цереры (Постамент)
+Cernunnos statue	Estatua de Cernunnos	Estátua de Cernunnos	Statue de Cernunnos	Posąg Cernunnosa	ケルヌンノス像	케르눈노스 조각상	克尔努诺斯雕像	Статуя Цернунна
+Diana	Diana	Diana	Diane	Diana	ディアナ	디아나	狄安娜	Диана
+Diana statue	Estatua de Diana	Estátua de Diana	Statue de Diane	Posąg Diany	ディアナ像	디아나 조각상	狄安娜雕像	Статуя Дианы
+Diana Statue (Artemis)	Estatua de Diana (Artemisa)	Estátua de Diana (Ártemis)	Statue de Diane (Artémis)	Posąg Diany (Artemida)	ディアナ像（アルテミス）	디아나 조각상 (아르테미스)	狄安娜雕像（阿耳忒弥斯）	Статуя Дианы (Артемида)
+Epona statue	Estatua de Epona	Estátua de Epona	Statue d'Épona	Posąg Epony	エポナ像	에포나 조각상	艾波娜雕像	Статуя Эпоны
+Fortuna	Fortuna	Fortuna	Fortune	Fortuna	フォルトゥナ	포르투나	福尔图娜	Фортуна
+Harmonia statue	Estatua de Harmonía	Estátua de Harmonia	Statue d'Harmonie	Posąg Harmonii	ハルモニア像	하르모니아 조각상	哈耳摩尼亚雕像	Статуя Гармонии
+Juno Statue (Hera)	Estatua de Juno (Hera)	Estátua de Juno (Hera)	Statue de Junon (Héra)	Posąg Junony (Hera)	ユノ像（ヘラ）	유노 조각상 (헤라)	朱诺雕像（赫拉）	Статуя Юноны (Гера)
+Jupiter Statue (Zeus)	Estatua de Júpiter (Zeus)	Estátua de Júpiter (Zeus)	Statue de Jupiter (Zeus)	Posąg Jowisza (Zeus)	ユピテル像（ゼウス）	유피테르 조각상 (제우스)	朱庇特雕像（宙斯）	Статуя Юпитера (Зевс)
+Iuno	Juno	Juno	Junon	Junona	ユノ	유노	朱诺	Юнона
+Iuppiter	Júpiter	Júpiter	Jupiter	Jowisz	ユピテル	유피테르	朱庇特	Юпитер
+Statue of Kore	Estatua de Core	Estátua de Core	Statue de Koré	Posąg Kory	コレーの像	코레 조각상	科瑞雕像	Статуя Коры
+Mars Statue (Ares)	Estatua de Marte (Ares)	Estátua de Marte (Ares)	Statue de Mars (Arès)	Posąg Marsa (Ares)	マルス像（アレス）	마르스 조각상 (아레스)	玛尔斯雕像（阿瑞斯）	Статуя Марса (Арес)
+Libertas	Libertas	Libertas	Libertas	Libertas	リベルタス	리베르타스	自由女神	Либертас
+Mars	Marte	Marte	Mars	Mars	マルス	마르스	玛尔斯	Марс
+Mercurius	Mercurio	Mercúrio	Mercure	Merkury	メルクリウス	메르쿠리우스	墨丘利	Меркурий
+Mercury statue	Estatua de Mercurio	Estátua de Mercúrio	Statue de Mercure	Posąg Merkurego	メルクリウス像	메르쿠리우스 조각상	墨丘利雕像	Статуя Меркурия
+Mercury statue solo	Estatua de Mercurio sola	Estátua de Mercúrio sozinha	Statue de Mercure seule	Pojedynczy posąg Merkurego	メルクリウス像（単体）	메르쿠리우스 조각상 (단독)	墨丘利雕像（单独）	Статуя Меркурия отдельно
+Mercury Statue (Hermes)	Estatua de Mercurio (Hermes)	Estátua de Mercúrio (Hermes)	Statue de Mercure (Hermès)	Posąg Merkurego (Hermes)	メルクリウス像（ヘルメス）	메르쿠리우스 조각상 (헤르메스)	墨丘利雕像（赫尔墨斯）	Статуя Меркурия (Гермес)
+Minerva	Minerva	Minerva	Minerve	Minerwa	ミネルウァ	미네르바	密涅瓦	Минерва
+Minerva statue	Estatua de Minerva	Estátua de Minerva	Statue de Minerve	Posąg Minerwy	ミネルウァ像	미네르바 조각상	密涅瓦雕像	Статуя Минервы
+Minerva statue	Estatua de Minerva	Estátua de Minerva	Statue de Minerve	Posąg Minerwy	ミネルウァ像	미네르바 조각상	密涅瓦雕像	Статуя Минервы
+Minerva Statue (Pedestal)	Estatua de Minerva (Pedestal)	Estátua de Minerva (Pedestal)	Statue de Minerve (Socle)	Posąg Minerwy (cokół)	ミネルウァ像（台座）	미네르바 조각상 (받침대)	密涅瓦雕像（基座）	Статуя Минервы (Постамент)
+Mithras	Mitra	Mitra	Mithra	Mitra	ミトラス	미트라스	密特拉	Митра
+Neptune statue	Estatua de Neptuno	Estátua de Netuno	Statue de Neptune	Posąg Neptuna	ネプトゥヌス像	넵투누스 조각상	尼普顿雕像	Статуя Нептуна
+Neptune statue	Estatua de Neptuno	Estátua de Netuno	Statue de Neptune	Posąg Neptuna	ネプトゥヌス像	넵투누스 조각상	尼普顿雕像	Статуя Нептуна
+Neptune Statue	Estatua de Neptuno	Estátua de Netuno	Statue de Neptune	Posąg Neptuna	ネプトゥヌス像	넵투누스 조각상	尼普顿雕像	Статуя Нептуна
+The Great Neptunus	El gran Neptuno	O grande Netuno	Le grand Neptune	Wielki Neptun	偉大なるネプトゥヌス	위대한 넵투누스	伟大的尼普顿	Великий Нептун
+Pluto Statue (Hades)	Estatua de Plutón (Hades)	Estátua de Plutão (Hades)	Statue de Pluton (Hadès)	Posąg Plutona (Hades)	プルート像（ハデス）	플루토 조각상 (하데스)	普路托雕像（哈迪斯）	Статуя Плутона (Аид)
+Neptunus	Neptuno	Netuno	Neptune	Neptun	ネプトゥヌス	넵투누스	尼普顿	Нептун
+Pluto	Plutón	Plutão	Pluton	Pluton	プルート	플루토	普路托	Плутон
+Venus	Venus	Vênus	Vénus	Wenus	ウェヌス	베누스	维纳斯	Венера
+Venus Statue	Estatua de Venus	Estátua de Vênus	Statue de Vénus	Posąg Wenus	ウェヌス像	베누스 조각상	维纳斯雕像	Статуя Венеры
+Venus Statue (Aphrodite)	Estatua de Venus (Afrodita)	Estátua de Vênus (Afrodite)	Statue de Vénus (Aphrodite)	Posąg Wenus (Afrodyta)	ウェヌス像（アフロディーテ）	베누스 조각상 (아프로디테)	维纳斯雕像（阿佛洛狄忒）	Статуя Венеры (Афродита)
+Vesta Statue (Hestia)	Estatua de Vesta (Hestia)	Estátua de Vesta (Héstia)	Statue de Vesta (Hestia)	Posąg Westy (Hestia)	ウェスタ像（ヘスティア）	베스타 조각상 (헤스티아)	维斯塔雕像（赫斯提亚）	Статуя Весты (Гестия)
+Vulcanus	Vulcano	Vulcano	Vulcain	Wulkan	ウルカヌス	불카누스	伏尔甘	Вулкан
+Volcano Statue	Estatua del volcán	Estátua do vulcão	Statue du volcan	Posąg wulkanu	火山の像	화산 조각상	火山雕像	Статуя вулкана
+Vulcanus Statue (Pedestal)	Estatua de Vulcano (Pedestal)	Estátua de Vulcano (Pedestal)	Statue de Vulcain (Socle)	Posąg Wulkana (Cokół)	ウルカヌス像（台座）	불카누스 조각상 (받침대)	伏尔甘雕像（基座）	Статуя Вулкана (Постамент)
+Statue of Zeus Ombrios	Estatua de Zeus Ombrios	Estátua de Zeus Ombrios	Statue de Zeus Ombrios	Posąg Zeusa Ombriosa	ゼウス・オンブリオスの像	제우스 옴브리오스 조각상	降雨宙斯雕像	Статуя Зевса Омбрия
+Aegyptian Gods	Dioses egipcios	Deuses egípcios	Dieux égyptiens	Egipscy bogowie	エジプトの神々	이집트 신들	埃及众神	Египетские боги
+Pharaoh Statue	Estatua del faraón	Estátua do faraó	Statue du pharaon	Posąg faraona	ファラオの像	파라오 조각상	法老雕像	Статуя фараона
+Afterlife Statue	Estatua del más allá	Estátua do além	Statue de l'au-delà	Posąg zaświatów	来世の像	내세의 조각상	来世雕像	Статуя загробного мира
+Statue of Sobek	Estatua de Sobek	Estátua de Sobek	Statue de Sobek	Posąg Sobka	セベクの像	소베크 조각상	索贝克雕像	Статуя Собека
+Statue of a Pharao	Estatua de un faraón	Estátua de um faraó	Statue d'un pharaon	Posąg faraona	ファラオの像	파라오의 조각상	法老雕像	Статуя фараона
+Myths & Legends	Mitos y leyendas	Mitos e lendas	Mythes et légendes	Mity i legendy	神話と伝説	신화와 전설	神话与传说	Мифы и легенды
+Statue of Leonidas	Estatua de Leónidas	Estátua de Leônidas	Statue de Léonidas	Posąg Leonidasa	レオニダスの像	레오니다스 조각상	列奥尼达雕像	Статуя Леонида
+Statue of Kassandra	Estatua de Casandra	Estátua de Cassandra	Statue de Cassandre	Posąg Kasandry	カッサンドラの像	카산드라 조각상	卡珊德拉雕像	Статуя Кассандры
+Nymphaeus's Final Pose	Pose final de Ninfeo	Pose final de Ninfeu	Pose finale de Nymphée	Ostatnia poza Nimfeusza	ニンファエウスの最後のポーズ	님파이우스의 마지막 자세	宁芙最后的姿态	Последняя поза Нимфея
+Aegyptian Sphinx	Esfinge egipcia	Esfinge egípcia	Sphinx égyptien	Egipski sfinks	エジプトのスフィンクス	이집트 스핑크스	埃及狮身人面像	Египетский сфинкс
+Guardian of Nehebkau	Guardián de Nehebkau	Guardião de Nehebkau	Gardien de Néhebkaou	Strażnik Nehebkau	ネヘブカウの守護者	네헤브카우의 수호자	奈赫布考守护者	Страж Нехебкау
+Menelaus Patrocli	Menelao con Patroclo	Menelau com Pátroclo	Ménélas et Patrocle	Menelaos z Patroklosem	パトロクロスを抱くメネラオス	메넬라오스와 파트로클로스	墨涅拉俄斯与帕特洛克罗斯	Менелай с телом Патрокла
+Aeneas et Ascanius	Eneas y Ascanio	Eneias e Ascânio	Énée et Ascagne	Eneasz i Askaniusz	アエネアスとアスカニウス	아이네이아스와 아스카니우스	埃涅阿斯与阿斯卡尼俄斯	Эней и Асканий
+Antinous Bacchus	Antínoo como Baco	Antínoo como Baco	Antinoüs en Bacchus	Antinous jako Bachus	バッコスとしてのアンティノウス	바쿠스 안티노우스	酒神安提诺乌斯	Антиной в образе Вакха
+Ariadna dormiens	Ariadna dormida	Ariadne adormecida	Ariane endormie	Śpiąca Ariadna	眠れるアリアドネ	잠든 아리아드네	沉睡的阿里阿德涅	Спящая Ариадна
+Atlas Farnesius	Atlas Farnesio	Atlas Farnésio	Atlas Farnèse	Atlas Farnese	ファルネーゼのアトラス	파르네세 아틀라스	法尔内塞阿特拉斯	Атлант Фарнезе
+Centaurus Bacchicus	Centauro báquico	Centauro báquico	Centaure bachique	Centaur bachiczny	バッコスのケンタウロス	바쿠스의 켄타우로스	酒神半人马	Вакхический кентавр
+Bacchus et Libera	Baco y Libera	Baco e Líbera	Bacchus et Libera	Bachus i Libera	バッコスとリベラ	바쿠스와 리베라	巴克斯与利贝拉	Вакх и Либера
+Faunus	Fauno	Fauno	Faunus	Faun	ファウヌス	파우누스	法翁	Фавн
+Pan et Daphnis	Pan y Dafnis	Pã e Dáfnis	Pan et Daphnis	Pan i Dafnis	パンとダフニス	판과 다프니스	潘与达佛涅斯	Пан и Дафнис
+Hercules Farnesius	Hércules Farnesio	Hércules Farnésio	Hercule Farnèse	Herkules Farnese	ファルネーゼのヘラクレス	파르네세 헤라클레스	法尔内塞赫拉克勒斯	Геракл Фарнезе
+Laocoon et filii	Laocoonte y sus hijos	Laocoonte e seus filhos	Laocoon et ses fils	Laokoon i synowie	ラオコーンとその息子たち	라오콘과 아들들	拉奥孔与儿子们	Лаокоон и сыновья
+Leda et cycnus	Leda y el cisne	Leda e o cisne	Léda et le cygne	Leda z łabędziem	レダと白鳥	레다와 백조	丽达与天鹅	Леда и лебедь
+Marsyas	Marsias	Mársias	Marsyas	Marsjasz	マルシュアス	마르시아스	玛耳绪阿斯	Марсий
+Pater Tiber	Padre Tíber	Pai Tibre	Père Tibre	Ojciec Tyber	父なるティベリス	아버지 티베르	台伯河神	Отец Тибр
+Capitoline Wolf	Loba capitolina	Loba capitolina	Louve du Capitole	Kapitolińska wilczyca	カピトリーノの雌狼	카피톨리노 늑대	卡比托利欧母狼	Капитолийская волчица
+Salmon statue green	Estatua de salmón verde	Estátua de salmão verde	Statue de saumon verte	Zielony posąg łososia	鮭の像（緑）	연어 조각상 (녹색)	鲑鱼雕像（绿）	Зелёная статуя лосося
+Blue Salmon Statue	Estatua del salmón azul	Estátua do salmão azul	Statue du saumon bleu	Niebieski posąg łososia	青い鮭の像	파란 연어 조각상	蓝鲑鱼雕像	Статуя синего лосося
+Sphinx	Esfinge	Esfinge	Sphinx	Sfinks	スフィンクス	스핑크스	狮身人面像	Сфинкс
+Mason's Sphinx	Esfinge del cantero	Esfinge do pedreiro	Sphinx du maçon	Sfinks kamieniarza	石工のスフィンクス	석공의 스핑크스	石匠狮身人面像	Сфинкс каменщика
+Weidenmann	Hombre de mimbre	Homem de vime	Homme d'osier	Wiklinowy człowiek	柳細工の人形	버들 인형	柳条人	Ивовый человек
+Giant statue	Estatua gigante	Estátua gigante	Statue géante	Ogromny posąg	巨大な像	거대 조각상	巨型雕像	Гигантская статуя
+Angel statue	Estatua de ángel	Estátua de anjo	Statue d'ange	Posąg anioła	天使の像	천사 조각상	天使雕像	Статуя ангела
+Large Three-Faced Stele	Estela grande de tres caras	Estela grande de três faces	Grande stèle à trois faces	Duża trójtwarza stela	大きな三面の石碑	큰 삼면 비석	大型三面石碑	Большая трёхликая стела
+Three-Faced Stele (Small)	Estela de tres caras (Pequeño)	Estela de três faces (Pequeno)	Stèle à trois faces (Petit)	Trójtwarzowa stela (mała)	三面の石碑（小）	삼면 비석 (소)	三面石碑（小）	Трёхликая стела (Малый)
+Shell Goddess	Diosa de las conchas	Deusa das conchas	Déesse aux coquillages	Bogini z muszlą	貝殻の女神	조개 여신	贝壳女神	Богиня раковин
+Water nymph	Ninfa del agua	Ninfa da água	Nymphe des eaux	Nimfa wodna	水の精	물의 님프	水仙女	Водяная нимфа
+Caduceus statue	Estatua del caduceo	Estátua do caduceu	Statue du caducée	Posąg kaduceusza	カドゥケウスの像	카두케우스 조각상	双蛇杖雕像	Статуя кадуцея
+Fountain Angel	Ángel de fuente	Anjo de fonte	Ange de fontaine	Fontanna z aniołem	噴水の天使	분수 천사	喷泉天使	Ангел фонтана
+Winged Fountain Angel	Ángel alado de fuente	Anjo alado de fonte	Ange ailé de fontaine	Uskrzydlony anioł fontanny	有翼の噴水の天使	날개 달린 분수 천사	有翼喷泉天使	Крылатый ангел фонтана
+Seated Winged Woman	Mujer alada sentada	Mulher alada sentada	Femme ailée assise	Siedząca uskrzydlona kobieta	座る有翼の女性	앉은 날개 달린 여인	坐姿有翼女子	Сидящая крылатая женщина
+Statue of Ambrosia	Estatua de Ambrosía	Estátua de Ambrosia	Statue d'Ambroisie	Posąg Ambrozji	アンブロシアの像	암브로시아 조각상	安布罗西亚雕像	Статуя Амброзии
+King Numa's Family	Familia del rey Numa	Família do rei Numa	Famille du roi Numa	Rodzina króla Numy	ヌマ王の家族	누마 왕의 가족	努马国王一家	Семья царя Нумы
+King Numa's Daughter	Hija del rey Numa	Filha do rei Numa	Fille du roi Numa	Córa króla Numy	ヌマ王の娘	누마 왕의 딸	努马国王之女	Дочь царя Нумы
+King Numa's Daughter (Pedestal)	Hija del rey Numa (Pedestal)	Filha do rei Numa (Pedestal)	Fille du roi Numa (Socle)	Córa króla Numy (cokół)	ヌマ王の娘（台座）	누마 왕의 딸 (받침대)	努马国王之女（基座）	Дочь царя Нумы (Постамент)
+King Numa's Son	Hijo del rey Numa	Filho do rei Numa	Fils du roi Numa	Syn króla Numy	ヌマ王の息子	누마 왕의 아들	努马国王之子	Сын царя Нумы
+King Numa's Son (Pedestal)	Hijo del rey Numa (Pedestal)	Filho do rei Numa (Pedestal)	Fils du roi Numa (Socle)	Syn króla Numy (cokół)	ヌマ王の息子（台座）	누마 왕의 아들 (받침대)	努马国王之子（基座）	Сын царя Нумы (Постамент)
+Numa's Water Bearer	Aguador de Numa	Aguadeiro de Numa	Porteur d'eau de Numa	Nosiciel wody Numy	ヌマの水運び	누마의 물지게꾼	努马的挑水夫	Водонос Нумы
+Numa's Water Bearer (Pedestal)	Aguador de Numa (Pedestal)	Aguadeiro de Numa (Pedestal)	Porteur d'eau de Numa (Socle)	Nosiciel wody Numy (cokół)	ヌマの水運び（台座）	누마의 물지게꾼 (받침대)	努马的挑水夫（基座）	Водонос Нумы (Постамент)
+King Numa	Rey Numa	Rei Numa	Roi Numa	Król Numa	ヌマ王	누마 왕	努马国王	Царь Нума
+King Numa (Pedestal)	Rey Numa (Pedestal)	Rei Numa (Pedestal)	Roi Numa (Socle)	Król Numa (cokół)	ヌマ王（台座）	누마 왕 (받침대)	努马国王（基座）	Царь Нума (Постамент)
+King Numa's Wife	Esposa del rey Numa	Esposa do rei Numa	Épouse du roi Numa	Żona króla Numy	ヌマ王の妻	누마 왕의 아내	努马国王之妻	Жена царя Нумы
+King Numa's Wife (Pedestal)	Esposa del rey Numa (Pedestal)	Esposa do rei Numa (Pedestal)	Épouse du roi Numa (Socle)	Żona króla Numy (cokół)	ヌマ王の妻（台座）	누마 왕의 아내 (받침대)	努马国王之妻（基座）	Жена царя Нумы (Постамент)
+Gold Statue Set	Conjunto de estatuas doradas	Conjunto de estátuas douradas	Ensemble de statues dorées	Zestaw złotych posągów	金の像セット	금 조각상 세트	金像组	Набор золотых статуй
+Citizens & Figures	Ciudadanos y figuras	Cidadãos e figuras	Citoyens et personnages	Obywatele i postacie	市民と人物	시민과 인물	市民与人物	Жители и фигуры
+Weary Boxer	Púgil cansado	Pugilista cansado	Boxeur fatigué	Zmęczony pięściarz	疲れた拳闘士	지친 권투 선수	疲惫的拳击手	Усталый кулачный боец
+Statue of Penelope	Estatua de Penélope	Estátua de Penélope	Statue de Pénélope	Posąg Penelopy	ペネロペの像	페넬로페 조각상	珀涅罗珀雕像	Статуя Пенелопы
+Chariots of Conquest	Carros de conquista	Carros de conquista	Chars de conquête	Rydwany podboju	征服の戦車	정복의 전차	征服战车	Колесницы завоевания
+Community statue	Estatua comunitaria	Estátua comunitária	Statue communautaire	Posąg społeczności	共同体の像	공동체 조각상	社区雕像	Статуя общины
+Community Statue	Estatua comunitaria	Estátua comunitária	Statue communautaire	Posąg społeczności	共同体の像	공동체 조각상	社区雕像	Статуя общины
+Romano-Celtic Man (Bronze)	Hombre romanocelta (Bronce)	Homem romano-celta (Bronze)	Homme romano-celte (Bronze)	Romano-celtycki mężczyzna (brąz)	ローマ・ケルトの男性（青銅）	로마·켈트 남성 (청동)	罗马凯尔特男子（青铜）	Романо-кельтский мужчина (Бронза)
+Torchbearer	Portaantorchas	Porta-tocha	Porte-flambeau	Niosący pochodnię	松明持ち	횃불잡이	持火炬者	Факелоносец
+Town crier statue	Estatua del pregonero	Estátua do pregoeiro	Statue du crieur public	Posąg herolda	触れ役の像	포고인 조각상	传令员雕像	Статуя глашатая
+Lyre Player	Tañedor de lira	Tocador de lira	Joueur de lyre	Lirniczka	竪琴弾き	리라 연주자	里拉琴手	Лирник
+Theatre statue	Estatua del teatro	Estátua do teatro	Statue du théâtre	Posąg teatralny	劇場の像	극장 조각상	剧场雕像	Театральная статуя
+Roman Statue V1	Estatua romana V1	Estátua romana V1	Statue romaine V1	Rzymski posąg V1	ローマの像 V1	로마 조각상 V1	罗马雕像 V1	Римская статуя V1
+Roman Statue V2	Estatua romana V2	Estátua romana V2	Statue romaine V2	Rzymski posąg V2	ローマの像 V2	로마 조각상 V2	罗马雕像 V2	Римская статуя V2
+Roman Statue V3	Estatua romana V3	Estátua romana V3	Statue romaine V3	Rzymski posąg V3	ローマの像 V3	로마 조각상 V3	罗马雕像 V3	Римская статуя V3
+Roman Statue V4	Estatua romana V4	Estátua romana V4	Statue romaine V4	Rzymski posąg V4	ローマの像 V4	로마 조각상 V4	罗马雕像 V4	Римская статуя V4
+Roman Statue V5	Estatua romana V5	Estátua romana V5	Statue romaine V5	Rzymski posąg V5	ローマの像 V5	로마 조각상 V5	罗马雕像 V5	Римская статуя V5
+Roman Statue V6	Estatua romana V6	Estátua romana V6	Statue romaine V6	Rzymski posąg V6	ローマの像 V6	로마 조각상 V6	罗马雕像 V6	Римская статуя V6
+Roman Statue V7	Estatua romana V7	Estátua romana V7	Statue romaine V7	Rzymski posąg V7	ローマの像 V7	로마 조각상 V7	罗马雕像 V7	Римская статуя V7
+Roman Statue V8	Estatua romana V8	Estátua romana V8	Statue romaine V8	Rzymski posąg V8	ローマの像 V8	로마 조각상 V8	罗马雕像 V8	Римская статуя V8
+Roman Statue V9	Estatua romana V9	Estátua romana V9	Statue romaine V9	Rzymski posąg V9	ローマの像 V9	로마 조각상 V9	罗马雕像 V9	Римская статуя V9
+Roman Statue V10	Estatua romana V10	Estátua romana V10	Statue romaine V10	Rzymski posąg V10	ローマの像 V10	로마 조각상 V10	罗马雕像 V10	Римская статуя V10
+Roman Statue V11	Estatua romana V11	Estátua romana V11	Statue romaine V11	Rzymski posąg V11	ローマの像 V11	로마 조각상 V11	罗马雕像 V11	Римская статуя V11
+Roman bust	Busto romano	Busto romano	Buste romain	Rzymskie popiersie	ローマの胸像	로마 흉상	罗马半身像	Римский бюст
+Roman statue group	Grupo escultórico romano	Grupo escultórico romano	Groupe de statues romaines	Rzymska grupa posągów	ローマの群像	로마 조각상 무리	罗马群像	Римская скульптурная группа
+Greco-Roman Statue	Estatua grecorromana	Estátua greco-romana	Statue gréco-romaine	Grecko-rzymski posąg	ギリシャ・ローマの像	그리스·로마 조각상	希腊罗马雕像	Греко-римская статуя
+Statue Pedestal	Pedestal de estatua	Pedestal de estátua	Socle de statue	Cokół posągu	像の台座	조각상 받침대	雕像基座	Постамент статуи
+Egyptian Statue (Female)	Estatua egipcia (Mujer)	Estátua egípcia (Mulher)	Statue égyptienne (Femme)	Egipski posąg (kobieta)	エジプトの像（女性）	이집트 조각상 (여성)	埃及雕像（女性）	Египетская статуя (Женщина)
+Legionnaire Statue	Estatua de legionario	Estátua de legionário	Statue de légionnaire	Posąg legionisty	軍団兵の像	군단병 조각상	军团兵雕像	Статуя легионера
+Small Male Statue	Estatua masculina pequeña	Estátua masculina pequena	Petite statue masculine	Mały posąg mężczyzny	小さな男性像	작은 남성 조각상	小型男性雕像	Малая мужская статуя
+Watcher Statue	Estatua del vigía	Estátua do vigia	Statue du guetteur	Posąg strażnika	見張りの像	감시자 조각상	守望者雕像	Статуя наблюдателя
+Praying Woman Statue	Estatua de mujer orante	Estátua de mulher orando	Statue de femme en prière	Posąg modlącej się kobiety	祈る女性の像	기도하는 여인 조각상	祈祷女子雕像	Статуя молящейся женщины
+Veiled Grace	Gracia velada	Graça velada	Grâce voilée	Zawoalowana Gracja	ヴェールの美神	베일 쓴 미의 여신	蒙纱美惠女神	Вуалированная Грация
+Animals	Animales	Animais	Animaux	Zwierzęta	動物	동물	动物	Животные
+Lion statue, marble	Estatua de león, mármol	Estátua de leão, mármore	Statue de lion, marbre	Marmurowy posąg lwa	獅子像（大理石）	사자 조각상 (대리석)	狮子雕像（大理石）	Статуя льва, мрамор
+Golden Lion Statue	Estatua del león dorado	Estátua do leão dourado	Statue du lion doré	Złoty posąg lwa	金の獅子像	황금 사자 조각상	金狮雕像	Статуя золотого льва
+Lion statue	Estatua de león	Estátua de leão	Statue de lion	Posąg lwa	獅子像	사자 조각상	狮子雕像	Статуя льва
+Lion statue gold small	Estatua de león dorada pequeña	Estátua de leão dourada pequena	Petite statue de lion dorée	Mały złoty posąg lwa	獅子像（金・小）	사자 조각상 (금, 소)	金狮雕像（小）	Малая золотая статуя льва
+Golden Watchdog	Perro guardián dorado	Cão de guarda dourado	Chien de garde doré	Złoty pies stróżujący	金の番犬	황금 경비견	金色看门犬	Золотой сторожевой пёс
+Dog statue (marble)	Estatua de perro (Mármol)	Estátua de cachorro (Mármore)	Statue de chien (Marbre)	Posąg psa (marmurowy)	犬の像（大理石）	개 조각상 (대리석)	狗雕像（大理石）	Статуя собаки (Мрамор)
+Owl statue	Estatua de búho	Estátua de coruja	Statue de chouette	Posąg sowy	フクロウの像	올빼미 조각상	猫头鹰雕像	Статуя совы
+Statue-Dolphinus	Estatua de delfín	Estátua de golfinho	Statue-dauphin	Posąg delfina	イルカの像	돌고래 조각상	海豚雕像	Статуя-дельфин
+Statue of Dolphin on pedestal	Estatua de delfín sobre pedestal	Estátua de golfinho em pedestal	Statue de dauphin sur socle	Posąg delfina na cokole	台座の上のイルカの像	받침대 위 돌고래 조각상	基座海豚雕像	Статуя дельфина на постаменте
+Wooden horse statue	Estatua de caballo de madera	Estátua de cavalo de madeira	Statue de cheval en bois	Posąg drewnianego konia	木馬の像	목마 조각상	木马雕像	Статуя деревянного коня
+Hippo Statue	Estatua de hipopótamo	Estátua de hipopótamo	Statue d'hippopotame	Posąg hipopotama	カバの像	하마 조각상	河马雕像	Статуя гиппопотама
+Standing Hippo Statue	Estatua de hipopótamo de pie	Estátua de hipopótamo em pé	Statue d'hippopotame debout	Posąg stojącego hipopotama	立つカバの像	서 있는 하마 조각상	站立河马雕像	Статуя стоящего гиппопотама
+Crocodile Statue	Estatua de cocodrilo	Estátua de crocodilo	Statue de crocodile	Posąg krokodyla	ワニの像	악어 조각상	鳄鱼雕像	Статуя крокодила
+Crocodile Colossus (Resting)	Coloso del cocodrilo (Descansando)	Colosso do crocodilo (Descansando)	Colosse du crocodile (Au repos)	Krokodyli kolos (spoczywający)	ワニの巨像（休息中）	악어 거상 (쉬는)	鳄鱼巨像（休息中）	Колосс крокодила (Отдыхающий)
+Crocodile Colossus (Raised Head)	Coloso del cocodrilo (Cabeza alzada)	Colosso do crocodilo (Cabeça erguida)	Colosse du crocodile (Tête relevée)	Krokodyli kolos (uniesiona głowa)	ワニの巨像（上げた頭）	악어 거상 (든 머리)	鳄鱼巨像（抬头）	Колосс крокодила (Поднятая голова)
+Jackal Statue	Estatua de chacal	Estátua de chacal	Statue de chacal	Posąg szakala	ジャッカルの像	자칼 조각상	胡狼雕像	Статуя шакала
+Dog Statue	Estatua de perro	Estátua de cachorro	Statue de chien	Posąg psa	犬の像	개 조각상	狗雕像	Статуя собаки
+Fences	Vallas	Cercas	Clôtures	Płoty	柵	울타리들	栅栏	Заборы
+Roman Wall	Muralla romana	Muralha romana	Mur romain	Rzymski mur	ローマの城壁	로마 성벽	罗马城墙	Римская стена
+Roman Wall (Edge)	Muralla romana (Borde)	Muralha romana (Borda)	Mur romain (Bord)	Rzymski mur (krawędź)	ローマの城壁（縁）	로마 성벽 (가장자리)	罗马城墙（边缘）	Римская стена (Край)
+Hortical Wall	Muro hortícola	Muro hortícola	Mur horticole	Mur ogrodowy	園芸の壁	원예 벽	园艺墙	Садовая стена
+Oppidum Wall	Muralla del oppidum	Muralha do oppidum	Rempart d'oppidum	Mur oppidum	オッピドゥムの壁	오피둠 성벽	城寨墙	Стена оппидума
+Wall of the Domus	Muro de la domus	Muro da domus	Mur de la domus	Mur domusu	ドムスの壁	도무스의 벽	宅邸之墙	Стена домуса
+Dry-Stone Wall	Muro de piedra seca	Muro de pedra seca	Mur en pierre sèche	Mur z suchego kamienia	空積みの石垣	건식 돌담	干砌石墙	Стена сухой кладки
+Mudbrick Wall	Muro de adobe	Muro de adobe	Mur en brique crue	Mur z cegły mułowej	日干し煉瓦の壁	진흙 벽돌 벽	泥砖墙	Саманная стена
+Wooden fence white corner	Valla de madera blanca, esquina	Cerca de madeira branca, canto	Clôture en bois blanc, angle	Drewniany płot, biały, narożnik	白い木の柵（角）	흰 나무 울타리 모서리	白木栅栏转角	Белый деревянный забор, угол
+White wooden fence, straight	Valla de madera blanca, recta	Cerca de madeira branca, reta	Clôture en bois blanc, droite	Biały drewniany płot, prosty	白い木の柵（直線）	흰 나무 울타리 (직선)	白木栅栏（直）	Белый деревянный забор, прямой
+Wooden fence, natural corner	Valla de madera natural, esquina	Cerca de madeira natural, canto	Clôture en bois naturel, angle	Drewniany płot, naturalny, narożnik	自然木の柵（角）	자연목 울타리, 모서리	原木栅栏，转角	Забор из натурального дерева, угол
+Wooden fence, natural, straight	Valla de madera natural, recta	Cerca de madeira natural, reta	Clôture en bois naturel, droite	Drewniany płot, naturalny, prosty	自然木の柵（直線）	자연목 울타리, 직선	原木栅栏，直	Забор из натурального дерева, прямой
+Dark wooden fence, straight	Valla de madera oscura, recta	Cerca de madeira escura, reta	Clôture en bois sombre, droite	Ciemny drewniany płot, prosty	暗色の木の柵（直線）	어두운 나무 울타리 (직선)	深色木栅栏（直）	Тёмный деревянный забор, прямой
+Willow Fence	Valla de sauce	Cerca de salgueiro	Clôture en saule	Wierzbowy płot	柳の柵	버드나무 울타리	柳条栅栏	Ивовый плетень
+Picket fence	Valla de estacas	Cerca de estacas	Clôture à piquets	Płot sztachetowy	杭の柵	말뚝 울타리	尖桩篱笆	Штакетник
+Stone Fence	Valla de piedra	Cerca de pedra	Clôture en pierre	Kamienny płot	石の柵	돌 울타리	石栅栏	Каменная ограда
+Freestanding Stone Fence	Valla de piedra independiente	Cerca de pedra independente	Clôture en pierre autonome	Wolnostojący kamienny płot	独立した石の柵	독립형 돌 울타리	独立石栅栏	Отдельно стоящая каменная ограда
+Paddock Fence	Valla de cercado	Cerca de piquete	Clôture d'enclos	Płot wybiegu	放牧場の柵	방목장 울타리	围场栅栏	Ограда загона
+Balcony Railing	Barandilla de balcón	Guarda-corpo de varanda	Garde-corps de balcon	Balustrada balkonu	バルコニーの手すり	발코니 난간	阳台栏杆	Балконные перила
+Reed Fence	Valla de juncos	Cerca de juncos	Clôture en roseaux	Płot z trzciny	葦の柵	갈대 울타리	芦苇栅栏	Тростниковая ограда
+Wooden Fence (Aegyptus)	Valla de madera (Aegyptus)	Cerca de madeira (Aegyptus)	Clôture en bois (Aegyptus)	Drewniany płot (Aegyptus)	木の柵（アエギュプトゥス）	나무 울타리 (아이깁투스)	木栅栏（埃及）	Деревянный забор (Египет)
+Mud Fence	Valla de barro	Cerca de barro	Clôture en terre	Gliniany płot	泥の柵	진흙 울타리	泥栅栏	Глиняный забор
+House wall corner Short	Esquina de muro de casa, corta	Canto de parede de casa, curto	Angle de mur de maison, court	Narożnik muru domu, krótki	家の壁の角（短）	집 벽 모서리 (짧은)	房屋墙角（短）	Угол стены дома, короткий
+House wall corner middle	Esquina de muro de casa, central	Canto de parede de casa, meio	Angle de mur de maison, milieu	Narożnik muru domu, średni	家の壁の角（中間）	집 벽 모서리 (중간)	房屋墙角（中）	Угол стены дома, средний
+Estate wall	Muro de la finca	Muro da propriedade	Mur du domaine	Mur posiadłości	屋敷の塀	영지 담장	庄园围墙	Стена поместья
+Estate archway	Arco de la finca	Arco da propriedade	Porche du domaine	Łukowa brama posiadłości	屋敷のアーチ門	영지 아치문	庄园拱门	Арка поместья
+Dry Stone Wall (Fence)	Muro de piedra seca (Valla)	Muro de pedra seca (Cerca)	Mur en pierre sèche (Clôture)	Mur z suchego kamienia (płot)	空積みの石垣（柵）	건식 돌담 (울타리)	干砌石墙（栅栏）	Стена сухой кладки (Забор)
+Idol Yard Fence	Valla del patio de ídolos	Cerca do pátio de ídolos	Clôture de la cour aux idoles	Płot placu bożków	偶像の庭の柵	우상 마당 울타리	神像院栅栏	Ограда двора идолов
+Valeria Plaza	Plaza de Valeria	Praça de Valéria	Place de Valeria	Plac Walerii	ウァレリアの広場	발레리아 광장	瓦莱里娅广场	Площадь Валерии
+Valeria Plaza Edge	Borde de la plaza de Valeria	Borda da praça de Valéria	Bord de la place de Valeria	Krawędź placu Walerii	ウァレリアの広場の縁	발레리아 광장 가장자리	瓦莱里娅广场边缘	Край площади Валерии
+Columns	Columnas	Colunas	Colonnes	Kolumny	柱	기둥들	柱子群	Колонны
+Pillar of Pharos	Pilar de Faros	Pilar de Faros	Pilier de Pharos	Filar Faros	ファロスの柱	파로스의 기둥	法罗斯之柱	Столп Фароса
+Anno Column	Columna de Anno	Coluna de Anno	Colonne d'Anno	Kolumna Anno	アノの柱	아노 기둥	Anno 柱	Колонна Anno
+Caeso Column	Columna de Caeso	Coluna de Caeso	Colonne de Caeso	Kolumna Caeso	カエソの柱	카이소 기둥	凯索之柱	Колонна Цезона
+Column of Honor, Yellow Marble	Columna de honor, mármol amarillo	Coluna de honra, mármore amarelo	Colonne d'honneur, marbre jaune	Kolumna honorowa, żółty marmur	栄誉の柱（黄色大理石）	명예의 기둥 (노란 대리석)	荣誉柱（黄色大理石）	Почётная колонна, жёлтый мрамор
+Wooden Post & Totem Pole	Poste de madera y tótem	Poste de madeira e totem	Poteau en bois et totem	Drewniany słup i totem	木柱とトーテムポール	나무 기둥과 토템 기둥	木桩与图腾柱	Деревянный столб и тотем
+Porphyry Column	Columna de pórfido	Coluna de pórfiro	Colonne de porphyre	Kolumna z porfiru	斑岩の柱	반암 기둥	斑岩柱	Порфировая колонна
+Column Marble Grey	Columna de mármol gris	Coluna de mármore cinza	Colonne en marbre gris	Kolumna z szarego marmuru	灰色大理石の柱	회색 대리석 기둥	灰色大理石柱	Колонна из серого мрамора
+Volcanic Column	Columna volcánica	Coluna vulcânica	Colonne volcanique	Wulkaniczna kolumna	火山の柱	화산 기둥	火山柱	Вулканическая колонна
+Temple Column Short	Columna de templo corta	Coluna de templo curta	Colonne de temple courte	Kolumna świątynna, krótka	神殿の柱（短）	신전 기둥 (짧은)	神庙柱（短）	Короткая храмовая колонна
+Valeria Temple Column (Short)	Columna del templo de Valeria (Corto)	Coluna do templo de Valéria (Curto)	Colonne du temple de Valeria (Court)	Kolumna świątyni Valerii (krótka)	ウァレリアの神殿の柱（短）	발레리아 신전 기둥 (짧은)	瓦莱里娅神庙柱（短）	Колонна храма Валерии (Короткий)
+Valeria Temple Column (Long)	Columna del templo de Valeria (Largo)	Coluna do templo de Valéria (Longo)	Colonne du temple de Valeria (Long)	Kolumna świątyni Valerii (długa)	ウァレリアの神殿の柱（長）	발레리아 신전 기둥 (긴)	瓦莱里娅神庙柱（长）	Колонна храма Валерии (Длинный)
+Valeria Temple Pillars	Pilares del templo de Valeria	Pilares do templo de Valéria	Piliers du temple de Valeria	Filary świątyni Valerii	ウァレリアの神殿の角柱	발레리아 신전 석주	瓦莱里娅神庙石柱	Столпы храма Валерии
+Mars Bowl Pillar	Pilar con cuenco de Marte	Pilar com tigela de Marte	Pilier à coupe de Mars	Kolumna z czarą Marsa	マルスの鉢の柱	마르스 그릇 기둥	玛尔斯碗柱	Столп с чашей Марса
+Trajan's Column	Columna de Trajano	Coluna de Trajano	Colonne Trajane	Kolumna Trajana	トラヤヌスの記念柱	트라야누스 기둥	图拉真柱	Колонна Траяна
+Sanctuary Pillar	Pilar del santuario	Pilar do santuário	Pilier du sanctuaire	Filar sanktuarium	聖域の柱	성소 기둥	圣所石柱	Столп святилища
+Egyptian Column	Columna egipcia	Coluna egípcia	Colonne égyptienne	Egipska kolumna	エジプトの柱	이집트 기둥	埃及柱	Египетская колонна
+Lotus Column	Columna de loto	Coluna de lótus	Colonne lotiforme	Kolumna lotosowa	蓮の柱	연꽃 기둥	莲花柱	Лотосовидная колонна
+Painted Column	Columna pintada	Coluna pintada	Colonne peinte	Malowana kolumna	彩色の柱	채색 기둥	彩绘柱	Расписная колонна
+Columns with Awning	Columnas con toldo	Colunas com toldo	Colonnes avec auvent	Kolumny z markizą	日よけ付きの柱	차양 달린 기둥	带遮阳篷的柱子	Колонны с навесом
+Railing Pillar	Pilar de barandilla	Pilar de guarda-corpo	Pilier de garde-corps	Filar balustrady	手すりの柱	난간 기둥	栏杆柱	Столбик перил
+Pillar 2	Pilar 2	Pilar 2	Pilier 2	Filar 2	角柱 2	석주 2	石柱 2	Столб 2
+Pillar 3	Pilar 3	Pilar 3	Pilier 3	Filar 3	角柱 3	석주 3	石柱 3	Столб 3
+Pillar 4	Pilar 4	Pilar 4	Pilier 4	Filar 4	角柱 4	석주 4	石柱 4	Столб 4
+Pillar 5	Pilar 5	Pilar 5	Pilier 5	Filar 5	角柱 5	석주 5	石柱 5	Столб 5
+Round Pillar	Pilar redondo	Pilar redondo	Pilier rond	Okrągły filar	丸柱	원기둥	圆柱	Круглый столб
+Obelisk	Obelisco	Obelisco	Obélisque	Obelisk	オベリスク	오벨리스크	方尖碑	Обелиск
+Tall Obelisk	Obelisco alto	Obelisco alto	Grand obélisque	Wysoki obelisk	高いオベリスク	높은 오벨리스크	高方尖碑	Высокий обелиск
+Builder's Obelisk	Obelisco del constructor	Obelisco do construtor	Obélisque du bâtisseur	Obelisk budowniczego	建築家のオベリスク	건축가의 오벨리스크	建造者方尖碑	Обелиск строителя
+Temple Obelisk	Obelisco del templo	Obelisco do templo	Obélisque du temple	Obelisk świątynny	神殿のオベリスク	신전 오벨리스크	神庙方尖碑	Храмовый обелиск
+Small Obelisk	Obelisco pequeño	Obelisco pequeno	Petit obélisque	Mały obelisk	小さなオベリスク	작은 오벨리스크	小方尖碑	Малый обелиск
+Obsidian Obelisk	Obelisco de obsidiana	Obelisco de obsidiana	Obélisque d'obsidienne	Obsydianowy obelisk	黒曜石のオベリスク	흑요석 오벨리스크	黑曜石方尖碑	Обсидиановый обелиск
+Quarter Circle Columns	Columnas en cuarto de círculo	Colunas em quarto de círculo	Colonnes en quart de cercle	Kolumny w ćwierćokręgu	四分円の柱	사분원 기둥	四分之一圆柱廊	Колонны четвертью круга
+Dark Pillar	Pilar oscuro	Pilar escuro	Pilier sombre	Ciemny filar	暗色の柱	어두운 기둥	深色石柱	Тёмный столб
+Impressive Column	Columna imponente	Coluna imponente	Colonne imposante	Imponująca kolumna	壮麗な柱	웅장한 기둥	宏伟石柱	Величественная колонна
+Red Marble Column	Columna de mármol rojo	Coluna de mármore vermelho	Colonne en marbre rouge	Kolumna z czerwonego marmuru	赤大理石の柱	붉은 대리석 기둥	红色大理石柱	Колонна из красного мрамора
+Violet Marble Column	Columna de mármol violeta	Coluna de mármore violeta	Colonne en marbre violet	Kolumna z fioletowego marmuru	紫大理石の柱	보라 대리석 기둥	紫色大理石柱	Колонна из фиолетового мрамора
+Flame Column	Columna de fuego	Coluna de chamas	Colonne de flammes	Kolumna płomieni	炎の柱	불꽃 기둥	火焰柱	Огненная колонна
+Painted Pillar	Pilar pintado	Pilar pintado	Pilier peint	Malowany filar	彩色の角柱	채색 석주	彩绘石柱	Расписной столб
+Grey Stone Column	Columna de piedra gris	Coluna de pedra cinza	Colonne en pierre grise	Kolumna z szarego kamienia	灰色の石柱	회색 돌기둥	灰石柱	Колонна из серого камня
+Slender Marble Column	Columna de mármol esbelta	Coluna de mármore esbelta	Colonne en marbre élancée	Smukła kolumna marmurowa	細身の大理石の柱	가는 대리석 기둥	细大理石柱	Стройная мраморная колонна
+Mossy Column	Columna musgosa	Coluna musgosa	Colonne moussue	Omszała kolumna	苔むした柱	이끼 낀 기둥	苔藓柱	Замшелая колонна
+Lamp Column	Columna con lámpara	Coluna com lamparina	Colonne à lampe	Kolumna z lampą	ランプの柱	등불 기둥	灯柱	Колонна со светильником
+Egyptian Column Base	Basa de columna egipcia	Base de coluna egípcia	Base de colonne égyptienne	Baza egipskiej kolumny	エジプトの柱の台座	이집트 기둥 받침	埃及柱基	База египетской колонны
+Tetrapylon 1x1	Tetrapilón 1x1	Tetrapilão 1x1	Tétrapyle 1x1	Tetrapylon 1x1	テトラピュロン 1x1	테트라필론 1x1	四面门 1x1	Тетрапилон 1x1
+Victoria Imperium	Victoria Imperium	Victoria Imperium	Victoria Imperium	Victoria Imperium	ウィクトリア・インペリウム	빅토리아 임페리움	帝国胜利女神	Виктория Империя
+Colonnades	Columnatas	Colunatas	Colonnades	Kolumnady	列柱廊	열주랑	柱廊群	Колоннады
+Slender Colonnade	Columnata esbelta	Colunata esbelta	Colonnade élancée	Smukła kolumnada	細身の列柱廊	가는 열주랑	细柱廊	Стройная колоннада
+Broad Colonnade	Columnata ancha	Colunata larga	Large colonnade	Szeroka kolumnada	幅広の列柱廊	넓은 열주랑	宽柱廊	Широкая колоннада
+Wooden Colonnade	Columnata de madera	Colunata de madeira	Colonnade en bois	Drewniana kolumnada	木の列柱廊	나무 열주랑	木柱廊	Деревянная колоннада
+Colonnade V1	Columnata V1	Colunata V1	Colonnade V1	Kolumnada V1	列柱廊 V1	열주랑 V1	柱廊 V1	Колоннада V1
+Long Roofed Colonnade	Columnata techada larga	Colunata coberta longa	Longue colonnade couverte	Kolumnada, prosta, czerwona	屋根付きの長い列柱廊	지붕 있는 긴 열주랑	带顶长柱廊	Длинная крытая колоннада
+Corner Colonnade, Yellow Columns	Columnata de esquina, columnas amarillas	Colunata de canto, colunas amarelas	Colonnade d'angle, colonnes jaunes	Kolumnada narożna, żółte kolumny	角の列柱廊（黄色の柱）	모서리 열주랑 (노란 기둥)	转角柱廊（黄柱）	Угловая колоннада, жёлтые колонны
+Wide Roofed Colonnade	Columnata techada ancha	Colunata coberta larga	Large colonnade couverte	Kolumnada, krótka, czerwona	屋根付きの幅広い列柱廊	지붕 있는 넓은 열주랑	带顶宽柱廊	Широкая крытая колоннада
+Valeria Colonnade	Columnata de Valeria	Colunata de Valéria	Colonnade de Valeria	Kolumnada Valerii	ウァレリアの列柱廊	발레리아 열주랑	瓦莱里娅柱廊	Колоннада Валерии
+Atrium, rustic, rectangular	Atrio rústico rectangular	Átrio rústico retangular	Atrium rustique rectangulaire	Atrium, rustykalne, prostokątne	素朴な長方形のアトリウム	소박한 직사각형 아트리움	质朴矩形中庭	Атриум, деревенский, прямоугольный
+Atrium Red Rectangular	Atrio rojo rectangular	Átrio vermelho retangular	Atrium rouge rectangulaire	Atrium, czerwone, prostokątne	赤い長方形のアトリウム	붉은 직사각형 아트리움	红色矩形中庭	Красный прямоугольный атриум
+Decorated Colonnade Brown Roof	Columnata decorada, tejado marrón	Colunata decorada, telhado marrom	Colonnade décorée, toit brun	Zdobiona kolumnada, brązowy dach	装飾列柱廊（茶色の屋根）	장식 열주랑 (갈색 지붕)	装饰柱廊（棕色屋顶）	Украшенная колоннада, коричневая крыша
+Decorated Colonnade Red Roof	Columnata decorada, tejado rojo	Colunata decorada, telhado vermelho	Colonnade décorée, toit rouge	Zdobiona kolumnada, czerwony dach	装飾列柱廊（赤い屋根）	장식 열주랑 (붉은 지붕)	装饰柱廊（红色屋顶）	Украшенная колоннада, красная крыша
+Decorated Colonnade Golden Roof	Columnata decorada, tejado dorado	Colunata decorada, telhado dourado	Colonnade décorée, toit doré	Zdobiona kolumnada, złoty dach	装飾列柱廊（金色の屋根）	장식 열주랑 (금색 지붕)	装饰柱廊（金色屋顶）	Украшенная колоннада, золотая крыша
+Decorated Colonnade Brown Roof Corner	Esquina de columnata decorada, tejado marrón	Canto de colunata decorada, telhado marrom	Angle de colonnade décorée, toit brun	Zdobiona kolumnada, brązowy dach, narożnik	装飾列柱廊の角（茶色の屋根）	장식 열주랑 모서리 (갈색 지붕)	装饰柱廊转角（棕色屋顶）	Угол украшенной колоннады, коричневая крыша
+Decorated Colonnade Red Roof Corner	Esquina de columnata decorada, tejado rojo	Canto de colunata decorada, telhado vermelho	Angle de colonnade décorée, toit rouge	Zdobiona kolumnada, czerwony dach, narożnik	装飾列柱廊の角（赤い屋根）	장식 열주랑 모서리 (붉은 지붕)	装饰柱廊转角（红色屋顶）	Угол украшенной колоннады, красная крыша
+Colonnade, Yellow Columns	Columnata, columnas amarillas	Colunata, colunas amarelas	Colonnade, colonnes jaunes	Kolumnada, żółte kolumny	列柱廊（黄色の柱）	열주랑 (노란 기둥)	柱廊（黄柱）	Колоннада, жёлтые колонны
+Slanted-Roof Colonnade, Yellow Columns	Columnata de tejado inclinado, columnas amarillas	Colunata de telhado inclinado, colunas amarelas	Colonnade à toit incliné, colonnes jaunes	Kolumnada ze skośnym dachem, żółte kolumny	傾斜屋根の列柱廊（黄色の柱）	경사 지붕 열주랑 (노란 기둥)	斜顶柱廊（黄柱）	Колоннада со скатной крышей, жёлтые колонны
+Curved colonnade	Columnata curva	Colunata curva	Colonnade courbe	Łukowa kolumnada	湾曲した列柱廊	곡선 열주랑	弧形柱廊	Изогнутая колоннада
+Quarter Circle Columns	Columnas en cuarto de círculo	Colunas em quarto de círculo	Colonnes en quart de cercle	Kolumny w ćwierćokręgu	四分円の柱	사분원 기둥	四分之一圆柱廊	Колонны четвертью круга
+Colonnade Aleatorium	Columnata del aleatorium	Colunata do aleatorium	Colonnade de l'aleatorium	Kolumnada Aleatorium	アレアトリウムの列柱廊	알레아토리움 열주랑	赌场柱廊	Колоннада алеаториума
+Sanctuary Colonnade	Columnata del santuario	Colunata do santuário	Colonnade du sanctuaire	Kolumnada sanktuarium	聖域の列柱廊	성소 열주랑	圣所柱廊	Колоннада святилища
+Marble-topped Yellow Colonnade	Columnata amarilla con remate de mármol	Colunata amarela com topo de mármore	Colonnade jaune à couronnement de marbre	Żółta kolumnada z marmurowym zwieńczeniem	大理石の頂部の黄色い列柱廊	대리석 상단 노란 열주랑	大理石顶黄柱廊	Жёлтая колоннада с мраморным верхом
+Marble-topped Yellow Colonnade Corner	Esquina de columnata amarilla con remate de mármol	Canto de colunata amarela com topo de mármore	Angle de colonnade jaune à couronnement de marbre	Narożnik żółtej kolumnady z marmurowym zwieńczeniem	大理石の頂部の黄色い列柱廊の角	대리석 상단 노란 열주랑 모서리	大理石顶黄柱廊转角	Угол жёлтой колоннады с мраморным верхом
+Colonnade Albion Long	Columnata de Albion larga	Colunata de Albion longa	Colonnade d'Albion longue	Kolumnada Albionu, długa	アルビオンの列柱廊（長）	알비온 열주랑 (긴)	阿尔比恩柱廊（长）	Длинная колоннада Альбиона
+Colonnade Albion Short	Columnata de Albion corta	Colunata de Albion curta	Colonnade d'Albion courte	Kolumnada Albionu, krótka	アルビオンの列柱廊（短）	알비온 열주랑 (짧은)	阿尔比恩柱廊（短）	Короткая колоннада Альбиона
+Large Colonnade	Columnata grande	Colunata grande	Grande colonnade	Duża kolumnada	大きな列柱廊	큰 열주랑	大柱廊	Большая колоннада
+Large Colonnade (Short)	Columnata grande (Corto)	Colunata grande (Curto)	Grande colonnade (Court)	Duża kolumnada (Krótki)	大きな列柱廊（短）	큰 열주랑 (짧은)	大柱廊（短）	Большая колоннада (Короткий)
+Large Open Colonnade	Columnata abierta grande	Colunata aberta grande	Grande colonnade ouverte	Duża otwarta kolumnada	大きな開放列柱廊	큰 개방형 열주랑	大型开放柱廊	Большая открытая колоннада
+Large Portico	Pórtico grande	Pórtico grande	Grand portique	Duży portyk	大きな柱廊玄関	큰 주랑 현관	大门廊	Большой портик
+Large Portico with Colonnade	Pórtico grande con columnata	Pórtico grande com colunata	Grand portique à colonnade	Duży portyk z kolumnadą	列柱付きの大きな柱廊玄関	열주 있는 큰 주랑 현관	带柱廊的大门廊	Большой портик с колоннадой
+Large Passageway	Pasaje grande	Passagem grande	Grand passage	Duże przejście	大きな通路	큰 통로	大通道	Большой проход
+Large Tower	Torre grande	Torre grande	Grande tour	Duża wieża	大きな塔	큰 탑	大塔	Большая башня
+Large Exedra	Exedra grande	Êxedra grande	Grande exèdre	Duża eksedra	大きなエクセドラ	큰 엑세드라	大半圆厅	Большая экседра
+Nymphaeum	Ninfeo	Ninfeu	Nymphée	Nimfeum	ニンファエウム	님파이움	宁芙神殿	Нимфей
+Small Colonnade	Columnata pequeña	Colunata pequena	Petite colonnade	Mała kolumnada	小さな列柱廊	작은 열주랑	小柱廊	Малая колоннада
+Small Colonnade (Short)	Columnata pequeña (Corto)	Colunata pequena (Curto)	Petite colonnade (Court)	Mała kolumnada (Krótki)	小さな列柱廊（短）	작은 열주랑 (짧은)	小柱廊（短）	Малая колоннада (Короткий)
+Small Tower	Torre pequeña	Torre pequena	Petite tour	Mała wieża	小さな塔	작은 탑	小塔	Малая башня
+Temple Archway	Arco del templo	Arco do templo	Arche du temple	Świątynna brama łukowa	神殿のアーチ	신전 아치	神庙拱门	Арка храма
+Gates	Puertas	Portões	Portes	Bramy	門	문들	大门	Ворота
+Arc de Triomphe	Arco de triunfo	Arco do triunfo	Arc de triomphe	Łuk triumfalny	凱旋門	개선문	凯旋门	Триумфальная арка
+Memorial arch	Arco conmemorativo	Arco memorial	Arc commémoratif	Łuk pamiątkowy	記念アーチ	기념 아치	纪念拱门	Памятная арка
+Valeria Arch	Arco de Valeria	Arco de Valéria	Arche de Valeria	Łuk Valerii	ウァレリアのアーチ	발레리아 아치	瓦莱里娅拱门	Арка Валерии
+Opulent Arch	Arco opulento	Arco opulento	Arche opulente	Bogaty łuk	豪華なアーチ	호화로운 아치	华丽拱门	Роскошная арка
+Large Archway	Arco grande	Arco grande	Grande arche	Duży łuk	大きなアーチ	큰 아치	大拱门	Большая арка
+Medium Archway	Arco mediano	Arco médio	Arche moyenne	Średni łuk	中くらいのアーチ	중간 아치	中拱门	Средняя арка
+Small Archway	Arco pequeño	Arco pequeno	Petite arche	Mały łuk	小さなアーチ	작은 아치	小拱门	Малая арка
+Residential Arch	Arco residencial	Arco residencial	Arche résidentielle	Łuk mieszkalny	住宅のアーチ	주거 아치	住宅拱门	Жилая арка
+Gate	Puerta	Portão	Porte	Brama	門	문	大门	Ворота
+Double Gate	Puerta doble	Portão duplo	Double porte	Podwójna brama	二重門	이중 문	双门	Двойные ворота
+Triple Gate	Puerta triple	Portão triplo	Triple porte	Potrójna brama	三重門	삼중 문	三重门	Тройные ворота
+Heron's Arch	Arco de Herón	Arco de Heron	Arc de Héron	Łuk Herona	ヘロンのアーチ	헤론의 아치	希罗拱门	Арка Герона
+Mudbrick Gate	Puerta de adobe	Portão de adobe	Porte en brique crue	Brama z cegły mułowej	日干し煉瓦の門	진흙 벽돌 문	泥砖门	Саманные ворота
+Villa Gate	Puerta de la villa	Portão da vila	Porte de la villa	Brama willi	邸宅の門	빌라 문	别墅大门	Ворота виллы
+Villa Gate V2	Puerta de la villa V2	Portão da vila V2	Porte de la villa V2	Brama willi V2	邸宅の門 V2	빌라 문 V2	别墅大门 V2	Ворота виллы V2
+Sacred Arch of Anubis	Arco sagrado de Anubis	Arco sagrado de Anúbis	Arche sacrée d'Anubis	Święta brama Anubisa	アヌビスの聖なるアーチ	아누비스의 신성한 아치	阿努比斯圣拱	Священная арка Анубиса
+Doors & Entrances	Puertas y entradas	Portas e entradas	Portes et entrées	Drzwi i wejścia	扉と入口	문과 입구	门与入口	Двери и входы
+Residential Connector Gate	Puerta de conexión residencial	Portão de conexão residencial	Porte de liaison résidentielle	Mur budynku mieszkalnego	住宅の連結門	주거 연결 문	住宅连接门	Соединительные ворота жилого квартала
+Banners	Estandartes	Estandartes	Bannières	Sztandary	旗	깃발들	旗帜群	Знамёна
+Small banner	Estandarte pequeño	Estandarte pequeno	Petite bannière	Mały sztandar	小さな旗	작은 깃발	小旗帜	Малое знамя
+Banner (Calidus)	Estandarte (Calidus)	Estandarte (Calidus)	Bannière (Calidus)	Sztandar (Calidus)	旗（カリドゥス）	깃발 (칼리두스)	旗帜（卡利杜斯）	Знамя (Калид)
+Player logo banner	Estandarte con logotipo del jugador	Estandarte com logotipo do jogador	Bannière au logo du joueur	Sztandar z logo gracza	プレイヤーのロゴの旗	플레이어 로고 깃발	玩家徽标旗帜	Знамя с эмблемой игрока
+Banner (Latium)	Estandarte (Latium)	Estandarte (Lácio)	Bannière (Latium)	Sztandar (Latium)	旗（ラティウム）	깃발 (라티움)	旗帜（拉丁姆）	Знамя (Лаций)
+Battle standard	Estandarte de batalla	Estandarte de batalha	Étendard de bataille	Sztandar bojowy	軍旗	전투 깃발	战旗	Боевой штандарт
+Calidus Flag	Bandera de Calidus	Bandeira de Calidus	Drapeau de Calidus	Flaga Calidusa	カリドゥスの旗	칼리두스 깃발	卡利杜斯旗帜	Флаг Калида
+Ceaso flag	Bandera de Caeso	Bandeira de Caeso	Drapeau de Caeso	Flaga Caeso	カエソの旗	카이소 깃발	凯索旗帜	Флаг Цезона
+Flag (Concordia)	Bandera (Concordia)	Bandeira (Concórdia)	Drapeau (Concorde)	Flaga (Concordia)	旗（コンコルディア）	깃발 (콘코르디아)	旗帜（康考迪娅）	Флаг (Конкордия)
+Flag (Diana)	Bandera (Diana)	Bandeira (Diana)	Drapeau (Diane)	Flaga (Diana)	旗（ディアナ）	깃발 (디아나)	旗帜（狄安娜）	Флаг (Диана)
+Player logo flag	Bandera con logotipo del jugador	Bandeira com logotipo do jogador	Drapeau au logo du joueur	Flaga z logo gracza	プレイヤーのロゴの旗	플레이어 로고 깃발	玩家徽标旗	Флаг с эмблемой игрока
+Flagpole	Asta	Mastro	Mât	Maszt flagowy	旗竿	깃대	旗杆	Флагшток
+Procurator's banner	Estandarte del procurador	Estandarte do procurador	Bannière du procurateur	Sztandar prokuratora	行政長官の旗	행정관의 깃발	行政长官旗帜	Знамя прокуратора
+Roman Standard (Red-Green)	Estandarte romano (Rojo-verde)	Estandarte romano (Vermelho-verde)	Enseigne romaine (Rouge-vert)	Rzymski sztandar (czerwono-zielony)	ローマの軍旗（赤緑）	로마 군기 (빨강·초록)	罗马军旗（红绿）	Римское знамя (Красно-зелёный)
+Tarragon flag	Bandera de Tarragon	Bandeira de Tarragon	Drapeau de Tarragon	Flaga Tarragon	タラゴンの旗	타라곤 깃발	龙蒿旗帜	Флаг Эстрагона
+Egyptian Banners	Estandartes egipcios	Estandartes egípcios	Bannières égyptiennes	Egipskie sztandary	エジプトの旗	이집트 깃발	埃及旗帜	Египетские знамёна
+Festive Decoration Pole	Poste de decoración festiva	Poste de decoração festiva	Mât de décoration festive	Świąteczny maszt dekoracyjny	祝祭の飾り柱	축제 장식 기둥	节庆装饰杆	Праздничный декоративный столб
+Flag Pedestal	Pedestal de bandera	Pedestal de bandeira	Socle de drapeau	Cokół flagi	旗の台座	깃발 받침대	旗座	Постамент флага
+Eagle Flagpole	Asta con águila	Mastro com águia	Mât à l'aigle	Maszt flagowy z orłem	鷲の旗竿	독수리 깃대	鹰旗杆	Флагшток с орлом
+Ornamental Flag	Bandera ornamental	Bandeira ornamental	Drapeau ornemental	Ozdobna flaga	装飾旗	장식 깃발	装饰旗	Декоративный флаг
+Tavern Flag	Bandera de taberna	Bandeira de taverna	Drapeau de taverne	Flaga karczmy	酒場の旗	선술집 깃발	酒馆旗帜	Флаг таверны
+Religion Parade Flag	Bandera de desfile religioso	Bandeira de desfile religioso	Drapeau de défilé religieux	Flaga procesji religijnej	宗教パレードの旗	종교 행진 깃발	宗教游行旗	Флаг религиозного шествия
+Window Parade Banner	Estandarte de desfile para ventana	Estandarte de desfile de janela	Bannière de défilé pour fenêtre	Paradny sztandar okienny	窓のパレード旗	창문 행진 깃발	窗口游行旗帜	Оконное парадное знамя
+Fountains	Fuentes	Fontes	Fontaines	Fontanny	噴水	분수	喷泉	Фонтаны
+Pool of Virtue	Estanque de la virtud	Piscina da virtude	Bassin de la vertu	Basen cnoty	美徳の池	미덕의 연못	美德之池	Бассейн добродетели
+Basin of Virtue	Estanque de la virtud	Bacia da virtude	Bassin de la vertu	Basen cnoty	美徳の泉	미덕의 수반	美德之池	Бассейн добродетели
+Small fire hydrant	Boca de riego pequeña	Hidrante pequeno	Petite borne à eau	Mała studnia gaśnicza	小さな消火栓	작은 소화전	小消防栓	Малый пожарный гидрант
+Neptune Fountain	Fuente de Neptuno	Fonte de Netuno	Fontaine de Neptune	Fontanna Neptuna	ネプトゥヌスの噴水	넵투누스 분수	尼普顿喷泉	Фонтан Нептуна
+Shell-shaped fountain	Fuente en forma de concha	Fonte em forma de concha	Fontaine en forme de coquillage	Fontanna w kształcie muszli	貝殻形の噴水	조개 모양 분수	贝壳喷泉	Фонтан в форме раковины
+Statue Fountain	Fuente con estatua	Fonte com estátua	Fontaine à statue	Posąg z fontanną	像の噴水	조각상 분수	雕像喷泉	Фонтан со статуей
+Endless Fountain	Fuente infinita	Fonte infinita	Fontaine éternelle	Niekończąca się fontanna	尽きぬ泉	끝없는 분수	无尽喷泉	Вечный фонтан
+Magnificent fountain	Fuente magnífica	Fonte magnífica	Fontaine magnifique	Okazała fontanna	壮麗な噴水	웅장한 분수	华丽喷泉	Великолепный фонтан
+Valeria Fountain	Fuente de Valeria	Fonte de Valéria	Fontaine de Valeria	Fontanna Valerii	ウァレリアの噴水	발레리아 분수	瓦莱里娅喷泉	Фонтан Валерии
+Waterhole	Abrevadero natural	Poço d'água	Point d'eau	Wodopój	水場	물웅덩이	水坑	Водопой
+Small Well	Pozo pequeño	Poço pequeno	Petit puits	Mała studnia	小さな井戸	작은 우물	小井	Малый колодец
+Tables	Mesas	Mesas	Tables	Stoły	テーブル	탁자	桌子	Столы
+Siesta benches	Bancos de siesta	Bancos de sesta	Bancs de sieste	Ławki do sjesty	昼寝のベンチ	낮잠 벤치	午休长凳	Скамьи для сиесты
+Town-Crier	Pregonero	Pregoeiro	Crieur public	Herold miejski	町の触れ役	포고인	传令员	Глашатай
+Barbecue Area	Zona de barbacoa	Área de churrasco	Coin barbecue	Miejsce na grilla	バーベキュー場	바비큐 구역	烧烤区	Место для барбекю
+Banquet Tables	Mesas de banquete	Mesas de banquete	Tables de banquet	Stoły biesiadne	宴会のテーブル	연회 테이블	宴会桌	Пиршественные столы
+Wooden Bench	Banco de madera	Banco de madeira	Banc en bois	Drewniana ławka	木のベンチ	나무 벤치	木长凳	Деревянная скамья
+Marble Bench	Banco de mármol	Banco de mármore	Banc en marbre	Marmurowa ławka	大理石のベンチ	대리석 벤치	大理石长凳	Мраморная скамья
+Log Bench	Banco de troncos	Banco de troncos	Banc en rondins	Ławka z pnia	丸太のベンチ	통나무 벤치	原木长凳	Скамья из брёвен
+Banquet	Banquete	Banquete	Banquet	Biesiada	宴会	연회	宴会	Пир
+Storage tables	Mesas de almacenaje	Mesas de armazenamento	Tables de stockage	Stoły magazynowe	保管用テーブル	저장 탁자	储物桌	Складские столы
+Flat Gaming Table	Mesa de juego plana	Mesa de jogo plana	Table de jeu plate	Płaski stół do gry	平らなゲームテーブル	평평한 게임 탁자	平面游戏桌	Плоский игровой стол
+Lounger	Tumbona	Espreguiçadeira	Chaise longue	Leżanka	寝椅子	안락의자	躺椅	Шезлонг
+Blue Sofa	Sofá azul	Sofá azul	Canapé bleu	Niebieska sofa	青いソファ	파란 소파	蓝色沙发	Синий диван
+Stool	Taburete	Banquinho	Tabouret	Stołek	腰掛け	의자	凳子	Табурет
+Shelf	Estante	Prateleira	Étagère	Półka	棚	선반	架子	Полка
+Table with tablecloth	Mesa con mantel	Mesa com toalha	Table avec nappe	Stół z obrusem	テーブルクロスのテーブル	식탁보 덮은 탁자	铺桌布的桌子	Стол со скатертью
+Dark Table	Mesa oscura	Mesa escura	Table sombre	Ciemny stół	暗色のテーブル	어두운 탁자	深色桌子	Тёмный стол
+Workbench	Banco de trabajo	Bancada	Établi	Stół warsztatowy	作業台	작업대	工作台	Верстак
+Small table	Mesa pequeña	Mesa pequena	Petite table	Mały stół	小さなテーブル	작은 탁자	小桌	Малый стол
+Market Stall Table	Mesa de puesto de mercado	Mesa de barraca de feira	Table d'étal de marché	Stół straganu	露店のテーブル	가판대 탁자	摊位桌	Стол рыночного прилавка
+Worktable	Mesa de trabajo	Mesa de trabalho	Table de travail	Stół roboczy	作業机	작업 탁자	工作桌	Рабочий стол
+Stone Offering Table	Mesa de ofrendas de piedra	Mesa de oferendas de pedra	Table d'offrandes en pierre	Kamienny stół ofiarny	石の供物台	돌 제물 탁자	石供桌	Каменный жертвенный стол
+Plates & Food	Platos y comida	Pratos e comida	Assiettes et nourriture	Talerze i jedzenie	皿と料理	접시와 음식	餐盘与食物	Тарелки и еда
+Couches & Stools	Divanes y taburetes	Sofás e banquinhos	Divans et tabourets	Leżanki i stołki	長椅子と腰掛け	소파와 의자	躺椅与凳子	Кушетки и табуреты
+Egyptian Tables	Mesas egipcias	Mesas egípcias	Tables égyptiennes	Egipskie stoły	エジプトのテーブル	이집트 탁자	埃及桌子	Египетские столы
+Work Bench	Banco de trabajo	Bancada	Établi	Stół warsztatowy	作業台	작업대	工作台	Верстак
+Valeria Bench	Banco de Valeria	Banco de Valéria	Banc de Valeria	Ławka Valerii	ウァレリアのベンチ	발레리아 벤치	瓦莱里娅长凳	Скамья Валерии
+Large Table with Sails	Mesa grande con velas	Mesa grande com velas	Grande table avec voiles	Duży stół z płótnem żaglowym	帆付きの大きなテーブル	돛 달린 큰 탁자	带帆布的大桌	Большой стол с парусами
+Lounger on Stand	Tumbona sobre soporte	Espreguiçadeira sobre suporte	Chaise longue sur support	Leżanka na podwyższeniu	台の上の寝椅子	받침대 위 안락의자	支架上的躺椅	Шезлонг на подставке
+Simple Table	Mesa sencilla	Mesa simples	Table simple	Prosty stół	簡素なテーブル	간단한 탁자	简易桌	Простой стол
+Long Table	Mesa larga	Mesa longa	Longue table	Długi stół	長テーブル	긴 탁자	长桌	Длинный стол
+Wooden Table	Mesa de madera	Mesa de madeira	Table en bois	Drewniany stół	木のテーブル	나무 탁자	木桌	Деревянный стол
+Workshop	Taller	Oficina	Atelier	Warsztat	工房	작업장	工坊	Мастерская
+Spinning Wheel	Rueca	Roca de fiar	Rouet	Kołowrotek	糸車	물레	纺车	Прялка
+Tallow Melting Furnace	Horno de fundir sebo	Forno de derreter sebo	Four à fondre le suif	Piec do wytapiania łoju	獣脂溶解炉	수지 용해로	熔脂炉	Печь для топки сала
+Melting Furnace	Horno de fundición	Forno de fundição	Four de fusion	Piec do wytapiania	溶解炉	용해로	熔炉	Плавильная печь
+Stonemason's Table	Mesa del cantero	Mesa do pedreiro	Table du tailleur de pierre	Stół kamieniarza	石工の作業台	석공의 작업대	石匠工作台	Стол каменотёса
+Oven	Horno	Forno	Four	Piec	かまど	화덕	烤炉	Печь
+Kiln	Horno de alfarero	Forno de olaria	Four de potier	Piec do wypalania	窯	가마	窑	Обжиговая печь
+Paint Mixer Pots	Ollas de mezcla de pintura	Potes de mistura de tinta	Pots de mélange de peinture	Garnki do mieszania farb	絵の具の調合壺	물감 혼합 항아리	调色罐	Горшки для смешивания красок
+Tool Rack	Estante de herramientas	Suporte de ferramentas	Râtelier à outils	Stojak na narzędzia	道具掛け	도구 거치대	工具架	Стойка для инструментов
+Fur Stand	Puesto de pieles	Barraca de peles	Étal de fourrures	Stragan z futrami	毛皮の露店	모피 가판대	毛皮摊	Прилавок с мехами
+Leather Stand	Puesto de cuero	Barraca de couro	Étal de cuir	Stragan ze skórami	革の露店	가죽 가판대	皮革摊	Прилавок с кожей
+Anvil	Yunque	Bigorna	Enclume	Kowadło	金床	모루	铁砧	Наковальня
+Loom	Telar	Tear	Métier à tisser	Krosno	織機	베틀	织布机	Ткацкий станок
+Wooden Sawhorse	Caballete de madera	Cavalete de madeira	Chevalet en bois	Drewniany kozioł do piłowania	木の木挽き台	나무 톱질 받침대	木锯架	Деревянные козлы
+Shipbuilding scaffolding	Andamio de construcción naval	Andaime de construção naval	Échafaudage de construction navale	Rusztowanie stoczniowe	造船の足場	조선 비계	造船脚手架	Корабельные стапели
+Wooden Trestle	Caballete de madera	Cavalete de madeira	Tréteau en bois	Drewniany kozioł	木の架台	나무 가대	木支架	Деревянная эстакада
+Sawhorse	Caballete	Cavalete	Chevalet de sciage	Kozioł do piłowania	木挽き台	톱질 받침대	锯木架	Козлы для пилки
+Workbench	Banco de trabajo	Bancada	Établi	Stół warsztatowy	作業台	작업대	工作台	Верстак
+Smelting Furnace	Horno de fundición	Forno de fundição	Four de fonte	Piec do wytapiania	精錬炉	제련로	冶炼炉	Плавильная печь
+Clay Oven	Horno de barro	Forno de barro	Four en argile	Gliniany piec	粘土のかまど	점토 화덕	黏土炉	Глиняная печь
+Papyrus Press	Prensa de papiro	Prensa de papiro	Presse à papyrus	Prasa do papirusu	パピルスの圧搾機	파피루스 압착기	纸莎草压制机	Пресс для папируса
+Goods	Mercancías	Mercadorias	Marchandises	Towary	品物	물품	货物	Товары
+Food & Produce	Alimentos y productos	Alimentos e produtos	Nourriture et produits	Żywność i płody	食料と産物	식량과 농산물	食物与农产品	Еда и продукты
+Vegetable Baskets	Cestas de verduras	Cestos de verduras	Paniers de légumes	Kosze z warzywami	野菜かご	채소 바구니	蔬菜篮	Корзины с овощами
+Vegetable Displays	Expositores de verduras	Expositores de verduras	Étalages de légumes	Wystawa warzyw	野菜の陳列台	채소 진열대	蔬菜展示台	Прилавки с овощами
+Fruit Heap	Montón de fruta	Monte de frutas	Tas de fruits	Stos owoców	果物の山	과일 더미	水果堆	Куча фруктов
+Hippo Meat	Carne de hipopótamo	Carne de hipopótamo	Viande d'hippopotame	Mięso hipopotama	カバの肉	하마 고기	河马肉	Мясо гиппопотама
+Sturgeon	Esturión	Esturjão	Esturgeon	Jesiotr	チョウザメ	철갑상어	鲟鱼	Осётр
+Mackerel basket	Cesta de caballas	Cesto de cavalas	Panier de maquereaux	Kosz makreli	サバのかご	고등어 바구니	鲭鱼篮	Корзина скумбрии
+Spilled Grain	Grano derramado	Grãos derramados	Grain renversé	Rozsypane ziarno	こぼれた穀物	흩어진 곡식	散落的谷物	Рассыпанное зерно
+Wheat, Hay & Sesame	Trigo, heno y sésamo	Trigo, feno e gergelim	Blé, foin et sésame	Pszenica, siano i sezam	小麦・干し草・ゴマ	밀, 건초, 참깨	小麦、干草与芝麻	Пшеница, сено и кунжут
+Sacks & Baskets	Sacos y cestas	Sacos e cestos	Sacs et paniers	Worki i kosze	袋とかご	자루와 바구니	麻袋与篮子	Мешки и корзины
+Sacks	Sacos	Sacos	Sacs	Worki	袋	자루	麻袋	Мешки
+Baskets	Cestas	Cestos	Paniers	Kosze	かご	바구니	篮子	Корзины
+Wool Baskets	Cestas de lana	Cestos de lã	Paniers de laine	Kosze z wełną	羊毛かご	양모 바구니	羊毛篮	Корзины с шерстью
+Scroll basket	Cesta de pergaminos	Cesto de pergaminhos	Panier à rouleaux	Kosz na zwoje	巻物かご	두루마리 바구니	卷轴篮	Корзина со свитками
+Birdcages	Jaulas de pájaros	Gaiolas de pássaros	Cages à oiseaux	Klatki dla ptaków	鳥かご	새장	鸟笼	Птичьи клетки
+Textiles & Rope	Textiles y cuerdas	Têxteis e cordas	Textiles et cordes	Tekstylia i liny	織物と綱	직물과 밧줄	纺织品与绳索	Ткани и верёвки
+Fabric Boxes	Cajas de tela	Caixas de tecido	Caisses de tissu	Skrzynie z tkaninami	布の箱	옷감 상자	布箱	Ящики с тканью
+Fabric Piles	Montones de tela	Pilhas de tecido	Piles de tissu	Sterty tkanin	積まれた布	쌓인 옷감	布堆	Груды ткани
+Cloth Rolls	Rollos de tela	Rolos de tecido	Rouleaux de tissu	Bele tkaniny	布の反物	옷감 두루마리	布卷	Рулоны ткани
+Clothesline	Tendedero	Varal	Corde à linge	Sznur z praniem	物干し	빨랫줄	晾衣绳	Бельевая верёвка
+Cloth stand	Puesto de telas	Barraca de tecidos	Étal de tissus	Stojak na tkaniny	布の露店	옷감 가판대	布摊	Прилавок с тканями
+Hanging Cloth	Tela colgante	Tecido pendurado	Tissu suspendu	Wiszące tkaniny	吊るした布	걸린 천	悬挂布	Висящая ткань
+Cushions	Cojines	Almofadas	Coussins	Poduszki	クッション	쿠션	靠垫	Подушки
+Egyptian Carpets	Alfombras egipcias	Tapetes egípcios	Tapis égyptiens	Egipskie dywany	エジプトの絨毯	이집트 양탄자	埃及地毯	Египетские ковры
+Sails	Velas	Velas	Voiles	Żagle	帆	돛	帆布	Паруса
+Ropes	Cuerdas	Cordas	Cordes	Liny	ロープ	밧줄	绳索	Верёвки
+Building Materials	Materiales de construcción	Materiais de construção	Matériaux de construction	Materiały budowlane	建築資材	건축 자재	建筑材料	Стройматериалы
+Tile & Brick Piles	Montones de tejas y ladrillos	Pilhas de telhas e tijolos	Piles de tuiles et de briques	Stosy dachówek i cegieł	瓦と煉瓦の山	기와와 벽돌 더미	瓦砖堆	Груды черепицы и кирпича
+Brick Shelves	Estantes de ladrillo	Prateleiras de tijolo	Étagères en brique	Regały z cegłami	煉瓦の棚	벽돌 선반	砖架	Кирпичные полки
+Brick Stacks	Pilas de ladrillos	Pilhas de tijolos	Piles de briques	Stosy cegieł	積まれた煉瓦	쌓인 벽돌	砖堆	Штабели кирпича
+Marble Blocks	Bloques de mármol	Blocos de mármore	Blocs de marbre	Marmurowe bloki	大理石のブロック	대리석 블록	大理石块	Мраморные блоки
+Limestone	Caliza	Calcário	Calcaire	Wapień	石灰岩	석회암	石灰岩	Известняк
+Stone Pile	Montón de piedras	Monte de pedras	Tas de pierres	Stos kamieni	石の山	돌 더미	石堆	Груда камней
+Clay & Mud	Arcilla y barro	Argila e lama	Argile et boue	Glina i błoto	粘土と泥	점토와 진흙	黏土与泥地	Глина и грязь
+Beam Stacks	Pilas de vigas	Pilhas de vigas	Piles de poutres	Stosy belek	積まれた梁材	쌓인 들보	梁木堆	Штабели балок
+Board Stacks	Pilas de tablones	Pilhas de tábuas	Piles de planches	Stosy desek	積まれた板材	쌓인 판자	木板堆	Штабели досок
+Log Piles	Pilas de troncos	Pilhas de troncos	Piles de rondins	Stosy bali	積まれた丸太	쌓인 통나무	原木堆	Штабели брёвен
+Reed Bundles	Haces de juncos	Feixes de juncos	Bottes de roseaux	Wiązki trzciny	葦の束	갈대 다발	芦苇捆	Вязанки тростника
+Wooden Sticks	Palos de madera	Varas de madeira	Bâtons en bois	Drewniane patyki	木の棒	나무 막대	木棍	Деревянные палки
+Wooden Planks	Tablones de madera	Tábuas de madeira	Planches en bois	Drewniane deski	木の板	나무 판자	木板	Деревянные доски
+Metals & Ore	Metales y mineral	Metais e minério	Métaux et minerai	Metale i ruda	金属と鉱石	금속과 광석	金属与矿石	Металлы и руда
+Coal	Carbón	Carvão	Charbon	Węgiel	石炭	석탄	煤	Уголь
+Metal Bars	Lingotes de metal	Barras de metal	Barres de métal	Sztaby metalu	金属の延べ棒	금속 막대	金属锭	Металлические слитки
+Copper Ore Heap	Montón de mineral de cobre	Monte de minério de cobre	Tas de minerai de cuivre	Stos rudy miedzi	銅鉱石の山	구리 광석 더미	铜矿石堆	Куча медной руды
+Tin Ore Heap	Montón de mineral de estaño	Monte de minério de estanho	Tas de minerai d'étain	Hałda rudy cyny	錫鉱石の山	주석 광석 더미	锡矿石堆	Куча оловянной руды
+Merchandise & Furnishings	Mercancía y mobiliario	Mercadorias e mobília	Marchandises et mobilier	Towary i wyposażenie	商品と調度品	상품과 가구	商品与家具	Товары и обстановка
+Merchandise	Mercancía	Mercadoria	Marchandise	Towary	商品	상품	商品	Товар
+Mosaic Pieces	Piezas de mosaico	Peças de mosaico	Pièces de mosaïque	Kawałki mozaiki	モザイクの破片	모자이크 조각	马赛克碎片	Кусочки мозаики
+Idols	Ídolos	Ídolos	Idoles	Bożki	偶像	우상	神像	Идолы
+Wheel stack	Pila de ruedas	Pilha de rodas	Pile de roues	Stos kół	積まれた車輪	쌓인 바퀴	车轮堆	Штабель колёс
+Scroll Shelves	Estantes de pergaminos	Estantes de pergaminhos	Étagères à rouleaux	Półki na zwoje	巻物の棚	두루마리 선반	卷轴架	Полки со свитками
+Cupboards & Shelves	Armarios y estantes	Armários e estantes	Armoires et étagères	Szafy i regały	戸棚と棚	찬장과 선반	橱柜与架子	Шкафы и полки
+Plant pot shelf	Estante de macetas	Estante de vasos	Étagère à pots	Regał na doniczki	鉢植えの棚	화분 선반	花盆架	Полка с горшками
+Egyptian Vases	Jarrones egipcios	Vasos egípcios	Vases égyptiens	Egipskie wazy	エジプトの壺	이집트 꽃병	埃及花瓶	Египетские вазы
+Clay Pots	Vasijas de barro	Potes de barro	Pots en argile	Gliniane garnki	粘土の壺	점토 항아리	陶罐	Глиняные горшки
+Shisha	Shisha	Narguilé	Chicha	Fajka wodna	水たばこ	물담배	水烟	Кальян
+Hanging Sign	Letrero colgante	Placa pendurada	Enseigne suspendue	Wiszący szyld	吊り看板	걸린 간판	悬挂招牌	Подвесная вывеска
+Trellis	Espaldera	Treliça	Treillage	Krata na pnącza	トレリス	격자 울타리	格架	Шпалера
+Miscellaneous	Varios	Diversos	Divers	Różne	その他	기타	其他	Разное
+Stage Director	Director de escena	Diretor de cena	Metteur en scène	Reżyser	舞台監督	무대 감독	舞台导演	Режиссёр
+Picnic on the beach	Pícnic en la playa	Piquenique na praia	Pique-nique sur la plage	Piknik na plaży	浜辺のピクニック	해변 소풍	海滩野餐	Пикник на пляже
+Manx bell	Campana de Manx	Sino de Manx	Cloche de Manx	Dzwon Manx	マンクスの鐘	맹크스 종	曼克斯钟	Мэнский колокол
+Ship cascade	Cascada de barcos	Cascata de navios	Cascade de navires	Kaskada ze statkiem	船の滝	배 폭포	船瀑	Каскад кораблей
+Bard Stage	Escenario de bardo	Palco de bardo	Scène de barde	Scena bardów	吟遊詩人の舞台	음유시인 무대	吟游诗人舞台	Сцена барда
+Hospital stretcher	Camilla de hospital	Maca de hospital	Civière d'hôpital	Nosze szpitalne	病院の担架	병원 들것	医院担架	Больничные носилки
+Interpreter's workstation	Puesto del intérprete	Posto do intérprete	Poste de l'interprète	Stanowisko tłumacza	通訳の作業台	통역사의 작업대	译员工作台	Рабочее место толмача
+Water Trough	Abrevadero	Bebedouro	Abreuvoir	Koryto z wodą	水飲み桶	물통	饮水槽	Поилка
+Log Gate	Puerta de troncos	Portão de troncos	Porte en rondins	Brama z bali	丸太の門	통나무 문	原木门	Бревенчатые ворота
+Garbage Pile	Montón de basura	Pilha de lixo	Tas d'ordures	Sterta śmieci	ゴミの山	쓰레기 더미	垃圾堆	Куча мусора
+Board Game Pieces	Fichas de juego de mesa	Peças de jogo de tabuleiro	Pions de jeu de société	Pionki do gry planszowej	ボードゲームの駒	보드게임 말	棋子	Фишки настольной игры
+Boxes	Cajas	Caixas	Caisses	Skrzynie	箱	상자들	箱子堆	Ящики
+Open Box	Caja abierta	Caixa aberta	Caisse ouverte	Otwarta skrzynia	開いた箱	열린 상자	打开的箱子	Открытый ящик
+Box	Caja	Caixa	Caisse	Skrzynia	箱	상자	箱子	Ящик
+Stack of Boxes	Pila de cajas	Pilha de caixas	Pile de caisses	Stos skrzyń	箱の山	상자 더미	箱子堆	Штабель ящиков
+Small Stack of Boxes	Pila pequeña de cajas	Pilha pequena de caixas	Petite pile de caisses	Mały stos skrzyń	小さな箱の山	작은 상자 더미	小箱子堆	Малый штабель ящиков
+Freight Crates	Cajas de carga	Caixotes de carga	Caisses de fret	Skrzynie towarowe	貨物の木箱	화물 상자	货箱	Грузовые ящики
+Hiding Cook	Cocinero escondido	Cozinheiro escondido	Cuisinier caché	Ukrywający się kucharz	隠れる料理人	숨은 요리사	躲藏的厨师	Прячущийся повар
+Hardwood Boxes	Cajas de madera dura	Caixas de madeira de lei	Caisses en bois dur	Skrzynie z twardego drewna	硬木の箱	단단한 나무 상자	硬木箱	Ящики из твёрдой древесины
+Harbor Decoration	Decoración portuaria	Decoração portuária	Décoration portuaire	Dekoracja portowa	港の装飾	항구 장식	港口装饰	Портовое украшение
+Storage Arrangement	Disposición de almacenaje	Arranjo de armazenamento	Agencement de stockage	Układ magazynowy	保管物の配置	저장품 배치	储物布置	Складская композиция
+Money chest	Cofre de dinero	Baú de dinheiro	Coffre à monnaie	Skrzynia z pieniędzmi	金庫	돈 상자	钱箱	Денежный сундук
+Egyptian Blue Sacks	Sacos azules egipcios	Sacos azuis egípcios	Sacs bleus égyptiens	Worki z egipskim błękitem	エジプトの青い袋	이집트 파란 자루	埃及蓝色麻袋	Египетские синие мешки
+Egyptian Baskets	Cestas egipcias	Cestos egípcios	Paniers égyptiens	Egipskie kosze	エジプトのかご	이집트 바구니	埃及篮子	Египетские корзины
+Lotus Crates & Bowls	Cajas y cuencos de loto	Caixotes e tigelas de lótus	Caisses et bols de lotus	Skrzynie i misy z lotosem	睡蓮の木箱と鉢	연꽃 상자와 그릇	莲花箱与碗	Ящики и чаши с лотосом
+Buckets	Cubos	Baldes	Seaux	Wiadra	バケツ	양동이들	水桶组	Вёдра
+Cheese Rack	Estante de quesos	Prateleira de queijos	Étagère à fromages	Regał na sery	チーズ棚	치즈 선반	奶酪架	Сырная полка
+Meat Racks	Estantes de carne	Varais de carne	Séchoirs à viande	Stojaki z mięsem	肉の干し台	고기 건조대	肉架	Стойки для мяса
+Gold Bars	Lingotes de oro	Barras de ouro	Lingots d'or	Sztabki złota	金の延べ棒	금괴	金条	Золотые слитки
+Mud Bricks	Adobes	Adobes	Briques crues	Cegły z mułu	日干し煉瓦	진흙 벽돌	泥砖	Саманные кирпичи
+Storage Jars	Tinajas de almacenaje	Jarros de armazenamento	Jarres de stockage	Dzbany na zapasy	貯蔵壺	저장 항아리	储物罐	Кувшины для хранения
+Papyrus Storage	Almacén de papiro	Armazém de papiro	Entrepôt de papyrus	Magazyn papirusu	パピルスの保管所	파피루스 저장소	纸莎草仓库	Склад папируса
+Storage Rack	Estante de almacenaje	Prateleira de armazenamento	Rayonnage de stockage	Regał magazynowy	保管棚	저장 선반	储物架	Складской стеллаж
+Barrels	Barriles	Barris	Tonneaux	Beczki	樽	통들	木桶群	Бочки
+Barrel Stack	Pila de barriles	Pilha de barris	Pile de tonneaux	Stos beczek	積まれた樽	쌓인 통	木桶堆	Штабель бочек
+Barrel	Barril	Barril	Tonneau	Beczka	樽	통	木桶	Бочка
+Bucket	Cubo	Balde	Seau	Wiadro	バケツ	양동이	水桶	Ведро
+Barrel Set	Conjunto de barriles	Conjunto de barris	Lot de tonneaux	Zestaw beczek	樽のセット	통 세트	木桶组	Набор бочек
+Large wooden tub	Tina de madera grande	Tina de madeira grande	Grand baquet en bois	Duża drewniana balia	大きな木の桶	큰 나무 통	大木桶	Большая деревянная кадка
+Amphoras	Ánforas	Ânforas	Amphores	Amfory	アンフォラ	암포라	双耳瓶	Амфоры
+Amphora Shelf	Estante de ánforas	Estante de ânforas	Étagère à amphores	Półka z amforami	アンフォラの棚	암포라 선반	双耳瓶架	Полка с амфорами
+Pottery Pile	Montón de cerámica	Pilha de cerâmica	Tas de poteries	Stos ceramiki	陶器の山	도자기 더미	陶器堆	Груда керамики
+Pottery Stack	Pila de cerámica	Pilha empilhada de cerâmica	Pile de poteries	Sterta ceramiki	積み上げた陶器	쌓인 도자기	陶器叠	Штабель керамики
+Pottery Shelf	Estante de cerámica	Estante de cerâmica	Étagère à poteries	Półka z ceramiką	陶器の棚	도자기 선반	陶器架	Полка с керамикой
+Vase Stack	Pila de jarrones	Pilha de vasos	Pile de vases	Stos waz	積まれた壺	쌓인 꽃병	花瓶堆	Штабель ваз
+Warehouse Decor	Decoración de almacén	Decoração de armazém	Décor d'entrepôt	Dekoracja magazynu	倉庫の装飾	창고 장식	仓库装饰	Декор склада
+Carts	Carros	Carroças	Charrettes	Wozy	荷車	수레	推车	Телеги
+Handcart	Carretilla	Carrinho de mão	Charrette à bras	Wózek ręczny	手押し車	손수레	手推车	Ручная тележка
+Overturned cart	Carro volcado	Carroça tombada	Charrette renversée	Przewrócony wóz	ひっくり返った荷車	뒤집힌 수레	翻倒的推车	Перевёрнутая телега
+Celtic beer cart	Carro de cerveza celta	Carroça de cerveja celta	Charrette à bière celte	Celtycki wóz z piwem	ケルトのビール荷車	켈트 맥주 수레	凯尔特啤酒车	Кельтская пивная телега
+Cheese market cart	Carro de mercado de queso	Carroça de feira de queijo	Charrette de marché à fromage	Wóz z targu serów	チーズの市場荷車	치즈 시장 수레	奶酪集市推车	Рыночная тележка с сыром
+Decorated wooden cart	Carro de madera decorado	Carroça de madeira decorada	Charrette en bois décorée	Zdobiony drewniany wóz	飾られた木の荷車	장식된 나무 수레	装饰木推车	Украшенная деревянная тележка
+Market Cart	Carro de mercado	Carroça de feira	Charrette de marché	Wóz targowy	市場の荷車	시장 수레	集市推车	Рыночная тележка
+Roman Medici Cart	Carro romano de médicos	Carroça romana de médicos	Chariot romain de médecins	Rzymski wóz lekarzy	ローマの医療車	로마 의료 수레	罗马医疗车	Римская лекарская повозка
+Roman cohort guard cart	Carro de guardia de cohorte romana	Carroça da guarda de coorte romana	Chariot de garde de cohorte romaine	Wóz straży kohorty rzymskiej	ローマ大隊の護衛車	로마 보병대 경비 수레	罗马大队护卫车	Повозка стражи римской когорты
+Roman Vigil Guard Cart	Carro de los vigiles romanos	Carroça dos vigias romanos	Chariot des vigiles romains	Wóz rzymskich wigilów	ローマ夜警隊の車	로마 야경대 수레	罗马守夜队车	Повозка римских вигилов
+Wooden Cart	Carro de madera	Carroça de madeira	Charrette en bois	Drewniany wóz	木の荷車	나무 수레	木推车	Деревянная телега
+Leather-wooden cart	Carro de cuero y madera	Carroça de couro e madeira	Charrette en cuir et bois	Skórzano-drewniany wóz	革と木の荷車	가죽 나무 수레	皮木推车	Кожано-деревянная тележка
+Visual and Animated Effects	Efectos visuales y animados	Efeitos visuais e animados	Effets visuels et animés	Efekty wizualne i animowane	視覚効果とアニメーション効果	시각 및 애니메이션 효과	视觉与动画效果	Визуальные и анимированные эффекты
+Confetti rain	Lluvia de confeti	Chuva de confete	Pluie de confettis	Deszcz konfetti	紙吹雪	색종이 비	彩纸雨	Дождь из конфетти
+Light confetti rain	Lluvia de confeti ligera	Chuva de confete leve	Légère pluie de confettis	Lekki deszcz konfetti	軽い紙吹雪	가벼운 색종이 비	轻彩纸雨	Лёгкий дождь из конфетти
+Fog	Niebla	Névoa	Brouillard	Mgła	霧	안개	雾	Туман
+Rainbow	Arcoíris	Arco-íris	Arc-en-ciel	Tęcza	虹	무지개	彩虹	Радуга
+Mill wheel (glass melter)	Rueda de molino (fundidor de vidrio)	Roda de moinho (fundidor de vidro)	Roue de moulin (fondeur de verre)	Koło młyńskie (wytapiacz szkła)	水車（ガラス溶解工）	물레바퀴 (유리 용해공)	水车轮（熔玻璃工）	Мельничное колесо (стеклоплавильщик)
+Mill wheel (grain mill)	Rueda de molino (Molino de grano)	Roda de moinho (Moinho de grãos)	Roue de moulin (Moulin à grain)	Koło młyńskie (młyn zbożowy)	水車（穀物の製粉所）	물레바퀴 (곡물 방앗간)	水车轮（谷物磨坊）	Мельничное колесо (Зерновая мельница)
+Volcano Lights	Luces del volcán	Luzes do vulcão	Lumières du volcan	Światła wulkanu	火山の光	화산 불빛	火山之光	Огни вулкана
+Waterfall	Cascada	Cachoeira	Cascade	Wodospad	滝	폭포	瀑布	Водопад
+Waterfall (Below) V1	Cascada (abajo) V1	Cachoeira (abaixo) V1	Cascade (en bas) V1	Wodospad (dolny) V1	滝（下部） V1	폭포 (아래) V1	瀑布（下） V1	Водопад (низ) V1
+Waterfall (Below) V2	Cascada (abajo) V2	Cachoeira (abaixo) V2	Cascade (en bas) V2	Wodospad (dolny) V2	滝（下部） V2	폭포 (아래) V2	瀑布（下） V2	Водопад (низ) V2
+Terrain Cut-out (Square)	Recorte del terreno (Cuadrado)	Recorte do terreno (Quadrado)	Découpe du terrain (Carré)	Wycięcie terenu (kwadratowe)	地形の切り抜き（正方形）	지형 절개 (정사각형)	地形切口（方形）	Вырез рельефа (Квадратный)
+Terrain Cut-out (Round)	Recorte del terreno (Redondo)	Recorte do terreno (Redondo)	Découpe du terrain (Rond)	Wycięcie terenu (okrągłe)	地形の切り抜き（円形）	지형 절개 (원형)	地形切口（圆形）	Вырез рельефа (Круглый)
+Pillar of Light	Pilar de luz	Pilar de luz	Pilier de lumière	Filar światła	光の柱	빛의 기둥	光之柱	Столп света
+Fire	Fuego	Fogo	Feu	Ogień	火	불	火焰	Огонь
+Celtic fire ornament	Adorno de fuego celta	Ornamento de fogo celta	Ornement de feu celte	Celtycka ozdoba ognia	ケルトの火の装飾	켈트 불 장식	凯尔特火焰装饰	Кельтское огненное украшение
+Fire basket V1	Cesta de fuego V1	Cesto de fogo V1	Corbeille à feu V1	Kosz ogniowy V1	火かご V1	화톳불 바구니 V1	火篮 V1	Огненная корзина V1
+Fire basket V2	Cesta de fuego V2	Cesto de fogo V2	Corbeille à feu V2	Kosz ogniowy V2	火かご V2	화톳불 바구니 V2	火篮 V2	Огненная корзина V2
+Fire basket stand round	Soporte redondo de cesta de fuego	Suporte redondo de cesto de fogo	Support rond de corbeille à feu	Stojak z koszem ogniowym, okrągły	火かご台（円形）	화톳불 받침대 (원형)	火篮架（圆）	Круглая подставка огненной корзины
+Fire basket stand long	Soporte largo de cesta de fuego	Suporte longo de cesto de fogo	Support long de corbeille à feu	Stojak z koszem ogniowym, długi	火かご台（長）	화톳불 받침대 (긴)	火篮架（长）	Длинная подставка огненной корзины
+Small coal basin	Brasero pequeño	Braseiro pequeno	Petit brasero	Mała misa z węglem	小さな火鉢	작은 화로	小炭盆	Малая жаровня
+Elevated coal basin	Brasero elevado	Braseiro elevado	Brasero surélevé	Podwyższona misa z węglem	高い火鉢	높은 화로	高炭盆	Приподнятая жаровня
+Large fire pit	Fogata grande	Fogueira grande	Grand foyer	Duże palenisko	大きな焚き火台	큰 화덕	大火坑	Большое кострище
+Cooking area Bouillon	Zona de cocina, caldo	Área de cozinha, caldo	Coin cuisine, bouillon	Miejsce gotowania, bulion	調理場（スープ）	조리 구역 (수프)	烹饪区（肉汤）	Кухня, бульон
+Small Fire Pit V1	Fogata pequeña V1	Fogueira pequena V1	Petit foyer V1	Małe ognisko V1	小さな焚き火台 V1	작은 화덕 V1	小火坑 V1	Малое кострище V1
+Cooking area, magic potion	Zona de cocina, poción mágica	Área de cozinha, poção mágica	Coin cuisine, potion magique	Miejsce gotowania, magiczny napój	調理場（魔法の薬）	조리 구역 (마법 물약)	烹饪区（魔法药水）	Кухня, волшебное зелье
+Cooking area, magic potion with windscreen	Zona de cocina, poción mágica con cortavientos	Área de cozinha, poção mágica com para-vento	Coin cuisine, potion magique avec pare-vent	Miejsce gotowania, magiczny napój z osłoną od wiatru	調理場（魔法の薬・風よけ付き）	조리 구역 (마법 물약, 바람막이)	烹饪区（魔法药水，带挡风）	Кухня, волшебное зелье с ветрозащитой
+Small Fire Pit V2	Fogata pequeña V2	Fogueira pequena V2	Petit foyer V2	Małe ognisko V2	小さな焚き火台 V2	작은 화덕 V2	小火坑 V2	Малое кострище V2
+Suckling pig grill	Parrilla de cochinillo	Grelha de leitão	Grill à cochon de lait	Rożen z prosięciem	子豚の丸焼き台	새끼 돼지 구이	烤乳猪架	Гриль с молочным поросёнком
+Mars fire pool	Pila de fuego de Marte	Piscina de fogo de Marte	Bassin de feu de Mars	Ognista misa Marsa	マルスの火の池	마르스 불 연못	玛尔斯火池	Огненный бассейн Марса
+Martian offering bowl	Cuenco de ofrendas a Marte	Tigela de oferendas a Marte	Coupe d'offrandes à Mars	Czara ofiarna Marsa	マルスへの供物の鉢	마르스 제물 그릇	玛尔斯祭品碗	Чаша подношений Марсу
+Column-coal basin	Brasero de columna	Braseiro de coluna	Brasero sur colonne	Kolumna z misą na węgiel	柱の火鉢	기둥 화로	柱式炭盆	Колонна с жаровней
+Large Volcanic Fire Column	Gran columna de fuego volcánico	Grande coluna de fogo vulcânico	Grande colonne de feu volcanique	Duży wulkaniczny słup ognia	大きな火山の炎の柱	큰 화산 불기둥	大型火山火柱	Большой столб вулканического огня
+Small volcano fire column	Columna de fuego volcánico pequeña	Coluna de fogo vulcânico pequena	Petite colonne de feu volcanique	Mała wulkaniczna kolumna ognia	小さな火山の炎の柱	작은 화산 불기둥	小型火山火柱	Малый столб вулканического огня
+Torches Stone trough	Antorchas en pila de piedra	Tochas em cocho de pedra	Torches sur auge en pierre	Pochodnie w kamiennym korycie	石の桶の松明	돌 여물통 횃불	石槽火把	Факелы в каменном жёлобе
+Torch in the barrel	Antorcha en el barril	Tocha no barril	Torche dans le tonneau	Pochodnia w beczce	樽の中の松明	통 속 횃불	桶中火把	Факел в бочке
+Mars Bowl Pillar (Large Fire)	Pilar con cuenco de Marte (Fuego grande)	Pilar com tigela de Marte (Fogo grande)	Pilier à coupe de Mars (Grand feu)	Kolumna z czarą Marsa (duży ogień)	マルスの鉢の柱（大きな火）	마르스 그릇 기둥 (큰 불)	玛尔斯碗柱（大火）	Столп с чашей Марса (Большой огонь)
+Burnt pyre	Pira quemada	Pira queimada	Bûcher brûlé	Spalony stos	燃え尽きた火葬台	타 버린 장작더미	烧尽的火葬堆	Сгоревший погребальный костёр
+Harbor Exclusive	Exclusivo del puerto	Exclusivo do porto	Exclusif au port	Wyłącznie portowe	港専用	항구 전용	港口专用	Только для порта
+Ships	Barcos	Navios	Navires	Statki	船	배	船只	Корабли
+Calidus Flagship	Buque insignia de Calidus	Nau capitânia de Calidus	Vaisseau amiral de Calidus	Okręt flagowy Calidusa	カリドゥスの旗艦	칼리두스 기함	卡利杜斯旗舰	Флагман Калида
+Concordia's Flagship	Buque insignia de Concordia	Nau capitânia de Concórdia	Vaisseau amiral de Concorde	Okręt flagowy Concordii	コンコルディアの旗艦	콘코르디아의 기함	康考迪娅旗舰	Флагман Конкордии
+Tarragon Flagship	Buque insignia de Tarragon	Nau capitânia de Tarragon	Vaisseau amiral de Tarragon	Okręt flagowy Tarragon	タラゴンの旗艦	타라곤 기함	龙蒿旗舰	Флагман Эстрагона
+False Imperial Ship	Falso barco imperial	Falso navio imperial	Faux navire impérial	Fałszywy statek cesarski	偽の帝国船	가짜 제국 함선	伪帝国船	Ложный имперский корабль
+Diana's Ship	Barco de Diana	Navio de Diana	Navire de Diane	Statek Diany	ディアナの船	디아나의 배	狄安娜之船	Корабль Дианы
+Elephant Ship	Barco elefante	Navio elefante	Navire éléphant	Statek ze słoniem	象の船	코끼리 배	大象船	Корабль-слон
+Immigrant Ship	Barco de inmigrantes	Navio de imigrantes	Navire d'immigrants	Statek imigrantów	移民船	이민선	移民船	Корабль переселенцев
+Imperial Party Boat	Barco de fiestas imperial	Barco de festas imperial	Bateau de fête impérial	Cesarska łódź na przyjęcia	皇帝の遊覧船	황실 연회선	皇家游船	Императорская прогулочная лодка
+Roman Galley	Galera romana	Galé romana	Galère romaine	Rzymska galera	ローマのガレー船	로마 갤리선	罗马桨帆船	Римская галера
+Voada Ship	Barco de Voada	Navio de Voada	Navire de Voada	Statek Voady	ヴォアダの船	보아다의 배	沃阿达之船	Корабль Воады
+Shipwreck	Naufragio	Naufrágio	Épave	Wrak statku	難破船	난파선	沉船	Кораблекрушение
+Quinquereme Warship	Buque de guerra quinquerreme	Navio de guerra quinquerreme	Navire de guerre quinquérème	Okręt wojenny kwinkwerema	五段櫂船	5단 노선 전함	五层桨战船	Военная квинквирема
+Egyptian Blockade Ship	Barco de bloqueo egipcio	Navio de bloqueio egípcio	Navire de blocus égyptien	Egipski statek blokujący	エジプトの封鎖船	이집트 봉쇄선	埃及封锁船	Египетский корабль блокады
+Greek Blockade Ship	Barco de bloqueo griego	Navio de bloqueio grego	Navire de blocus grec	Grecki statek blokujący	ギリシャの封鎖船	그리스 봉쇄선	希腊封锁船	Греческий корабль блокады
+Peregrini Blockade Ship	Barco de bloqueo de los peregrinos	Navio de bloqueio dos peregrinos	Navire de blocus des pérégrins	Statek blokadowy Peregrinów	外国人の封鎖船	외국인 봉쇄선	外邦人封锁船	Корабль блокады перегринов
+Castaways	Náufragos	Náufragos	Naufragés	Rozbitkowie	漂流者たち	조난자들	落难者	Потерпевшие кораблекрушение
+Drifting Shipwrecked Person 01	Náufrago a la deriva 01	Náufrago à deriva 01	Naufragé à la dérive 01	Dryfujący rozbitek 01	漂流する遭難者 01	표류하는 조난자 01	漂流的遇难者 01	Дрейфующий потерпевший крушение 01
+Drifting shipwrecked person 02	Náufrago a la deriva 02	Náufrago à deriva 02	Naufragé à la dérive 02	Dryfujący rozbitek 02	漂流する遭難者 02	표류하는 조난자 02	漂流的遇难者 02	Дрейфующий потерпевший крушение 02
+Drifting shipwrecked person 03	Náufrago a la deriva 03	Náufrago à deriva 03	Naufragé à la dérive 03	Dryfujący rozbitek 03	漂流する遭難者 03	표류하는 조난자 03	漂流的遇难者 03	Дрейфующий потерпевший крушение 03
+Drifting Shipwrecked People 01	Náufragos a la deriva 01	Náufragos à deriva 01	Naufragés à la dérive 01	Dryfujący rozbitkowie 01	漂流する遭難者たち 01	표류하는 조난자들 01	漂流的遇难者们 01	Дрейфующие потерпевшие крушение 01
+Drifting Shipwrecked People 02	Náufragos a la deriva 02	Náufragos à deriva 02	Naufragés à la dérive 02	Dryfujący rozbitkowie 02	漂流する遭難者たち 02	표류하는 조난자들 02	漂流的遇难者们 02	Дрейфующие потерпевшие крушение 02
+Group of shipwrecked people adrift	Grupo de náufragos a la deriva	Grupo de náufragos à deriva	Groupe de naufragés à la dérive	Grupa dryfujących rozbitków	漂流する遭難者の一団	표류하는 조난자 무리	一群漂流的遇难者	Группа дрейфующих потерпевших крушение
+Nessie	Nessie	Nessie	Nessie	Nessie	ネッシー	네시	尼斯湖水怪	Несси
+Shipwrecked Survivor	Superviviente del naufragio	Sobrevivente do naufrágio	Survivant du naufrage	Rozbitek	難破の生存者	난파 생존자	沉船幸存者	Уцелевший после крушения
+Boats & Fishing	Barcas y pesca	Barcos e pesca	Bateaux et pêche	Łodzie i rybołówstwo	船と漁業	배와 어업	船只与渔业	Лодки и рыболовство
+Fishing Boat	Barca de pesca	Barco de pesca	Bateau de pêche	Łódź rybacka	漁船	어선	渔船	Рыбацкая лодка
+Buoy	Boya	Boia	Bouée	Boja	ブイ	부표	浮标	Буй
+Dinghy	Bote	Bote	Canot	Łódka	小舟	작은 보트	小艇	Шлюпка
+Fishing Net	Red de pesca	Rede de pesca	Filet de pêche	Sieć rybacka	漁網	어망	渔网	Рыболовная сеть
+Cranes	Grúas	Guindastes	Grues	Dźwigi	クレーン	크레인	起重机	Краны
+Large harbor crane	Grúa portuaria grande	Guindaste portuário grande	Grande grue portuaire	Duży dźwig portowy	大きな港のクレーン	큰 항구 크레인	大型港口起重机	Большой портовый кран
+Small harbor crane	Grúa portuaria pequeña	Guindaste portuário pequeno	Petite grue portuaire	Mały dźwig portowy	小さな港のクレーン	작은 항구 크레인	小型港口起重机	Малый портовый кран
+Harbor crane, medium	Grúa portuaria, mediana	Guindaste portuário, médio	Grue portuaire, moyenne	Dźwig portowy, średni	港のクレーン（中）	항구 크레인 (중)	港口起重机（中）	Портовый кран, средний
+River Gold Crane	Grúa de oro fluvial	Guindaste de ouro fluvial	Grue à or fluviale	Rzeczny dźwig do złota	川の金のクレーン	강 사금 크레인	河金起重机	Речной кран для золота
+Platform crane	Grúa de plataforma	Guindaste de plataforma	Grue sur plate-forme	Dźwig na platformie	台座のクレーン	단 위 크레인	平台起重机	Кран на платформе
+Cypress wood crane	Grúa de madera de ciprés	Guindaste de madeira de cipreste	Grue en bois de cyprès	Dźwig z drewna cyprysowego	イトスギ材のクレーン	사이프러스 목재 크레인	柏木起重机	Кран из кипарисового дерева
+Stationary crane (animation)	Grúa fija (Animación)	Guindaste fixo (Animação)	Grue fixe (Animation)	Dźwig stacjonarny (animacja)	固定式クレーン（アニメーション）	고정식 크레인 (애니메이션)	固定起重机（动画）	Стационарный кран (Анимация)
+Port repair crane	Grúa de reparación portuaria	Guindaste de reparo portuário	Grue de réparation portuaire	Portowy dźwig naprawczy	港の修理用クレーン	항구 수리 크레인	港口维修起重机	Портовый ремонтный кран
+Swamp mud crane	Grúa de barro de pantano	Guindaste de lama do pântano	Grue à boue des marais	Bagienny dźwig do błota	湿地の泥クレーン	늪지 진흙 크레인	沼泽泥起重机	Кран для болотной грязи
+River-Clay Crane (Animation)	Grúa de arcilla de río (Animación)	Guindaste de argila de rio (Animação)	Grue à argile de rivière (Animation)	Rzeczny dźwig do gliny (animacja)	川の粘土クレーン（アニメーション）	강 점토 크레인 (애니메이션)	河泥起重机（动画）	Кран для речной глины (Анимация)
+River-based clay crane (tower)	Grúa de arcilla fluvial (Torre)	Guindaste de argila fluvial (Torre)	Grue à argile fluviale (Tour)	Rzeczny dźwig do gliny (wieża)	川の粘土クレーン（塔）	강 점토 크레인 (탑)	河岸黏土起重机（塔）	Речной кран для глины (Башня)
+Rotating crane (animated)	Grúa giratoria (Animado)	Guindaste giratório (Animado)	Grue pivotante (Animé)	Dźwig obrotowy (animowany)	回転クレーン（アニメーション付き）	회전 크레인 (애니메이션)	旋转起重机（动态）	Поворотный кран (Анимированный)
+People	Personas	Pessoas	Personnes	Ludzie	人々	사람들	人物	Люди
+Latium Citizens	Ciudadanos de Latium	Cidadãos do Lácio	Citoyens du Latium	Obywatele Lacjum	ラティウムの市民たち	라티움 시민들	拉丁姆市民群	Жители Лация
+Notable Citizen	Ciudadano notable	Cidadão notável	Citoyen notable	Znamienity obywatel	名士	저명한 시민	知名市民	Знатный горожанин
+Roman Labourer	Obrero romano	Operário romano	Ouvrier romain	Rzymski robotnik	ローマの労働者	로마 노동자	罗马劳工	Римский рабочий
+Musician	Músico	Músico	Musicien	Muzyk	楽師	악사	乐师	Музыкант
+Nun	Monja	Freira	Religieuse	Mniszka	尼僧	수녀	修女	Монахиня
+Field worker	Jornalero	Lavrador	Ouvrier agricole	Robotnik rolny	畑仕事の労働者	밭일꾼	田间工人	Полевой работник
+Priest	Sacerdote	Sacerdote	Prêtre	Kapłan	神官	사제	祭司	Жрец
+Latium Citizen (Female)	Ciudadano de Latium (Mujer)	Cidadão do Lácio (Mulher)	Citoyen du Latium (Femme)	Obywatel Lacjum (Kobieta)	ラティウムの市民（女性）	라티움 시민 (여성)	拉丁姆市民（女性）	Житель Лация (Женщина)
+Latium Citizen (Male)	Ciudadano de Latium (Hombre)	Cidadão do Lácio (Homem)	Citoyen du Latium (Homme)	Obywatel Lacjum (Mężczyzna)	ラティウムの市民（男性）	라티움 시민 (남성)	拉丁姆市民（男性）	Житель Лация (Мужчина)
+Inhabitant	Habitante	Habitante	Habitant	Mieszkaniec	住民	주민	居民	Житель
+Patrician	Patricio	Patrício	Patricien	Patrycjusz	貴族	귀족	贵族	Патриций
+Rioter	Alborotador	Desordeiro	Émeutier	Buntownik	暴徒	폭도	暴民	Бунтарь
+Animal keeper	Cuidador de animales	Tratador de animais	Soigneur d'animaux	Opiekun zwierząt	飼育係	사육사	饲养员	Смотритель животных
+Town Crier	Pregonero	Pregoeiro	Crieur public	Herold	町の触れ役	포고인	传令员	Глашатай
+Bather	Bañista	Banhista	Baigneur	Kąpiący się	入浴客	목욕객	沐浴者	Купальщик
+Child	Niño	Criança	Enfant	Dziecko	子供	아이	儿童	Ребёнок
+Field Worker	Jornalero	Lavrador	Ouvrier agricole	Robotnik rolny	畑仕事の労働者	밭일꾼	田间工人	Полевой работник
+Beekeeper	Apicultor	Apicultor	Apiculteur	Pszczelarka	養蜂家	양봉가	养蜂人	Пчеловод
+Load carrier	Porteador	Carregador	Porteur	Tragarz	荷運び	짐꾼	搬运工	Носильщик
+Lounging Workers	Trabajadores descansando	Trabalhadores descansando	Travailleurs au repos	Odpoczywający robotnicy	くつろぐ労働者たち	쉬는 일꾼들	休息的工人	Отдыхающие рабочие
+Vigiles	Vigiles	Vigias	Vigiles	Wigilowie	夜警隊	야경대	守夜队	Вигилы
+Admirers	Admiradores	Admiradores	Admirateurs	Wielbiciele	崇拝者たち	숭배자들	仰慕者	Поклонники
+Protest group	Grupo de protesta	Grupo de protesto	Groupe de manifestants	Grupa protestujących	抗議する一団	시위대	抗议人群	Группа протестующих
+Sick Citizens	Ciudadanos enfermos	Cidadãos doentes	Citoyens malades	Chorzy obywatele	病気の市民	병든 시민	生病的市民	Больные жители
+Scout with donkey	Explorador con burro	Batedor com burro	Éclaireur avec âne	Zwiadowca z osłem	ロバを連れた斥候	당나귀와 정찰병	带驴的斥候	Разведчик с ослом
+Thug	Matón	Capanga	Voyou	Zbir	ごろつき	불량배	恶棍	Громила
+Albion Citizens	Ciudadanos de Albion	Cidadãos de Albion	Citoyens d'Albion	Obywatele Albionu	アルビオンの市民たち	알비온 시민들	阿尔比恩市民群	Жители Альбиона
+Notable Celt	Celta notable	Celta notável	Celte notable	Znamienity Celt	名高いケルト人	저명한 켈트인	凯尔特名人	Знатный кельт
+Celtic Animal Keeper	Cuidador de animales celta	Tratador de animais celta	Soigneur d'animaux celte	Celtycki opiekun zwierząt	ケルトの飼育係	켈트 사육사	凯尔特饲养员	Кельтский смотритель животных
+Celtic Citizen	Ciudadano celta	Cidadão celta	Citoyen celte	Celtycki obywatel	ケルトの市民	켈트 시민	凯尔特市民	Кельтский житель
+Celtic Labourer	Obrero celta	Operário celta	Ouvrier celte	Celtycki robotnik	ケルトの労働者	켈트 노동자	凯尔特劳工	Кельтский рабочий
+Cheese hunter	Cazador de queso	Caçador de queijo	Chasseur de fromage	Łowczyni serów	チーズハンター	치즈 사냥꾼	奶酪猎人	Охотник за сыром
+Priestess	Sacerdotisa	Sacerdotisa	Prêtresse	Kapłanka	巫女	여사제	女祭司	Жрица
+Celtic Priest	Sacerdote celta	Sacerdote celta	Prêtre celte	Celtycki kapłan	ケルトの神官	켈트 사제	凯尔特祭司	Кельтский жрец
+Celtic Worker	Trabajador celta	Trabalhador celta	Travailleur celte	Celtycki robotnik	ケルトの作業員	켈트 일꾼	凯尔特工人	Кельтский работник
+Waiter	Camarero	Garçom	Serveur	Kelner	給仕	종업원	侍者	Официант
+Axe Fighter	Luchador con hacha	Lutador com machado	Combattant à la hache	Wojownik z toporem	斧兵	도끼 전사	斧兵	Воин с топором
+Voada Spies	Espías de Voada	Espiões de Voada	Espions de Voada	Szpiedzy Voady	ヴォアダの密偵	보아다의 첩자	沃阿达的间谍	Шпионы Воады
+Aegyptus Citizens	Ciudadanos de Aegyptus	Cidadãos de Aegyptus	Citoyens d'Aegyptus	Obywatele Aegyptusa	アエギュプトゥスの市民たち	아이깁투스 시민들	埃及市民群	Жители Египта
+Egyptian Priestess	Sacerdotisa egipcia	Sacerdotisa egípcia	Prêtresse égyptienne	Egipska kapłanka	エジプトの巫女	이집트 여사제	埃及女祭司	Египетская жрица
+Egyptian Priest	Sacerdote egipcio	Sacerdote egípcio	Prêtre égyptien	Egipski kapłan	エジプトの神官	이집트 사제	埃及祭司	Египетский жрец
+Aegyptus Citizen (Female)	Ciudadano de Aegyptus (Mujer)	Cidadão de Aegyptus (Mulher)	Citoyen d'Aegyptus (Femme)	Obywatel Aegyptusa (Kobieta)	アエギュプトゥスの市民（女性）	아이깁투스 시민 (여성)	埃及市民（女性）	Житель Египта (Женщина)
+Aegyptus Citizen (Male)	Ciudadano de Aegyptus (Hombre)	Cidadão de Aegyptus (Homem)	Citoyen d'Aegyptus (Homme)	Obywatel Aegyptusa (Mężczyzna)	アエギュプトゥスの市民（男性）	아이깁투스 시민 (남성)	埃及市民（男性）	Житель Египта (Мужчина)
+Heron	Herón	Heron	Héron	Heron	ヘロン	헤론	希罗	Герон
+Child (Aegyptus)	Niño (Aegyptus)	Criança (Aegyptus)	Enfant (Aegyptus)	Dziecko (Aegyptus)	子供（アエギュプトゥス）	아이 (아이깁투스)	儿童（埃及）	Ребёнок (Египет)
+Noble Procession	Procesión noble	Procissão nobre	Procession noble	Procesja wielmożów	貴族の行列	귀족 행렬	贵族游行	Процессия знати
+Aegyptian Priestesses	Sacerdotisas egipcias	Sacerdotisas egípcias	Prêtresses égyptiennes	Egipskie kapłanki	エジプトの巫女たち	이집트 여사제들	埃及女祭司	Египетские жрицы
+Aegyptian Priest	Sacerdote egipcio	Sacerdote egípcio	Prêtre égyptien	Egipski kapłan	エジプトの神官	이집트 사제	埃及祭司	Египетский жрец
+Aegyptian Caravan Worker	Trabajador de caravana egipcio	Trabalhador de caravana egípcio	Caravanier égyptien	Egipski karawaniarz	エジプトの隊商労働者	이집트 대상 일꾼	埃及商队工人	Египетский караванщик
+Aegyptian Laborer	Obrero egipcio	Operário egípcio	Ouvrier égyptien	Egipski robotnik	エジプトの労働者	이집트 노동자	埃及劳工	Египетский рабочий
+Chariots & Riders	Carros y jinetes	Carros e cavaleiros	Chars et cavaliers	Rydwany i jeźdźcy	戦車と騎手	전차와 기수	战车与骑手	Колесницы и всадники
+Festive Wagon	Carreta festiva	Carroça festiva	Chariot festif	Świąteczny wóz	祝祭の荷車	축제 마차	节庆马车	Праздничная повозка
+Festive Wagon (Gods)	Carreta festiva (Dioses)	Carroça festiva (Deuses)	Chariot festif (Dieux)	Świąteczny wóz (Bogowie)	祝祭の荷車（神々）	축제 마차 (신들)	节庆马车（众神）	Праздничная повозка (Боги)
+Charioteer	Auriga	Auriga	Aurige	Woźnica	戦車の御者	전차병	战车手	Колесничий
+Sun Barque Parade	Desfile de la barca solar	Desfile da barca solar	Défilé de la barque solaire	Parada barki słonecznej	太陽の舟のパレード	태양선 행진	太阳船游行	Парад солнечной ладьи
+Prisoner Wagon	Carro de prisioneros	Carroça de prisioneiros	Chariot de prisonniers	Wóz z więźniami	囚人護送車	죄수 호송 마차	囚车	Повозка с пленниками
+Priest-Rider	Sacerdote jinete	Sacerdote cavaleiro	Prêtre cavalier	Kapłan-jeździec	騎乗の神官	기마 사제	骑马祭司	Жрец-всадник
+Citizen-Rider	Ciudadano jinete	Cidadão cavaleiro	Citoyen cavalier	Obywatel-jeździec	市民の騎手	시민 기수	市民骑手	Всадник-горожанин
+Celtic Riders	Jinetes celtas	Cavaleiros celtas	Cavaliers celtes	Celtyccy jeźdźcy	ケルトの騎手	켈트 기수	凯尔特骑手	Кельтские всадники
+Parades & Processions	Desfiles y procesiones	Desfiles e procissões	Défilés et processions	Parady i procesje	パレードと行列	행진과 행렬	游行与队列	Парады и процессии
+Nun group	Grupo de monjas	Grupo de freiras	Groupe de religieuses	Grupa mniszek	尼僧の一団	수녀 무리	修女群	Группа монахинь
+Priest Group	Grupo de sacerdotes	Grupo de sacerdotes	Groupe de prêtres	Grupa kapłanów	神官の一団	사제 무리	祭司群	Группа жрецов
+Drummer Procession	Procesión de tamborileros	Procissão de tambores	Procession de tambours	Procesja doboszy	太鼓の行列	북잡이 행렬	鼓手游行	Процессия барабанщиков
+Treasure Bearers	Portadores del tesoro	Portadores do tesouro	Porteurs de trésor	Nosiciele skarbów	財宝運び	보물 운반꾼	宝物搬运者	Носильщики сокровищ
+Priest Procession	Procesión de sacerdotes	Procissão de sacerdotes	Procession de prêtres	Procesja kapłanów	神官の行列	사제 행렬	祭司游行	Процессия жрецов
+Priestess Procession	Procesión de sacerdotisas	Procissão de sacerdotisas	Procession de prêtresses	Procesja kapłanek	巫女の行列	여사제 행렬	女祭司游行	Процессия жриц
+Parade Residents	Vecinos del desfile	Moradores do desfile	Habitants du défilé	Mieszkańcy w paradzie	パレードの住民	행진하는 주민	游行居民	Жители на параде
+Camel Rider Procession	Procesión de jinetes de camello	Procissão de cavaleiros de camelo	Procession de méharistes	Procesja jeźdźców na wielbłądach	ラクダ騎兵の行列	낙타 기병 행렬	骆驼骑兵游行	Процессия верблюжьих всадников
+Celtic Procession	Procesión celta	Procissão celta	Procession celte	Celtycka procesja	ケルトの行列	켈트 행렬	凯尔特游行	Кельтская процессия
+Flying Santa	Papá Noel volador	Papai Noel voador	Père Noël volant	Latający Mikołaj	空飛ぶサンタ	하늘을 나는 산타	飞行圣诞老人	Летающий Санта
+Crowds	Multitudes	Multidões	Foules	Tłumy	群衆	군중	人群	Толпы
+Crowd of Councillors	Multitud de consejeros	Multidão de conselheiros	Foule de conseillers	Tłum radnych	評議員の群れ	의원 군중	议员人群	Толпа советников
+Councillors' Group	Grupo de consejeros	Grupo de conselheiros	Groupe de conseillers	Grupa radnych	評議員の一団	의원 무리	议员群	Группа советников
+Cheering crowd	Multitud animando	Multidão torcendo	Foule en liesse	Wiwatujący tłum	歓声を上げる群衆	환호하는 군중	欢呼的人群	Ликующая толпа
+Julia's entourage	Séquito de Julia	Comitiva de Júlia	Suite de Julia	Świta Julii	ユリアの随行者たち	율리아의 수행원	尤利娅的随从	Свита Юлии
+Queue of People	Fila de personas	Fila de pessoas	File de personnes	Kolejka ludzi	人々の列	사람들의 줄	排队人群	Очередь людей
+Doctors' Group	Grupo de médicos	Grupo de médicos	Groupe de médecins	Grupa lekarzy	医師の一団	의사 무리	医生群	Группа лекарей
+Merchants Group	Grupo de mercaderes	Grupo de mercadores	Groupe de marchands	Grupa kupców	商人の一団	상인 무리	商人群	Группа купцов
+Nobles Group	Grupo de nobles	Grupo de nobres	Groupe de nobles	Grupa wielmożów	貴族の一団	귀족 무리	贵族群	Группа знати
+Party guests	Invitados a la fiesta	Convidados da festa	Invités à la fête	Goście przyjęcia	宴の客	파티 손님	宴会宾客	Гости праздника
+Plebeian pilgrims	Peregrinos plebeyos	Peregrinos plebeus	Pèlerins plébéiens	Pielgrzymi plebejusze	平民の巡礼者	평민 순례자	平民朝圣者	Плебеи-паломники
+Blacksmiths Group	Grupo de herreros	Grupo de ferreiros	Groupe de forgerons	Grupa kowali	鍛冶屋の一団	대장장이 무리	铁匠群	Группа кузнецов
+Crowd Cheering Treasure	Multitud aclamando el tesoro	Multidão aclamando o tesouro	Foule acclamant le trésor	Tłum wiwatujący na widok skarbu	財宝に歓喜する群衆	보물에 환호하는 군중	为宝藏欢呼的人群	Толпа, ликующая при виде сокровища
+Hiking Group	Grupo de excursionistas	Grupo de caminhantes	Groupe de randonneurs	Grupa wędrowców	ハイキングの一団	등산객 무리	徒步队伍	Группа путников
+Gladiators	Gladiadores	Gladiadores	Gladiateurs	Gladiatorzy	剣闘士たち	검투사들	角斗士们	Гладиаторы
+Scholars	Eruditos	Eruditos	Érudits	Uczeni	学者たち	학자들	学者们	Учёные
+Military	Militar	Militar	Militaire	Wojskowe	軍事	군사	军事	Военное
+Military Camps	Campamentos militares	Acampamentos militares	Camps militaires	Obozy wojskowe	野営地	군 야영지	军营	Военные лагеря
+Training Ground	Campo de entrenamiento	Campo de treinamento	Terrain d'entraînement	Pole ćwiczeń	訓練場	훈련장	训练场	Тренировочная площадка
+Military Turret	Torreta militar	Torreta militar	Tourelle militaire	Wieżyczka wojskowa	軍用の小塔	군용 작은 탑	军用塔楼	Военная башенка
+Barracks (Greek-Roman)	Cuartel (Grecorromano)	Quartel (Greco-romano)	Caserne (Gréco-romain)	Koszary (grecko-rzymskie)	兵舎（ギリシャ・ローマ）	병영 (그리스·로마)	兵营（希腊罗马）	Казармы (Греко-римский)
+Equitum Campus (Greek-Roman)	Campo ecuestre (Grecorromano)	Campo equestre (Greco-romano)	Champ équestre (Gréco-romain)	Obóz ekwitów (grecko-rzymski)	騎兵練兵場（ギリシャ・ローマ）	기병 훈련장 (그리스·로마)	骑兵校场（希腊罗马）	Конное поле (Греко-римский)
+Siege Workshop (Greek-Roman)	Taller de asedio (Grecorromano)	Oficina de cerco (Greco-romano)	Atelier de siège (Gréco-romain)	Warsztat machin oblężniczych (grecko-rzymski)	攻城兵器工房（ギリシャ・ローマ）	공성 병기 작업장 (그리스·로마)	攻城工坊（希腊罗马）	Осадная мастерская (Греко-римский)
+Extension Tent	Tienda de extensión	Tenda de extensão	Tente d'extension	Namiot dostawny	増設テント	확장 천막	扩展帐篷	Пристроенный шатёр
+Palisade-Enclosed Camp	Campamento con empalizada	Acampamento cercado por paliçada	Camp entouré d'une palissade	Obóz otoczony palisadą	柵に囲まれた野営地	목책으로 둘러싸인 야영지	木栅围营	Лагерь, обнесённый частоколом
+Army Camp	Campamento militar	Acampamento militar	Camp militaire	Obóz wojskowy	野営地	군 야영지	军营	Военный лагерь
+Military Tent	Tienda militar	Tenda militar	Tente militaire	Namiot wojskowy	軍用テント	군용 천막	军用帐篷	Военный шатёр
+Albion Tent	Tienda de Albion	Tenda de Albion	Tente d'Albion	Namiot Albionu	アルビオンのテント	알비온 천막	阿尔比恩帐篷	Шатёр Альбиона
+Prisoner Camp	Campo de prisioneros	Campo de prisioneiros	Camp de prisonniers	Obóz jeniecki	捕虜収容所	포로 수용소	俘虏营	Лагерь пленных
+Soldiers	Soldados	Soldados	Soldats	Żołnierze	兵士	병사들	士兵	Солдаты
+Unit (Calidus)	Unidad (Calidus)	Unidade (Calidus)	Unité (Calidus)	Jednostka (Calidus)	ユニット（カリドゥス）	유닛 (칼리두스)	单位（卡利杜斯）	Отряд (Калид)
+Roman Soldier	Soldado romano	Soldado romano	Soldat romain	Rzymski żołnierz	ローマ兵	로마 병사	罗马士兵	Римский солдат
+Roman Troops	Tropas romanas	Tropas romanas	Troupes romaines	Rzymskie wojska	ローマ軍	로마군	罗马军队	Римские войска
+Valeria's slaves	Esclavos de Valeria	Escravos de Valéria	Esclaves de Valeria	Niewolnicy Valerii	ウァレリアの奴隷たち	발레리아의 노예들	瓦莱里娅的奴隶	Рабы Валерии
+Centurion	Centurión	Centurião	Centurion	Centurion	百人隊長	백인대장	百夫长	Центурион
+Legionary comrade	Compañero legionario	Camarada legionário	Camarade légionnaire	Towarzysz legionista	軍団兵の戦友	군단병 전우	军团战友	Товарищ-легионер
+Cohort fighters	Combatientes de cohorte	Combatentes de coorte	Combattants de cohorte	Wojownicy kohorty	大隊の戦士	보병대 전사	大队战士	Бойцы когорты
+Gladiator	Gladiador	Gladiador	Gladiateur	Gladiator	剣闘士	검투사	角斗士	Гладиатор
+Standard Carriers	Portaestandartes	Porta-estandartes	Porte-étendards	Chorążowie	旗手たち	기수들	旗手们	Знаменосцы
+Supplies Guard	Guardia de suministros	Guarda de suprimentos	Garde des provisions	Strażnik zaopatrzenia	物資の番兵	보급품 경비병	补给守卫	Страж припасов
+Resting Legionnaires	Legionarios descansando	Legionários descansando	Légionnaires au repos	Odpoczywający legioniści	休息する軍団兵	쉬는 군단병들	休息的军团兵	Отдыхающие легионеры
+Roman Cavalry	Caballería romana	Cavalaria romana	Cavalerie romaine	Rzymska kawaleria	ローマ騎兵	로마 기병대	罗马骑兵	Римская конница
+Pair of Riders	Pareja de jinetes	Par de cavaleiros	Paire de cavaliers	Para jeźdźców	二人の騎手	기수 두 명	双骑手	Пара всадников
+Celtic Guard	Guardia celta	Guarda celta	Garde celte	Celtycka straż	ケルトの衛兵	켈트 경비병	凯尔特卫兵	Кельтский стражник
+Celtic Soldier	Soldado celta	Soldado celta	Soldat celte	Celtycki żołnierz	ケルト兵	켈트 병사	凯尔特士兵	Кельтский солдат
+Celtic Cavalry	Caballería celta	Cavalaria celta	Cavalerie celte	Celtycka kawaleria	ケルト騎兵	켈트 기병대	凯尔特骑兵	Кельтская конница
+Riding Voada	Voada a caballo	Voada a cavalo	Voada à cheval	Voada na koniu	騎乗のヴォアダ	말 탄 보아다	骑马的沃阿达	Воада верхом
+Egyptian Archers	Arqueros egipcios	Arqueiros egípcios	Archers égyptiens	Egipscy łucznicy	エジプト弓兵	이집트 궁수	埃及弓箭手	Египетские лучники
+Aegyptian Archer Commander	Comandante de arqueros egipcios	Comandante de arqueiros egípcios	Commandant des archers égyptiens	Egipski dowódca łuczników	エジプト弓兵隊長	이집트 궁수 지휘관	埃及弓箭手指挥官	Командир египетских лучников
+Aegyptian Soldier	Soldado egipcio	Soldado egípcio	Soldat égyptien	Egipski żołnierz	エジプト兵	이집트 병사	埃及士兵	Египетский солдат
+Misc (Military)	Varios (Militar)	Diversos (Militar)	Divers (Militaire)	Różne (Wojskowe)	その他（軍事）	기타 (군사)	其他（军事）	Разное (Военное)
+Anvil	Yunque	Bigorna	Enclume	Kowadło	金床	모루	铁砧	Наковальня
+Cage	Jaula	Jaula	Cage	Klatka	檻	우리	笼子	Клетка
+Archery Training (Animated)	Entrenamiento de tiro con arco (Animado)	Treino de arco e flecha (Animado)	Entraînement au tir à l'arc (Animé)	Trening łucznictwa (Animowany)	弓術訓練（アニメーション付き）	궁술 훈련 (애니메이션)	射箭训练（动态）	Тренировка лучников (Анимированный)
+Armor Stand	Soporte de armadura	Suporte de armadura	Présentoir d'armure	Stojak na zbroję	鎧掛け	갑옷 거치대	盔甲架	Стойка для доспехов
+Battlefield Remnants	Restos del campo de batalla	Restos do campo de batalha	Vestiges du champ de bataille	Pozostałości pola bitwy	戦場の残骸	전장의 잔해	战场遗迹	Остатки поля боя
+Shooting Range	Campo de tiro	Estande de tiro	Stand de tir	Strzelnica	射撃場	사격장	靶场	Стрельбище
+Celtic encampment	Campamento celta	Acampamento celta	Campement celte	Celtyckie obozowisko	ケルトの野営地	켈트 야영지	凯尔特营地	Кельтский лагерь
+Onager	Onagro	Onagro	Onagre	Onager	オナガー	오나게르	投石机	Онагр
+Ballista	Balista	Balista	Baliste	Balista	バリスタ	발리스타	弩炮	Баллиста
+Spear pot	Vasija de lanzas	Pote de lanças	Pot à lances	Dzban z włóczniami	槍立ての壺	창꽂이 항아리	矛罐	Горшок с копьями
+Training dummies	Muñecos de entrenamiento	Bonecos de treino	Mannequins d'entraînement	Manekiny treningowe	訓練用の人形	훈련용 허수아비	训练假人	Тренировочные манекены
+Wooden horse trainer	Entrenador de caballo de madera	Treinador de cavalo de madeira	Cheval d'entraînement en bois	Drewniany koń treningowy	木馬の訓練具	목마 훈련기	木马训练器	Деревянный тренировочный конь
+Target	Diana	Alvo	Cible	Tarcza strzelnicza	的	과녁	靶子	Мишень
+Practice log	Tronco de práctica	Tronco de treino	Poteau d'entraînement	Kłoda treningowa	練習用の丸太	연습용 통나무	练习木桩	Тренировочное бревно
+Pile of weapons	Pila de armas	Pilha de armas	Tas d'armes	Sterta broni	武器の山	무기 더미	武器堆	Груда оружия
+Shield Rack	Soporte de escudos	Suporte de escudos	Râtelier à boucliers	Stojak na tarcze	盾掛け	방패 거치대	盾架	Стойка для щитов
